@@ -64,7 +64,7 @@ for p in pieces:
     if lien and not lien.startswith('https://buy.stripe.com/'):
         avert(f'{nom} : lienPaiement ne ressemble pas à un Payment Link Stripe ({lien})')
     if p.get('statut') == 'disponible' and not lien:
-        avert(f'{nom} : pas encore de lien Stripe (affiche « Bientôt disponible »)')
+        avert(f'{nom} : pas encore de lien Stripe (affiche « Être prévenu de l'ouverture »)')
     if str(p.get('format', '')) not in FORMATS:
         avert(f'{nom} : format manquant ou inconnu (« {p.get("format", "")} », attendu 60 ou 90)')
     c = p.get('caisson')
