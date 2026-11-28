@@ -322,21 +322,28 @@
         {
           "titre": "Éditeur du site",
           "texte": [
-            "EAZ (Thierry Raynaud), artiste plasticien.",
-            "Statut : [À REMPLIR]",
-            "Adresse : [À REMPLIR]",
-            "SIRET : [À REMPLIR]",
-            "N° de TVA intracommunautaire : [À REMPLIR]",
-            "Contact : [À REMPLIR]"
+            "Éditeur : [À COMPLÉTER] (personne ou entité qui édite le site).",
+            "Adresse : [À COMPLÉTER]",
+            "SIRET : [À COMPLÉTER]",
+            "Contact : [À COMPLÉTER]"
+          ]
+        },
+        {
+          "titre": "Entité de vente",
+          "texte": [
+            "Les pièces sont vendues par : [À COMPLÉTER] (nom, forme juridique).",
+            "Adresse : [À COMPLÉTER]",
+            "SIRET : [À COMPLÉTER]",
+            "N° de TVA intracommunautaire : [À COMPLÉTER]"
           ]
         },
         {
           "titre": "Directeur de la publication",
-          "texte": "Thierry Raynaud. [À VALIDER]"
+          "texte": "[À COMPLÉTER]"
         },
         {
-          "titre": "Conception et réalisation du site",
-          "texte": "Nils Bronner. [À VALIDER]"
+          "titre": "Conception du site et photographies",
+          "texte": "Site et photographies : Nils Bronner · Grub Studio."
         },
         {
           "titre": "Hébergement",
@@ -344,11 +351,7 @@
         },
         {
           "titre": "Propriété intellectuelle",
-          "texte": "Les œuvres et les pièces Vin'tape, leurs photographies et leurs visuels sont la propriété d'EAZ. Le site (code, mise en page) est la propriété de Nils Bronner. Toute reproduction sans autorisation est interdite. [À VALIDER]"
-        },
-        {
-          "titre": "Crédits",
-          "texte": "Photographies : [À REMPLIR]"
+          "texte": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. Site et photographies : © 2026 Nils Bronner · Tous droits réservés. [À VALIDER]"
         }
       ]
     },
@@ -361,7 +364,7 @@
         },
         {
           "titre": "2. Vendeur",
-          "texte": "EAZ (Thierry Raynaud). Adresse : [À REMPLIR]. SIRET : [À REMPLIR]. N° de TVA intracommunautaire : [À REMPLIR]. Contact : [À REMPLIR]"
+          "texte": "Entité de vente : [À COMPLÉTER]. Adresse : [À COMPLÉTER]. SIRET : [À COMPLÉTER]. N° de TVA intracommunautaire : [À COMPLÉTER]. Contact : [À COMPLÉTER]"
         },
         {
           "titre": "3. Produits",
@@ -369,7 +372,7 @@
         },
         {
           "titre": "4. Prix",
-          "texte": "Le prix est de 850 € TTC par pièce, TVA incluse. Les frais de livraison sont de [À DÉFINIR] et sont indiqués avant le paiement."
+          "texte": "Le prix est de 850 € TTC par pièce, TVA incluse. Les frais de livraison sont de 53 € TTC pour une livraison en France. Livraison hors de France : [À COMPLÉTER]."
         },
         {
           "titre": "5. Commande et paiement",
@@ -381,14 +384,13 @@
         },
         {
           "titre": "7. Livraison",
-          "texte": "Expédition sous 2 jours ouvrés après paiement, par DHL ou UPS, dans un carton triple cannelure avec mousses de calage et papier kraft. Zones de livraison : [À DÉFINIR]. Délais de transport : [À DÉFINIR]. En cas de colis endommagé, l'acheteur émet des réserves auprès du transporteur à la réception et prévient le vendeur sous [À DÉFINIR] jours. [À VALIDER]"
+          "texte": "Voir la page « Livraison et retours »."
         },
         {
           "titre": "8. Droit de rétractation",
           "texte": [
-            "Conformément à l'article L221-18 du Code de la consommation, l'acheteur dispose de 14 jours à compter de la réception de la pièce pour se rétracter, sans avoir à se justifier, en le signalant à [À REMPLIR].",
-            "La pièce doit être retournée complète, dans son état et son emballage d'origine, dans les 14 jours suivant la rétractation. Les frais de retour sont à la charge de [À DÉFINIR].",
-            "Le remboursement intervient dans les 14 jours suivant la rétractation, par le même moyen de paiement ; il peut être différé jusqu'à la réception de la pièce retournée. [À VALIDER]"
+            "Conformément à l'article L221-18 du Code de la consommation, l'acheteur dispose de 14 jours à compter de la réception de la pièce pour se rétracter. [À VALIDER]",
+            "Modalités de retour (adresse, frais, état de la pièce, délai de remboursement) : [À COMPLÉTER]"
           ]
         },
         {
@@ -439,6 +441,45 @@
         {
           "titre": "Tes droits",
           "texte": "Tu peux demander l'accès, la rectification, l'effacement ou la portabilité de tes données, ou t'opposer à leur traitement, en écrivant à [À REMPLIR]. Tu peux aussi saisir la CNIL (cnil.fr)."
+        }
+      ]
+    },
+    "livraisonRetours": {
+      "titre": "Livraison et retours",
+      "sections": [
+        {
+          "titre": "Expédition",
+          "texte": "Expédition sous 2 jours ouvrés après paiement."
+        },
+        {
+          "titre": "Emballage",
+          "texte": "Carton triple cannelure, mousses de calage, papier kraft."
+        },
+        {
+          "titre": "Transporteur",
+          "texte": "DHL ou UPS."
+        },
+        {
+          "titre": "Frais de livraison",
+          "texte": [
+            "53 € TTC pour une livraison en France.",
+            "Livraison hors de France : [À COMPLÉTER]"
+          ]
+        },
+        {
+          "titre": "Délais de transport et suivi",
+          "texte": "[À COMPLÉTER]"
+        },
+        {
+          "titre": "Colis endommagé",
+          "texte": "[À COMPLÉTER]"
+        },
+        {
+          "titre": "Retours",
+          "texte": [
+            "Droit de rétractation de 14 jours à compter de la réception (vente à distance). [À VALIDER]",
+            "Conditions et frais de retour : [À COMPLÉTER]"
+          ]
         }
       ]
     }

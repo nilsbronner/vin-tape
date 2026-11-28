@@ -3,7 +3,7 @@
 // - data-contenu-paragraphes="chemin.vers.liste" → un <p> par entrée
 // Les marqueurs [À REMPLIR], [À VALIDER] et [À DÉFINIR] sont mis en surbrillance.
 
-const MARQUEUR = /(\[À (?:REMPLIR|VALIDER|DÉFINIR)\])/;
+const MARQUEUR = /(\[À (?:REMPLIR|VALIDER|DÉFINIR|COMPLÉTER)\])/;
 
 export function lire(objet, chemin) {
   return chemin.split('.').reduce((o, cle) => (o == null ? undefined : o[cle]), objet);
