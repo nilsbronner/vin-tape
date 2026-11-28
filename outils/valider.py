@@ -38,6 +38,9 @@ if sorted(n for n in numeros if isinstance(n, int)) != list(range(1, 25)):
     doublons = sorted({n for n in numeros if numeros.count(n) > 1})
     err(f'numéros non conformes (attendu 1 à 24, uniques) — manquants : {manquants or "aucun"}, en double : {doublons or "aucun"}')
 
+ids = [p.get('id') for p in pieces]
+if len(set(ids)) != len(ids) or None in ids:
+    err('« id » manquant ou en double')
 combinaisons = set()
 for p in pieces:
     n = p.get('numero', '?')
@@ -49,6 +52,10 @@ for p in pieces:
     if p.get('version') not in VERSIONS:
         err(f'{nom} : version inconnue « {p.get("version")} » (connues : {", ".join(sorted(VERSIONS))})')
     combinaisons.add((p.get('couleur'), p.get('version')))
+    if p.get('prix') != 850:
+        avert(f'{nom} : prix {p.get("prix")} (attendu 850)')
+    if p.get('aTrouver'):
+        avert(f'{nom} : informations à trouver : {", ".join(p.get("champsATrouver", []))}')
     if p.get('statut') not in STATUTS:
         err(f'{nom} : statut « {p.get("statut")} » invalide (disponible ou vendue)')
     lien = p.get('lienPaiement', '')
