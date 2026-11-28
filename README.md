@@ -65,7 +65,7 @@ Les vraies photos sont dans le champ `"photos"` de chaque pièce (`pieces.json`)
 
 Pour en ajouter : original dans `/originals/`, puis `python3 outils/optimiser_photos.py --dossier assets/pieces/photos originals/IMG_1234.jpg`, puis ajouter la ligne dans `"photos"`. Les photos de face et de dos actuelles sont recadrées depuis les photos du 6 novembre par `outils/extraire_photos.py`.
 
-**Dimensions et poids** : `contenu.json` → `"ficheTechnique.dimensionsMm"` (412 × 235 × 200 mm) et `"ficheTechnique.poidsKg"` (6,3). Ils remplissent la fiche technique et les fiches des pièces. Les modèles 3D `-v6.glb` sont construits à cette taille réelle (échelle 1, indispensable pour Scene Viewer sur Android) ; les `-v5` restent dans le dépôt en secours. Une valeur à confirmer porte `"<champ>ATrouver": true` et s'affiche avec [À VALIDER].
+**Dimensions et poids** : `contenu.json` → `"ficheTechnique.dimensionsMm"` (412 × 235 × 200 mm) et `"ficheTechnique.poidsKg"` (6,3). Ils remplissent la fiche technique et les fiches des pièces. Les modèles 3D `-v7.glb` sont construits à cette taille réelle (échelle 1, indispensable pour Scene Viewer sur Android) à partir des photos de face et de dos du shooting ; les `-v5` restent dans le dépôt en secours. Les 235 mm sont la hauteur pieds compris, sans les boutons du dessus (+ 20 mm), d'après la mesure des photos de face. Une valeur à confirmer porte `"<champ>ATrouver": true` et s'affiche avec [À VALIDER].
 
 ## Photos du shooting (24 novembre 2026)
 
@@ -185,13 +185,13 @@ Chaque pièce a, dans `pieces.json` :
 - `"images.packshot"` : le visuel détouré du catalogue et du hero (WebP transparent) ;
 - `"modele3d"` : le modèle 3D (`.glb`) utilisé par « Chez toi, en vrai » et la réalité augmentée.
 
-Ils sont fabriqués à partir des vraies photos par `outils/generer_modeles.py` (façade redressée et plaquée sur un caisson aux bonnes proportions). Pour ajouter une pièce : mettre ses photos dans `/originals/` (ignoré par git), noter les 4 coins de sa façade dans `outils/pieces-photos.json`, l'ajouter à `PIECES` dans le script, puis :
+Ils sont fabriqués à partir des vraies photos par `outils/generer_modeles.py` (façade redressée et plaquée sur un caisson aux bonnes proportions). Les coins des façades et des dos sont dans `outils/pieces-photos.json` (photos du shooting `NBP-xx`, détectés automatiquement ; ils s'adaptent seuls aux exports HD). Pour ajouter une pièce : noter les 4 coins de sa façade dans ce fichier, l'ajouter à `PIECES` dans le script, puis :
 
 ```bash
 python3 outils/generer_modeles.py
 ```
 
-Les packshots sont des rendus du modèle 3D (voir `assets/pieces/LISEZMOI.md`). Sans visuel, la carte affiche « Photo à venir ».
+Les packshots (`packshot-<pièce>-v7.webp`) sont des rendus du modèle 3D : `node outils/packshots.js` avec un serveur local, puis `python3 outils/generer_epingles.py` (changer `VERSION` dans les deux scripts pour que le cache se renouvelle) (voir `assets/pieces/LISEZMOI.md`). Sans visuel, la carte affiche « Photo à venir ».
 
 La réalité augmentée marche sur iPhone (Quick Look) et Android (Scene Viewer ou WebXR). Sur ordinateur, on fait tourner la pièce en 3D. La bibliothèque `assets/vendor/model-viewer-4.4.0.min.js` (Google, licence Apache 2.0) n'est chargée qu'à l'approche de la section.
 
