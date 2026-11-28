@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SORTIE = os.path.join(RACINE, 'assets', 'epingles')
-VERSION = 'v1'
+VERSION = 'v2'
 L, H = 1000, 1500
 FOND = (243, 238, 228)
 TEXTE = (34, 31, 27)
@@ -52,7 +52,7 @@ def epingle(piece, palette, noms_versions):
     w = d.textlength(titre.upper(), font=f_titre)
     d.text(((L - w) / 2, H - 300), titre.upper(), font=f_titre, fill=TEXTE)
     version = noms_versions.get(piece['version'], {}).get('nom', piece['version'])
-    sous = f"{piece['couleur']} · {version}".upper()
+    sous = f"{piece.get('nomColoris') or piece['couleur']}".upper()
     w = d.textlength(sous, font=f_sous)
     d.text(((L - w) / 2, H - 150), sous, font=f_sous, fill=DISCRET)
     haut = 'PREMIÈRE ÉDITION · 24 PIÈCES · EAZ'
