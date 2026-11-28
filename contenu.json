@@ -22,7 +22,7 @@
     "produit": "Enceinte connectée Bluetooth · 24 pièces numérotées",
     "signature": "Une œuvre d'EAZ",
     "bouton": "Découvrir les 24 pièces",
-    "legendePhoto": "EAZ (Thierry Raynaud) · Vin’tape Low-Noise rouge"
+    "legendePhoto": "EAZ (Thierry Raynaud) · Vin’tape Red Red Wine"
   },
   "lancement": {
     "_note": "Compte à rebours du hero. date = moment du lancement (heure de Paris, +01:00 en hiver). Une fois la date passée, le compte à rebours disparaît et « ouvert » s'affiche.",
@@ -153,7 +153,9 @@
       "produit-3-4": "photo, vue de trois-quarts",
       "face": "photo, vue de face",
       "arriere": "photo, vue de dos"
-    }
+    },
+    "coloris": "Coloris",
+    "reference": "Référence"
   },
   "livraison": {
     "piste": "B2",
@@ -291,7 +293,7 @@
     "texte": "24 pièces numérotées, chacune unique. Quand elle est partie, elle est partie.",
     "bouton": "Choisir ma pièce",
     "contactTitre": "Une question ?",
-    "contactEmail": "[À REMPLIR]",
+    "contactEmail": "contact@eaz-factory.com",
     "contactTexte": "Écris-nous, on te répond vite.",
     "tva": "TVA incluse"
   },
@@ -333,16 +335,16 @@
         {
           "titre": "Éditeur du site",
           "texte": [
-            "Éditeur : [À COMPLÉTER] (personne ou entité qui édite le site).",
+            "Éditeur : EAZ-Factory, Thierry Raynaud, Strasbourg. [À VALIDER]",
             "Adresse : [À COMPLÉTER]",
             "SIRET : [À COMPLÉTER]",
-            "Contact : [À COMPLÉTER]"
+            "Contact : contact@eaz-factory.com"
           ]
         },
         {
           "titre": "Entité de vente",
           "texte": [
-            "Les pièces sont vendues par : [À COMPLÉTER] (nom, forme juridique).",
+            "Les pièces sont vendues par : EAZ-Factory (Thierry Raynaud) ; structure juridique de vente (raison sociale, forme juridique) : [À COMPLÉTER]",
             "Adresse : [À COMPLÉTER]",
             "SIRET : [À COMPLÉTER]",
             "N° de TVA intracommunautaire : [À COMPLÉTER]"
@@ -350,7 +352,7 @@
         },
         {
           "titre": "Directeur de la publication",
-          "texte": "[À COMPLÉTER]"
+          "texte": "Thierry Raynaud. [À VALIDER]"
         },
         {
           "titre": "Conception du site et photographies",
@@ -370,55 +372,113 @@
       "titre": "Conditions générales de vente",
       "sections": [
         {
-          "titre": "1. Objet",
-          "texte": "Les présentes conditions régissent la vente à distance des enceintes Vin'tape (première édition de 24 pièces) sur ce site, entre le vendeur et tout acheteur consommateur. [À VALIDER]"
+          "titre": "1. Objet et champ d'application",
+          "texte": [
+            "Les présentes conditions générales de vente (CGV) s'appliquent à la vente à distance, sur ce site, des enceintes Vin'tape de la première édition (24 pièces uniques et numérotées), entre le vendeur désigné à l'article 2 et toute personne physique agissant en qualité de consommateur (« l'acheteur »).",
+            "Toute commande implique l'acceptation sans réserve des CGV en vigueur au jour de la commande. Elles sont consultables à tout moment sur cette page et peuvent être enregistrées ou imprimées."
+          ]
         },
         {
           "titre": "2. Vendeur",
-          "texte": "Entité de vente : [À COMPLÉTER]. Adresse : [À COMPLÉTER]. SIRET : [À COMPLÉTER]. N° de TVA intracommunautaire : [À COMPLÉTER]. Contact : [À COMPLÉTER]"
+          "texte": [
+            "EAZ-Factory, Thierry Raynaud, artiste plasticien, Strasbourg.",
+            "Structure juridique de vente (raison sociale, forme juridique) : [À COMPLÉTER]",
+            "Adresse : [À COMPLÉTER]",
+            "SIRET : [À COMPLÉTER] · N° de TVA intracommunautaire : [À COMPLÉTER]",
+            "Contact : contact@eaz-factory.com"
+          ]
         },
         {
           "titre": "3. Produits",
-          "texte": "Chaque enceinte Vin'tape est une pièce unique, numérotée de 1 à 24. Les photos et visuels 3D sont aussi fidèles que possible ; de légères différences de teinte peuvent exister selon l'écran. [À VALIDER]"
+          "texte": [
+            "Chaque enceinte Vin'tape est une pièce unique, conçue et assemblée à Strasbourg par EAZ, et numérotée de 1 à 24. Ses caractéristiques essentielles (coloris, étiquette, caisson, dimensions, poids, caractéristiques audio) figurent sur sa fiche et dans la fiche technique du site.",
+            "Enceinte connectée Bluetooth 5.0 avec entrée jack 3,5 mm, alimentée sur prise secteur (pas de batterie).",
+            "Les photographies et les visuels 3D sont aussi fidèles que possible ; de légères différences de teinte peuvent exister selon l'écran. Chaque pièce étant fabriquée à la main, de petites variations d'aspect font partie de son caractère et ne constituent pas un défaut."
+          ]
         },
         {
           "titre": "4. Prix",
-          "texte": "Le prix est de 850 € TTC par pièce, TVA incluse. Les frais de livraison sont de 53 € TTC pour une livraison en France. Livraison hors de France : [À COMPLÉTER]."
+          "texte": [
+            "Le prix de chaque pièce est de 850 € TTC, toutes taxes comprises (TVA française incluse).",
+            "Les frais de livraison s'ajoutent au prix : 53 € TTC pour une livraison en France. Livraison hors de France : [À COMPLÉTER]",
+            "Le prix total (pièce et livraison) est indiqué avant le paiement. Le prix applicable est celui affiché au moment de la commande."
+          ]
         },
         {
-          "titre": "5. Commande et paiement",
-          "texte": "La commande se fait en cliquant sur « Réserver cette pièce », qui ouvre une page de paiement sécurisée Stripe propre à la pièce. Le paiement est exigé à la commande. La vente est conclue à la validation du paiement ; une confirmation est envoyée par e-mail. [À VALIDER]"
+          "titre": "5. Commande",
+          "texte": [
+            "Les commandes sont ouvertes à la date annoncée sur le site. Avant cette date, aucune commande ne peut être passée ; le bouton « Être prévenu de l'ouverture » permet seulement d'écrire au vendeur.",
+            "Pour commander, l'acheteur clique sur « Acheter » depuis la fiche de la pièce choisie. Il est dirigé vers une page de paiement sécurisée propre à cette pièce, où il vérifie le détail et le prix total de sa commande, renseigne ses coordonnées et son adresse de livraison, puis confirme son paiement.",
+            "La vente est conclue à la validation du paiement. L'acheteur reçoit une confirmation par e-mail récapitulant sa commande ; ce message, accompagné des présentes CGV, vaut confirmation du contrat.",
+            "Chaque pièce n'existant qu'en un exemplaire, elle est vendue au premier acheteur dont le paiement est validé. Si, par exception, une même pièce était payée deux fois, le second paiement serait intégralement remboursé dans les meilleurs délais et au plus tard sous 14 jours, et l'acheteur concerné en serait informé par e-mail."
+          ]
         },
         {
-          "titre": "6. Disponibilité",
-          "texte": "Chaque pièce n'existe qu'en un exemplaire. Si une même pièce était payée deux fois, le second acheteur serait intégralement remboursé sous [À DÉFINIR] jours. [À VALIDER]"
+          "titre": "6. Paiement",
+          "texte": [
+            "Le paiement s'effectue en ligne, en totalité au moment de la commande, par l'intermédiaire du prestataire de paiement sécurisé Stripe. Le vendeur n'a jamais accès aux données bancaires de l'acheteur.",
+            "Moyens de paiement acceptés : ceux proposés sur la page de paiement (carte bancaire notamment)."
+          ]
         },
         {
           "titre": "7. Livraison",
-          "texte": "Voir la page « Livraison et retours »."
+          "texte": [
+            "La pièce est expédiée dans les 2 jours ouvrés suivant la validation du paiement, par DHL ou UPS, dans un carton triple cannelure avec mousses de calage, lui-même emballé dans du papier kraft. Elle est livrée à l'adresse indiquée par l'acheteur lors de la commande.",
+            "Sauf délai différent indiqué au moment de la commande, la livraison intervient au plus tard 30 jours après la conclusion du contrat. À défaut, l'acheteur peut résoudre la vente dans les conditions des articles L216-6 et suivants du Code de la consommation.",
+            "Les risques de perte ou d'endommagement sont transférés à l'acheteur au moment où il prend physiquement possession de la pièce.",
+            "À la réception, l'acheteur est invité à vérifier l'état du colis en présence du livreur, à noter toute réserve précise sur le bon de livraison en cas de dommage apparent, et à en informer le vendeur par e-mail, photos à l'appui, dans les meilleurs délais.",
+            "Le détail figure sur la page « Livraison et retours »."
+          ]
         },
         {
           "titre": "8. Droit de rétractation",
           "texte": [
-            "Conformément à l'article L221-18 du Code de la consommation, l'acheteur dispose de 14 jours à compter de la réception de la pièce pour se rétracter. [À VALIDER]",
-            "Modalités de retour (adresse, frais, état de la pièce, délai de remboursement) : [À COMPLÉTER]"
+            "Conformément aux articles L221-18 et suivants du Code de la consommation, l'acheteur dispose d'un délai de 14 jours à compter du jour où il reçoit la pièce pour se rétracter, sans avoir à justifier de motif ni à payer de pénalité.",
+            "Pour exercer ce droit, l'acheteur informe le vendeur de sa décision avant l'expiration du délai, par une déclaration dénuée d'ambiguïté envoyée à contact@eaz-factory.com, par exemple au moyen du modèle de formulaire figurant à l'article 13.",
+            "L'acheteur renvoie la pièce, complète et dans son emballage d'origine, sans retard excessif et au plus tard 14 jours après avoir communiqué sa décision. Adresse de retour : [À COMPLÉTER]. Les frais de retour sont à la charge de l'acheteur. [À VALIDER]",
+            "Le vendeur rembourse la totalité des sommes versées, frais de livraison initiaux compris (sur la base du tarif standard de 53 € TTC), au plus tard 14 jours après avoir été informé de la décision de rétractation. Il peut différer le remboursement jusqu'à la récupération de la pièce ou jusqu'à ce que l'acheteur ait fourni une preuve de son expédition. Le remboursement se fait par le même moyen de paiement que celui utilisé pour la commande.",
+            "La responsabilité de l'acheteur peut être engagée en cas de dépréciation de la pièce résultant de manipulations autres que celles nécessaires pour établir sa nature, ses caractéristiques et son bon fonctionnement."
           ]
         },
         {
           "titre": "9. Garanties légales",
-          "texte": "La pièce bénéficie de la garantie légale de conformité (articles L217-3 et suivants du Code de la consommation) et de la garantie des vices cachés (articles 1641 et suivants du Code civil). [À VALIDER]"
+          "texte": [
+            "Indépendamment du droit de rétractation, la pièce bénéficie de la garantie légale de conformité (articles L217-3 et suivants du Code de la consommation) et de la garantie des vices cachés (articles 1641 et suivants du Code civil).",
+            "Garantie légale de conformité : l'acheteur dispose d'un délai de deux ans à compter de la délivrance de la pièce pour obtenir la mise en œuvre de la garantie en cas d'apparition d'un défaut de conformité. Pendant ce délai, il n'est tenu d'établir que l'existence du défaut, et non la date de son apparition. La garantie donne droit à la réparation ou au remplacement de la pièce dans un délai de trente jours suivant la demande, sans frais ni inconvénient majeur. La pièce étant unique, un remplacement à l'identique peut être impossible : la réparation est alors privilégiée. Si la réparation ou le remplacement est impossible, ou n'est pas réalisé dans ces conditions, l'acheteur a droit à une réduction du prix ou à la résolution de la vente avec remboursement intégral contre restitution de la pièce. Tout bien réparé dans le cadre de la garantie bénéficie d'une extension de six mois de celle-ci.",
+            "Garantie des vices cachés : l'acheteur peut agir dans un délai de deux ans à compter de la découverte du vice, et choisir entre la résolution de la vente ou une réduction du prix.",
+            "Pour toute demande : contact@eaz-factory.com."
+          ]
         },
         {
-          "titre": "10. Données personnelles",
-          "texte": "Voir la politique de confidentialité."
+          "titre": "10. Responsabilité",
+          "texte": "Le vendeur ne saurait être tenu responsable des dommages résultant d'une utilisation de l'enceinte non conforme à sa destination (usage domestique, en intérieur, sur une prise secteur adaptée), ni de l'inexécution du contrat due à un cas de force majeure."
         },
         {
-          "titre": "11. Médiation de la consommation",
-          "texte": "En cas de litige, l'acheteur peut recourir gratuitement au médiateur de la consommation : [À REMPLIR]."
+          "titre": "11. Propriété intellectuelle",
+          "texte": "Le design des enceintes Vin'tape, les étiquettes et les œuvres présentées sur le site sont la propriété d'EAZ. L'achat d'une pièce ne transfère aucun droit de reproduction. Les photographies du site sont protégées : © 2026 Nils Bronner · Tous droits réservés."
         },
         {
-          "titre": "12. Droit applicable",
-          "texte": "Les présentes conditions sont soumises au droit français. [À VALIDER]"
+          "titre": "12. Données personnelles",
+          "texte": "Les données collectées lors de la commande servent uniquement à son traitement, à la livraison et à la relation avec l'acheteur. Voir la politique de confidentialité."
+        },
+        {
+          "titre": "13. Modèle de formulaire de rétractation",
+          "texte": [
+            "À l'attention de EAZ-Factory, contact@eaz-factory.com :",
+            "Je vous notifie par la présente ma rétractation du contrat portant sur la vente de l'enceinte Vin'tape n° ……, commandée le …… / reçue le …… .",
+            "Nom : …… · Adresse : …… · Date : …… · Signature (uniquement en cas de notification sur papier) : ……"
+          ]
+        },
+        {
+          "titre": "14. Réclamations et médiation",
+          "texte": [
+            "Toute réclamation peut être adressée à contact@eaz-factory.com. Le vendeur s'engage à y répondre dans les meilleurs délais.",
+            "En cas de litige non résolu, l'acheteur peut recourir gratuitement au médiateur de la consommation suivant : [À COMPLÉTER] (nom, adresse, site internet). Le médiateur ne peut être saisi qu'après une réclamation écrite préalable auprès du vendeur."
+          ]
+        },
+        {
+          "titre": "15. Droit applicable",
+          "texte": "Les présentes CGV sont soumises au droit français. À défaut de résolution amiable, le litige sera porté devant les juridictions compétentes dans les conditions du droit commun ; le consommateur peut saisir, à son choix, la juridiction du lieu où il demeurait au moment de la conclusion du contrat ou de la survenance du fait dommageable."
         }
       ]
     },
@@ -427,7 +487,7 @@
       "sections": [
         {
           "titre": "Responsable du traitement",
-          "texte": "EAZ (Thierry Raynaud). Contact : [À REMPLIR]"
+          "texte": "EAZ (Thierry Raynaud). Contact : contact@eaz-factory.com"
         },
         {
           "titre": "Ce site ne dépose aucun cookie",
@@ -451,7 +511,7 @@
         },
         {
           "titre": "Tes droits",
-          "texte": "Tu peux demander l'accès, la rectification, l'effacement ou la portabilité de tes données, ou t'opposer à leur traitement, en écrivant à [À REMPLIR]. Tu peux aussi saisir la CNIL (cnil.fr)."
+          "texte": "Tu peux demander l'accès, la rectification, l'effacement ou la portabilité de tes données, ou t'opposer à leur traitement, en écrivant à contact@eaz-factory.com. Tu peux aussi saisir la CNIL (cnil.fr)."
         }
       ]
     },
@@ -479,17 +539,24 @@
         },
         {
           "titre": "Délais de transport et suivi",
-          "texte": "[À COMPLÉTER]"
+          "texte": [
+            "Un numéro de suivi est communiqué par e-mail à l'expédition. [À VALIDER]",
+            "Délai de transport indicatif : [À COMPLÉTER]"
+          ]
         },
         {
           "titre": "Colis endommagé",
-          "texte": "[À COMPLÉTER]"
+          "texte": [
+            "Vérifie l'état du colis à la livraison, en présence du livreur. En cas de dommage apparent, note des réserves précises sur le bon de livraison.",
+            "Préviens-nous au plus vite à contact@eaz-factory.com, avec des photos du colis et de la pièce."
+          ]
         },
         {
           "titre": "Retours",
           "texte": [
-            "Droit de rétractation de 14 jours à compter de la réception (vente à distance). [À VALIDER]",
-            "Conditions et frais de retour : [À COMPLÉTER]"
+            "Droit de rétractation de 14 jours à compter de la réception (vente à distance), dans les conditions de l'article 8 des CGV.",
+            "Pour l'exercer, écris à contact@eaz-factory.com.",
+            "Adresse de retour : [À COMPLÉTER]. Frais de retour à la charge de l'acheteur. [À VALIDER]"
           ]
         }
       ]

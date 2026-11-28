@@ -12,17 +12,21 @@ export async function chargerPhotos() {
 }
 
 const publiee = (p) => p && p.publier !== false && Array.isArray(p.tailles) && p.tailles.length;
-const chemin = (p, w) => `/img/shooting/nbp-${String(p.nbp).padStart(2, '0')}-${w}.webp`;
+// cle : recadrage (ex. « 60-bobines ») ; sinon le numéro NBP sur 2 chiffres.
+const cle = (p) => p.cle || String(p.nbp).padStart(2, '0');
+const chemin = (p, w) => `/img/shooting/nbp-${cle(p)}-${w}.webp`;
 
-export function trouver(donnees, nbp) {
-  return (donnees.photos || []).find((p) => p.nbp === nbp && publiee(p)) || null;
+// ref : numéro NBP (photo entière) ou clé de recadrage (« 60-vis »).
+export function trouver(donnees, ref) {
+  const ok = (p) => (typeof ref === 'string' ? p.cle === ref : p.nbp === ref && !p.cle);
+  return (donnees.photos || []).find((p) => ok(p) && publiee(p)) || null;
 }
 
 // Photos d'une pièce, dans l'ordre : 3/4, face, arrière, ambiance, portrait.
 const ORDRE = ['produit-3-4', 'face', 'arriere', 'detail-macro', 'ambiance', 'portrait-artiste'];
 export function photosDePiece(donnees, pieceId) {
   return (donnees.photos || [])
-    .filter((p) => p.pieceId === pieceId && publiee(p))
+    .filter((p) => p.pieceId === pieceId && !p.cle && publiee(p))
     .sort((a, b) => ORDRE.indexOf(a.type) - ORDRE.indexOf(b.type) || a.nbp - b.nbp);
 }
 

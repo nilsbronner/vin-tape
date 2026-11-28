@@ -79,6 +79,8 @@ python3 outils/pipeline_shooting.py
 
 Pour passer aux **exports HD**, remplacer les JPEG sous les mêmes noms et relancer la commande : les noms des WebP ne changent pas, et `/img/` n'est pas en cache long, donc rien d'autre à modifier.
 
+**Plans serrés** : un recadrage se déclare dans `photos.json` avec `"cle"` (ex. `"60-vis"`) et `"recadrage": {"source": 60, "zone": [x0, y0, x1, y1]}` (fractions de la photo, donc valables pour les exports HD) ; le même script le génère.
+
 Une photo s'affiche dans la fiche d'une pièce si son `pieceId` correspond à l'`id` de la pièce et que son type est `produit-3-4`, `face` ou `arriere`.
 
 ## Livraison et paiement
