@@ -1,0 +1,1275 @@
+{
+ "_note": "Photos du shooting du 24 novembre 2026 (Nils Bronner · Grub Studio). type : portrait-artiste, produit-3-4, face, arriere, detail-macro, ambiance. pieceId seulement si la pièce est identifiable à coup sûr ; aValider = à confirmer. publier: false = jamais générée ni affichée. Les images sont générées par outils/pipeline_shooting.py dans /img/shooting/.",
+ "selection": {
+  "hero": 73,
+  "artiste": 73,
+  "details": [
+   60,
+   61,
+   62,
+   64,
+   65
+  ],
+  "livraison": [
+   75,
+   81
+  ],
+  "calendrierAvent": [
+   60,
+   61,
+   62,
+   64,
+   65,
+   74,
+   76,
+   77
+  ]
+ },
+ "photos": [
+  {
+   "nbp": 1,
+   "fichier": "grub studio_vin’tape_NBP-01.jpg",
+   "type": "face",
+   "pieceId": "menthe-chrome",
+   "coloris": "menthe",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome menthe vue de face, étiquette « B CHROME 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 2,
+   "fichier": "grub studio_vin’tape_NBP-02.jpg",
+   "type": "face",
+   "pieceId": "bleu-lownoise",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise bleu vue de face, étiquette « LOW-NOISE 1 C90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 3,
+   "fichier": "grub studio_vin’tape_NBP-03.jpg",
+   "type": "face",
+   "pieceId": "menthe-lownoise",
+   "coloris": "menthe",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise menthe vue de face, étiquette « LOW-NOISE 1 C60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 4,
+   "fichier": "grub studio_vin’tape_NBP-04.jpg",
+   "type": "face",
+   "pieceId": "vert-chrome",
+   "coloris": "vert",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome vert vue de face, étiquette « B CHROME 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 5,
+   "fichier": "grub studio_vin’tape_NBP-05.jpg",
+   "type": "face",
+   "pieceId": "vert-lownoise",
+   "coloris": "vert",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise vert vue de face, étiquette « LOW-NOISE 1 C60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 6,
+   "fichier": "grub studio_vin’tape_NBP-06.jpg",
+   "type": "face",
+   "pieceId": "vert-alga",
+   "coloris": "vert",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga vert vue de face, étiquette « ALGA SUPER COLOUR 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 7,
+   "fichier": "grub studio_vin’tape_NBP-07.jpg",
+   "type": "face",
+   "pieceId": "rouge-chrome",
+   "coloris": "rouge",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome rouge vue de face, étiquette « A CHROME 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 8,
+   "fichier": "grub studio_vin’tape_NBP-08.jpg",
+   "type": "face",
+   "pieceId": "rouge-lownoise",
+   "coloris": "rouge",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise rouge vue de face, étiquette « LOW-NOISE 2 C90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 9,
+   "fichier": "grub studio_vin’tape_NBP-09.jpg",
+   "type": "face",
+   "pieceId": "menthe-alga",
+   "coloris": "menthe",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga menthe vue de face, étiquette « ALGA SUPER COLOUR 90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 10,
+   "fichier": "grub studio_vin’tape_NBP-10.jpg",
+   "type": "face",
+   "pieceId": "rouge-alga",
+   "coloris": "rouge",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga rouge vue de face, étiquette « ALGA SUPER COLOUR 90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 12,
+   "fichier": "grub studio_vin’tape_NBP-12.jpg",
+   "type": "face",
+   "pieceId": "jaune-lownoise",
+   "coloris": "jaune",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise jaune vue de face, étiquette « LOW-NOISE 2 C60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 13,
+   "fichier": "grub studio_vin’tape_NBP-13.jpg",
+   "type": "face",
+   "pieceId": "jaune-chrome",
+   "coloris": "jaune",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome jaune vue de face, étiquette « A CHROME 90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 14,
+   "fichier": "grub studio_vin’tape_NBP-14.jpg",
+   "type": "face",
+   "pieceId": "bleu-alga",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga bleu vue de face, étiquette « ALGA SUPER COLOUR 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 15,
+   "fichier": "grub studio_vin’tape_NBP-15.jpg",
+   "type": "face",
+   "pieceId": "bleu-chrome",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome bleu vue de face, étiquette « B CHROME 90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 16,
+   "fichier": "grub studio_vin’tape_NBP-16.jpg",
+   "type": "face",
+   "pieceId": "orange-chrome",
+   "coloris": "orange",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome orange vue de face, étiquette « B CHROME 90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 17,
+   "fichier": "grub studio_vin’tape_NBP-17.jpg",
+   "type": "face",
+   "pieceId": "violet-chrome",
+   "coloris": "violet",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome violet vue de face, étiquette « A CHROME 90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 18,
+   "fichier": "grub studio_vin’tape_NBP-18.jpg",
+   "type": "face",
+   "pieceId": "sauge-chrome",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Enceinte cassette Vin'tape chrome sauge vue de face, étiquette « A CHROME 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 19,
+   "fichier": "grub studio_vin’tape_NBP-19.jpg",
+   "type": "face",
+   "pieceId": "orange-alga",
+   "coloris": "orange",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga orange vue de face, étiquette « ALGA SUPER COLOUR 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 20,
+   "fichier": "grub studio_vin’tape_NBP-20.jpg",
+   "type": "face",
+   "pieceId": "violet-alga",
+   "coloris": "violet",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga violet vue de face, étiquette « ALGA SUPER COLOUR 90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 21,
+   "fichier": "grub studio_vin’tape_NBP-21.jpg",
+   "type": "face",
+   "pieceId": "sauge-alga",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Enceinte cassette Vin'tape Alga sauge vue de face, étiquette « ALGA SUPER COLOUR 60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 22,
+   "fichier": "grub studio_vin’tape_NBP-22.jpg",
+   "type": "face",
+   "pieceId": "orange-lownoise",
+   "coloris": "orange",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise orange vue de face, étiquette « LOW-NOISE 1 C90 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 23,
+   "fichier": "grub studio_vin’tape_NBP-23.jpg",
+   "type": "face",
+   "pieceId": "violet-lownoise",
+   "coloris": "violet",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise violet vue de face, étiquette « LOW-NOISE 2 C60 ».",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 24,
+   "fichier": "grub studio_vin’tape_NBP-24.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape sauge avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 25,
+   "fichier": "grub studio_vin’tape_NBP-25.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "violet",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape violet avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 26,
+   "fichier": "grub studio_vin’tape_NBP-26.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "orange",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape orange avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 27,
+   "fichier": "grub studio_vin’tape_NBP-27.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "jaune",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape jaune avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 28,
+   "fichier": "grub studio_vin’tape_NBP-28.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "vert",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape vert avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 29,
+   "fichier": "grub studio_vin’tape_NBP-29.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "rouge",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape rouge avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 30,
+   "fichier": "grub studio_vin’tape_NBP-30.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "menthe",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape menthe avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 31,
+   "fichier": "grub studio_vin’tape_NBP-31.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "bleu",
+   "aValider": true,
+   "alt": "Dos d'une enceinte Vin'tape bleu avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 32,
+   "fichier": "grub studio_vin’tape_NBP-32.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": null,
+   "aValider": true,
+   "alt": "Dos noir d'une enceinte Vin'tape avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 33,
+   "fichier": "grub studio_vin’tape_NBP-33.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": null,
+   "aValider": true,
+   "alt": "Dos blanc d'une enceinte Vin'tape avec l'entrée AUX IN et la prise d'alimentation.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 34,
+   "fichier": "grub studio_vin’tape_NBP-34.jpg",
+   "type": "face",
+   "pieceId": null,
+   "coloris": "orange",
+   "aValider": true,
+   "alt": "Profil d'une enceinte Vin'tape au caisson blanc et à la façade orange.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 35,
+   "fichier": "grub studio_vin’tape_NBP-35.jpg",
+   "type": "produit-3-4",
+   "pieceId": "orange-chrome",
+   "coloris": "orange",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome orange vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 36,
+   "fichier": "grub studio_vin’tape_NBP-36.jpg",
+   "type": "produit-3-4",
+   "pieceId": "sauge-alga",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Enceinte cassette Vin'tape Alga sauge vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 37,
+   "fichier": "grub studio_vin’tape_NBP-37.jpg",
+   "type": "produit-3-4",
+   "pieceId": "menthe-alga",
+   "coloris": "menthe",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga menthe vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 38,
+   "fichier": "grub studio_vin’tape_NBP-38.jpg",
+   "type": "produit-3-4",
+   "pieceId": "rouge-alga",
+   "coloris": "rouge",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga rouge vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 39,
+   "fichier": "grub studio_vin’tape_NBP-39.jpg",
+   "type": "produit-3-4",
+   "pieceId": "jaune-chrome",
+   "coloris": "jaune",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome jaune vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 40,
+   "fichier": "grub studio_vin’tape_NBP-40.jpg",
+   "type": "produit-3-4",
+   "pieceId": "vert-alga",
+   "coloris": "vert",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga vert vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 41,
+   "fichier": "grub studio_vin’tape_NBP-41.jpg",
+   "type": "produit-3-4",
+   "pieceId": "jaune-alga",
+   "coloris": "jaune",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga jaune vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 42,
+   "fichier": "grub studio_vin’tape_NBP-42.jpg",
+   "type": "produit-3-4",
+   "pieceId": "vert-chrome",
+   "coloris": "vert",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome vert vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 43,
+   "fichier": "grub studio_vin’tape_NBP-43.jpg",
+   "type": "produit-3-4",
+   "pieceId": "menthe-chrome",
+   "coloris": "menthe",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome menthe vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 44,
+   "fichier": "grub studio_vin’tape_NBP-44.jpg",
+   "type": "produit-3-4",
+   "pieceId": "rouge-chrome",
+   "coloris": "rouge",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome rouge vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 45,
+   "fichier": "grub studio_vin’tape_NBP-45.jpg",
+   "type": "produit-3-4",
+   "pieceId": "violet-alga",
+   "coloris": "violet",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga violet vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 46,
+   "fichier": "grub studio_vin’tape_NBP-46.jpg",
+   "type": "produit-3-4",
+   "pieceId": "orange-alga",
+   "coloris": "orange",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga orange vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 47,
+   "fichier": "grub studio_vin’tape_NBP-47.jpg",
+   "type": "produit-3-4",
+   "pieceId": "sauge-chrome",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Enceinte cassette Vin'tape chrome sauge vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 48,
+   "fichier": "grub studio_vin’tape_NBP-48.jpg",
+   "type": "produit-3-4",
+   "pieceId": "violet-chrome",
+   "coloris": "violet",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome violet vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 49,
+   "fichier": "grub studio_vin’tape_NBP-49.jpg",
+   "type": "produit-3-4",
+   "pieceId": "bleu-chrome",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape chrome bleu vue de trois-quarts, caisson blanc.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 50,
+   "fichier": "grub studio_vin’tape_NBP-50.jpg",
+   "type": "produit-3-4",
+   "pieceId": "bleu-alga",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Alga bleu vue de trois-quarts, caisson noir mat.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 51,
+   "fichier": "grub studio_vin’tape_NBP-51.jpg",
+   "type": "produit-3-4",
+   "pieceId": "orange-lownoise",
+   "coloris": "orange",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise orange vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 52,
+   "fichier": "grub studio_vin’tape_NBP-52.jpg",
+   "type": "produit-3-4",
+   "pieceId": "bleu-lownoise",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise bleu vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 53,
+   "fichier": "grub studio_vin’tape_NBP-53.jpg",
+   "type": "produit-3-4",
+   "pieceId": "menthe-lownoise",
+   "coloris": "menthe",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise menthe vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 54,
+   "fichier": "grub studio_vin’tape_NBP-54.jpg",
+   "type": "produit-3-4",
+   "pieceId": "rouge-lownoise",
+   "coloris": "rouge",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise rouge vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 55,
+   "fichier": "grub studio_vin’tape_NBP-55.jpg",
+   "type": "produit-3-4",
+   "pieceId": "vert-lownoise",
+   "coloris": "vert",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise vert vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 56,
+   "fichier": "grub studio_vin’tape_NBP-56.jpg",
+   "type": "produit-3-4",
+   "pieceId": "jaune-lownoise",
+   "coloris": "jaune",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise jaune vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 57,
+   "fichier": "grub studio_vin’tape_NBP-57.jpg",
+   "type": "produit-3-4",
+   "pieceId": "violet-lownoise",
+   "coloris": "violet",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise violet vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 58,
+   "fichier": "grub studio_vin’tape_NBP-58.jpg",
+   "type": "produit-3-4",
+   "pieceId": "sauge-lownoise",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Enceinte cassette Vin'tape Low-Noise sauge vue de trois-quarts, caisson de la couleur de la façade.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 59,
+   "fichier": "grub studio_vin’tape_NBP-59.jpg",
+   "type": "detail-macro",
+   "pieceId": null,
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Plaque de réglages sur le dessus d'une enceinte Vin'tape",
+   "publier": false,
+   "raison": "marque et référence de l'amplificateur lisibles"
+  },
+  {
+   "nbp": 60,
+   "fichier": "grub studio_vin’tape_NBP-60.jpg",
+   "type": "detail-macro",
+   "pieceId": "sauge-lownoise",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Détail de la façade Low-Noise sauge avec haut-parleur sous grille et fenêtre à bobines.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 61,
+   "fichier": "grub studio_vin’tape_NBP-61.jpg",
+   "type": "detail-macro",
+   "pieceId": "sauge-lownoise",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Gros plan en plongée sur l'étiquette Low-Noise C90 d'une enceinte Vin'tape sauge.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 62,
+   "fichier": "grub studio_vin’tape_NBP-62.jpg",
+   "type": "detail-macro",
+   "pieceId": "sauge-lownoise",
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Détail de l'étiquette LOW-NOISE et du haut-parleur droit d'une enceinte Vin'tape sauge.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 63,
+   "fichier": "grub studio_vin’tape_NBP-63.jpg",
+   "type": "arriere",
+   "pieceId": null,
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Dos clair d'une enceinte Vin'tape avec entrée AUX IN et prise d'alimentation.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 64,
+   "fichier": "grub studio_vin’tape_NBP-64.jpg",
+   "type": "detail-macro",
+   "pieceId": null,
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Gros plan sur l'entrée AUX IN et la prise d'alimentation au dos d'une enceinte Vin'tape.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 65,
+   "fichier": "grub studio_vin’tape_NBP-65.jpg",
+   "type": "detail-macro",
+   "pieceId": null,
+   "coloris": "sauge",
+   "aValider": true,
+   "alt": "Gros plan sur l'entrée AUX IN et la prise d'alimentation au dos d'une enceinte Vin'tape.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 66,
+   "fichier": "grub studio_vin’tape_NBP-66.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "rouge-lownoise",
+   "coloris": "rouge",
+   "aValider": true,
+   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise rouge devant un fond menthe.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 67,
+   "fichier": "grub studio_vin’tape_NBP-67.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "rouge-lownoise",
+   "coloris": "rouge",
+   "aValider": true,
+   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise rouge devant un fond menthe.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 68,
+   "fichier": "grub studio_vin’tape_NBP-68.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "vert-lownoise",
+   "coloris": "vert",
+   "aValider": true,
+   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise vert devant un fond saumon.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 69,
+   "fichier": "grub studio_vin’tape_NBP-69.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "vert-lownoise",
+   "coloris": "vert",
+   "aValider": true,
+   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise vert devant un fond saumon.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 70,
+   "fichier": "grub studio_vin’tape_NBP-70.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "vert-lownoise",
+   "coloris": "vert",
+   "aValider": true,
+   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise vert devant un fond saumon.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 71,
+   "fichier": "grub studio_vin’tape_NBP-71.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "vert-lownoise",
+   "coloris": "vert",
+   "aValider": true,
+   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise vert devant un fond saumon.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 72,
+   "fichier": "grub studio_vin’tape_NBP-72.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "rouge-lownoise",
+   "coloris": "rouge",
+   "aValider": true,
+   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise rouge devant un fond menthe.",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 73,
+   "fichier": "grub studio_vin’tape_NBP-73.jpg",
+   "type": "portrait-artiste",
+   "pieceId": "rouge-lownoise",
+   "coloris": "rouge",
+   "aValider": false,
+   "alt": "Thierry Raynaud (EAZ) tient une enceinte Vin'tape Low-Noise rouge devant un fond menthe",
+   "largeur": 1365,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280
+   ]
+  },
+  {
+   "nbp": 74,
+   "fichier": "grub studio_vin’tape_NBP-74.jpg",
+   "type": "ambiance",
+   "pieceId": null,
+   "coloris": null,
+   "aValider": false,
+   "alt": "Carton d'emballage kraft marqué VIN'TAPE avec son étiquette de modèles à cocher.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 75,
+   "fichier": "grub studio_vin’tape_NBP-75.jpg",
+   "type": "ambiance",
+   "pieceId": null,
+   "coloris": null,
+   "aValider": false,
+   "alt": "Carton d'emballage Vin'tape en kraft avec autocollant doré pailleté.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 76,
+   "fichier": "grub studio_vin’tape_NBP-76.jpg",
+   "type": "ambiance",
+   "pieceId": null,
+   "coloris": null,
+   "aValider": false,
+   "alt": "Carton d'emballage Vin'tape ouvert, prêt à recevoir une enceinte.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 77,
+   "fichier": "grub studio_vin’tape_NBP-77.jpg",
+   "type": "ambiance",
+   "pieceId": "bleu-lownoise",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Mains glissant une enceinte cassette Vin'tape bleue dans son carton d'emballage.",
+   "largeur": 2048,
+   "hauteur": 2048,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 79,
+   "fichier": "grub studio_vin’tape_NBP-79.jpg",
+   "type": "ambiance",
+   "pieceId": "bleu-lownoise",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Enceinte cassette Vin'tape Low-Noise bleue posée devant son carton ouvert.",
+   "largeur": 2048,
+   "hauteur": 1638,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 80,
+   "fichier": "grub studio_vin’tape_NBP-80.jpg",
+   "type": "ambiance",
+   "pieceId": "bleu-lownoise",
+   "coloris": "bleu",
+   "aValider": true,
+   "alt": "Déballage d'une enceinte cassette Vin'tape bleue de son carton.",
+   "largeur": 2048,
+   "hauteur": 1365,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  },
+  {
+   "nbp": 81,
+   "fichier": "grub studio_vin’tape_NBP-81.jpg",
+   "type": "ambiance",
+   "pieceId": "bleu-lownoise",
+   "coloris": "bleu",
+   "aValider": false,
+   "alt": "Déballage d'une enceinte cassette Vin'tape Low-Noise bleue sortant de son carton doré.",
+   "largeur": 2048,
+   "hauteur": 1638,
+   "tailles": [
+    640,
+    1280,
+    2048
+   ]
+  }
+ ]
+}
