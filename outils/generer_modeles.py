@@ -15,12 +15,16 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(RACINE, 'originals')
 SORTIE_TEX = os.path.join(RACINE, 'assets', 'pieces')
 SORTIE_GLB = os.path.join(RACINE, 'assets', 'modeles')
-VERSION = 'v5'
+VERSION = 'v6'
 
 # Dimensions PROVISOIRES en mètres (à remplacer par les vraies mesures)
-LARGEUR = 0.45
-HAUTEUR = LARGEUR / 1.92        # proportion mesurée sur les photos de face
-PROFONDEUR = 0.24               # caisson profond, à peu près aussi profond que haut
+# Dimensions réelles (fiche technique) : 412 × 235 × 200 mm, lues comme l'encombrement
+# total (pieds et boutons du dessus compris) : c'est la seule lecture cohérente avec
+# les photos, où la façade est 1,92 fois plus large que haute. À confirmer avec Thierry.
+ENCOMBREMENT = (0.412, 0.235, 0.200)
+HAUTEUR_BOUTONS = 0.020         # module de réglages + boutons, au-dessus du caisson
+LARGEUR = ENCOMBREMENT[0]
+PROFONDEUR = ENCOMBREMENT[2] - 0.0065   # moins le relief de façade (cadre 2,5 mm + trapèze 4 mm)
 EPAISSEUR_FACADE = 0.02         # plaque de façade épaisse, bords arrondis
 RAYON_FACADE = 0.006
 RELIEF_CADRE = 0.0025           # cadre surélevé autour de l'étiquette (étiquette en retrait)
@@ -31,6 +35,7 @@ RELIEF_TRAPEZE = 0.004          # trapèze du bas, encore plus en avant
 ETIQUETTE = {'u': (0.05, 0.95), 'v': (0.085, 0.735)}
 TRAPEZE = [(0.225, 0.745), (0.775, 0.745), (0.80, 1.0), (0.20, 1.0)]
 PIEDS = 0.008
+HAUTEUR = ENCOMBREMENT[1] - PIEDS - HAUTEUR_BOUTONS   # façade et caisson
 
 TEINTES = {'blanc': (0.91, 0.90, 0.87), 'noir': (0.11, 0.11, 0.11)}
 FACES_CAISSON = ('dessus', 'cotes', 'dos', 'dessous')
