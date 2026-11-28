@@ -3,9 +3,10 @@
 
 Usage : python3 outils/generer_modeles.py
 Prérequis : pip install opencv-python-headless pillow numpy
-Les photos originales doivent être dans /originals/ (non versionné).
+Sources (non versionnées) : photos du shooting dans assets/photos-shooting/ (« NBP-xx »),
+sinon photos du 6 novembre dans /originals/. Voir outils/pieces-photos.json.
 """
-import io, json, os, sys
+import glob, io, json, os, sys
 import numpy as np, cv2
 from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(__file__))
@@ -13,16 +14,17 @@ from glb import Scene, face_boite, fusion, cylindre, boite_arrondie, prisme
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIG = os.path.join(RACINE, 'originals')
+SHOOTING = os.path.join(RACINE, 'assets', 'photos-shooting')
 SORTIE_TEX = os.path.join(RACINE, 'assets', 'pieces')
 SORTIE_GLB = os.path.join(RACINE, 'assets', 'modeles')
-VERSION = 'v6'
+VERSION = 'v7'
 
-# Dimensions PROVISOIRES en mètres (à remplacer par les vraies mesures)
-# Dimensions réelles (fiche technique) : 412 × 235 × 200 mm, lues comme l'encombrement
-# total (pieds et boutons du dessus compris) : c'est la seule lecture cohérente avec
-# les photos, où la façade est 1,92 fois plus large que haute. À confirmer avec Thierry.
+# Dimensions réelles (fiche technique) : 412 × 235 × 200 mm.
+# Mesure sur les 22 photos de face du shooting (prises de face, à hauteur) : la plaque
+# de façade est 1,845 fois plus large que haute, soit 223 mm de haut, plus 11 mm de pieds
+# = 234 mm. Les 235 mm sont donc la hauteur pieds compris, SANS les boutons du dessus
+# (qui ajoutent environ 20 mm).
 ENCOMBREMENT = (0.412, 0.235, 0.200)
-HAUTEUR_BOUTONS = 0.020         # module de réglages + boutons, au-dessus du caisson
 LARGEUR = ENCOMBREMENT[0]
 PROFONDEUR = ENCOMBREMENT[2] - 0.0065   # moins le relief de façade (cadre 2,5 mm + trapèze 4 mm)
 EPAISSEUR_FACADE = 0.02         # plaque de façade épaisse, bords arrondis
@@ -34,8 +36,10 @@ RELIEF_TRAPEZE = 0.004          # trapèze du bas, encore plus en avant
 # mesurées sur les photos redressées (même dessin pour toutes les pièces).
 ETIQUETTE = {'u': (0.05, 0.95), 'v': (0.085, 0.735)}
 TRAPEZE = [(0.225, 0.745), (0.775, 0.745), (0.80, 1.0), (0.20, 1.0)]
-PIEDS = 0.008
-HAUTEUR = ENCOMBREMENT[1] - PIEDS - HAUTEUR_BOUTONS   # façade et caisson
+PIEDS = 0.011
+HAUTEUR = ENCOMBREMENT[1] - PIEDS   # façade et caisson (0,224 m)
+TEX_L = 1536
+TEX_H = round(TEX_L * HAUTEUR / LARGEUR)   # texture aux proportions réelles de la façade
 
 TEINTES = {'blanc': (0.91, 0.90, 0.87), 'noir': (0.11, 0.11, 0.11)}
 FACES_CAISSON = ('dessus', 'cotes', 'dos', 'dessous')
@@ -62,8 +66,18 @@ def caisson_par_face(config):
         return {f: config.get(f, base) for f in FACES_CAISSON}
     return {f: config for f in FACES_CAISSON}
 
+def source(photo):
+    if photo.startswith('NBP-'):
+        return glob.glob(os.path.join(SHOOTING, f'*{photo}.jpg'))[0]
+    return os.path.join(ORIG, photo + '.jpg')
+
+REF_LARGEUR = {}
+
 def redresser(photo, coins, w, h):
-    im = np.array(ImageOps.exif_transpose(Image.open(os.path.join(ORIG, photo + '.jpg'))).convert('RGB'))
+    im = np.array(ImageOps.exif_transpose(Image.open(source(photo))).convert('RGB'))
+    ref = REF_LARGEUR.get('shooting') if photo.startswith('NBP-') else None
+    if ref and im.shape[1] != ref:  # exports HD : coins repérés sur la version 2048 px
+        coins = [[x * im.shape[1] / ref, y * im.shape[1] / ref] for x, y in coins]
     M = cv2.getPerspectiveTransform(np.array(coins, np.float32),
                                     np.array([(0, 0), (w, 0), (w, h), (0, h)], np.float32))
     return cv2.warpPerspective(im, M, (w, h), flags=cv2.INTER_LANCZOS4)
@@ -80,10 +94,10 @@ def couleur_facade(face):
 
 def modele(cle, config_caisson, donnees):
     f = donnees['faces'][cle]
-    face = redresser(f['photo'], f['coins'], 1536, 800)
+    face = redresser(f['photo'], f['coins'], TEX_L, TEX_H)
     octets_face = jpeg(face)
     apercu = Image.fromarray(face); apercu.thumbnail((1400, 1400))
-    apercu.save(os.path.join(SORTIE_TEX, f'face-{cle}-v1.webp'), 'WEBP', quality=82, method=6)
+    apercu.save(os.path.join(SORTIE_TEX, f'face-{cle}-v2.webp'), 'WEBP', quality=82, method=6)
     couleur = couleur_facade(face)
     faces_caisson = caisson_par_face(config_caisson)
 
@@ -133,7 +147,7 @@ def modele(cle, config_caisson, donnees):
     # Dos : photo de cette pièce si elle existe, sinon photo d'un dos de même couleur
     dos = donnees.get('dos', {}).get(cle) or donnees.get('dos_par_couleur', {}).get(faces_caisson['dos'])
     if dos:
-        t_dos = s.image(jpeg(redresser(dos['photo'], dos['coins'], 1024, 420), 82))
+        t_dos = s.image(jpeg(redresser(dos['photo'], dos['coins'], 1024, round(1024 * HAUTEUR / LARGEUR)), 82))
         prims.append((*caisson['arriere'], s.materiau('dos-photo', texture=t_dos, rugosite=0.5)))
     else:
         prims.append((*caisson['arriere'], mat(faces_caisson['dos'])))
@@ -160,6 +174,7 @@ FACES_TOUTES = ('avant', 'arriere', 'gauche', 'droite', 'dessus', 'dessous')
 if __name__ == '__main__':
     os.makedirs(SORTIE_TEX, exist_ok=True); os.makedirs(SORTIE_GLB, exist_ok=True)
     donnees = json.load(open(os.path.join(os.path.dirname(__file__), 'pieces-photos.json')))
+    REF_LARGEUR['shooting'] = donnees.get('referenceLargeur')
     catalogue = json.load(open(os.path.join(RACINE, 'pieces.json')))
     for piece in catalogue['pieces']:
         cle = f"{piece['couleur']}-{piece['version'].replace('-', '')}"
