@@ -33,7 +33,12 @@ export function initFichePiece({ contenu, pieces, catalogue, photos = {} }) {
         const a = attributsImage(p);
         return { ...a, vignette: a.srcset.split(', ')[0].split(' ')[0], alt: textes.typesPhoto?.[p.type] || '', type: 'photo' };
       });
-    const liste = shooting.concat((piece.photos || []).map((p) => ({ src: p.src || p, alt: p.alt || '', type: 'photo' })));
+    // Photos de base (face / dos) : seulement si le shooting n'a pas déjà cette vue.
+    const vues = new Set(photosDePiece(photos, piece.id).map((p) => p.type));
+    const base = (piece.photos || [])
+      .map((p) => ({ src: p.src || p, alt: p.alt || '', type: 'photo' }))
+      .filter((p) => !(vues.has('face') && p.src.includes('-face-')) && !(vues.has('arriere') && p.src.includes('-dos-')));
+    const liste = shooting.concat(base);
     if (piece.images?.packshot) liste.push({ src: piece.images.packshot, alt: textes.rendu, type: 'rendu' });
     return liste;
   }

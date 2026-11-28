@@ -1,10 +1,13 @@
 {
- "_note": "Photos du shooting du 24 novembre 2026 (Nils Bronner · Grub Studio). type : portrait-artiste, produit-3-4, face, arriere, detail-macro, ambiance. pieceId seulement si la pièce est identifiable à coup sûr ; aValider = à confirmer. publier: false = jamais générée ni affichée. Les images sont générées par outils/pipeline_shooting.py dans /img/shooting/.",
+ "_note": "Photos du shooting du 24 novembre 2026 (Nils Bronner · Grub Studio). type : portrait-artiste, produit-3-4, face, arriere, detail-macro, ambiance. pieceId seulement si la pièce est identifiable à coup sûr ; aValider = à confirmer. publier: false = jamais générée ni affichée. Les images sont générées par outils/pipeline_shooting.py dans /img/shooting/. Recadrages : entrées avec \"cle\" et \"recadrage\" (zone en fractions de la photo source), générés par le même script.",
  "selection": {
   "hero": 73,
   "artiste": 73,
   "details": [
-   60,
+   "60-haut-parleur",
+   "60-bobines",
+   "60-event",
+   "60-vis",
    61,
    62,
    64,
@@ -15,6 +18,10 @@
    81
   ],
   "calendrierAvent": [
+   "60-haut-parleur",
+   "60-bobines",
+   "60-event",
+   "60-vis",
    60,
    61,
    62,
@@ -288,7 +295,7 @@
    "type": "face",
    "pieceId": "sauge-chrome",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Enceinte cassette Vin'tape chrome sauge vue de face, étiquette « A CHROME 60 ».",
    "largeur": 2048,
    "hauteur": 1365,
@@ -336,7 +343,7 @@
    "type": "face",
    "pieceId": "sauge-alga",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Enceinte cassette Vin'tape Alga sauge vue de face, étiquette « ALGA SUPER COLOUR 60 ».",
    "largeur": 2048,
    "hauteur": 1365,
@@ -382,10 +389,10 @@
    "nbp": 24,
    "fichier": "grub studio_vin’tape_NBP-24.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "sauge",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape sauge avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Classic Tape (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -398,10 +405,10 @@
    "nbp": 25,
    "fichier": "grub studio_vin’tape_NBP-25.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "violet",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape violet avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "violet-lownoise",
+   "coloris": "Purple Rain",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Purple Rain (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -414,10 +421,10 @@
    "nbp": 26,
    "fichier": "grub studio_vin’tape_NBP-26.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "orange",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape orange avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "orange-lownoise",
+   "coloris": "Orange Mecanik",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Orange Mecanik (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -430,10 +437,10 @@
    "nbp": 27,
    "fichier": "grub studio_vin’tape_NBP-27.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "jaune",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape jaune avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "jaune-lownoise",
+   "coloris": "Banana Skin",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Banana Skin (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -446,10 +453,10 @@
    "nbp": 28,
    "fichier": "grub studio_vin’tape_NBP-28.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "vert",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape vert avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "vert-lownoise",
+   "coloris": "Green Onions",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Green Onions (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -462,10 +469,10 @@
    "nbp": 29,
    "fichier": "grub studio_vin’tape_NBP-29.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "rouge",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape rouge avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "rouge-lownoise",
+   "coloris": "Red Red Wine",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Red Red Wine (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -478,10 +485,10 @@
    "nbp": 30,
    "fichier": "grub studio_vin’tape_NBP-30.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "menthe",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape menthe avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "menthe-lownoise",
+   "coloris": "Vert Ticale",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Vert Ticale (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -494,10 +501,10 @@
    "nbp": 31,
    "fichier": "grub studio_vin’tape_NBP-31.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "bleu",
-   "aValider": true,
-   "alt": "Dos d'une enceinte Vin'tape bleu avec l'entrée AUX IN et la prise d'alimentation.",
+   "pieceId": "bleu-lownoise",
+   "coloris": "Le Grand Bleu",
+   "aValider": false,
+   "alt": "Dos de l'enceinte Vin'tape Le Grand Bleu (caisson couleur) : entrée AUX IN et prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
    "tailles": [
@@ -512,7 +519,7 @@
    "type": "arriere",
    "pieceId": null,
    "coloris": null,
-   "aValider": true,
+   "aValider": false,
    "alt": "Dos noir d'une enceinte Vin'tape avec l'entrée AUX IN et la prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
@@ -520,7 +527,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "note": "Dos identique sur les 8 pièces de la série (caisson noir = Super Colour, blanc = Chrome) : non attribuable à une pièce."
   },
   {
    "nbp": 33,
@@ -528,7 +536,7 @@
    "type": "arriere",
    "pieceId": null,
    "coloris": null,
-   "aValider": true,
+   "aValider": false,
    "alt": "Dos blanc d'une enceinte Vin'tape avec l'entrée AUX IN et la prise d'alimentation.",
    "largeur": 2048,
    "hauteur": 1365,
@@ -536,7 +544,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "note": "Dos identique sur les 8 pièces de la série (caisson noir = Super Colour, blanc = Chrome) : non attribuable à une pièce."
   },
   {
    "nbp": 34,
@@ -576,7 +585,7 @@
    "type": "produit-3-4",
    "pieceId": "sauge-alga",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Enceinte cassette Vin'tape Alga sauge vue de trois-quarts, caisson noir mat.",
    "largeur": 2048,
    "hauteur": 1365,
@@ -752,7 +761,7 @@
    "type": "produit-3-4",
    "pieceId": "sauge-chrome",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Enceinte cassette Vin'tape chrome sauge vue de trois-quarts, caisson blanc.",
    "largeur": 2048,
    "hauteur": 1365,
@@ -928,7 +937,7 @@
    "type": "produit-3-4",
    "pieceId": "sauge-lownoise",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Enceinte cassette Vin'tape Low-Noise sauge vue de trois-quarts, caisson de la couleur de la façade.",
    "largeur": 2048,
    "hauteur": 1365,
@@ -955,7 +964,7 @@
    "type": "detail-macro",
    "pieceId": "sauge-lownoise",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Détail de la façade Low-Noise sauge avec haut-parleur sous grille et fenêtre à bobines.",
    "largeur": 1365,
    "hauteur": 2048,
@@ -970,7 +979,7 @@
    "type": "detail-macro",
    "pieceId": "sauge-lownoise",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Gros plan en plongée sur l'étiquette Low-Noise C90 d'une enceinte Vin'tape sauge.",
    "largeur": 1365,
    "hauteur": 2048,
@@ -985,7 +994,7 @@
    "type": "detail-macro",
    "pieceId": "sauge-lownoise",
    "coloris": "sauge",
-   "aValider": true,
+   "aValider": false,
    "alt": "Détail de l'étiquette LOW-NOISE et du haut-parleur droit d'une enceinte Vin'tape sauge.",
    "largeur": 1365,
    "hauteur": 2048,
@@ -998,9 +1007,9 @@
    "nbp": 63,
    "fichier": "grub studio_vin’tape_NBP-63.jpg",
    "type": "arriere",
-   "pieceId": null,
-   "coloris": "sauge",
-   "aValider": true,
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
    "alt": "Dos clair d'une enceinte Vin'tape avec entrée AUX IN et prise d'alimentation.",
    "largeur": 1365,
    "hauteur": 2048,
@@ -1013,9 +1022,9 @@
    "nbp": 64,
    "fichier": "grub studio_vin’tape_NBP-64.jpg",
    "type": "detail-macro",
-   "pieceId": null,
-   "coloris": "sauge",
-   "aValider": true,
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
    "alt": "Gros plan sur l'entrée AUX IN et la prise d'alimentation au dos d'une enceinte Vin'tape.",
    "largeur": 1365,
    "hauteur": 2048,
@@ -1028,10 +1037,10 @@
    "nbp": 65,
    "fichier": "grub studio_vin’tape_NBP-65.jpg",
    "type": "detail-macro",
-   "pieceId": null,
-   "coloris": "sauge",
-   "aValider": true,
-   "alt": "Gros plan sur l'entrée AUX IN et la prise d'alimentation au dos d'une enceinte Vin'tape.",
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
+   "alt": "Entrée AUX IN et embase d'alimentation au dos d'une enceinte Vin'tape, vues de face.",
    "largeur": 1365,
    "hauteur": 2048,
    "tailles": [
@@ -1269,6 +1278,102 @@
     640,
     1280,
     2048
+   ]
+  },
+  {
+   "nbp": 60,
+   "cle": "60-vis",
+   "fichier": null,
+   "type": "detail-macro",
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
+   "alt": "Vis inox et pied en caoutchouc dans l'angle de la façade d'une enceinte Vin'tape Classic Tape.",
+   "recadrage": {
+    "source": 60,
+    "zone": [
+     0.0,
+     0.6348,
+     0.3663,
+     1.0
+    ]
+   },
+   "largeur": 500,
+   "hauteur": 748,
+   "tailles": [
+    640
+   ]
+  },
+  {
+   "nbp": 60,
+   "cle": "60-bobines",
+   "fichier": null,
+   "type": "detail-macro",
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
+   "alt": "Fenêtre de la cassette avec ses bobines de bande magnétique, façade Low-Noise Classic Tape.",
+   "recadrage": {
+    "source": 60,
+    "zone": [
+     0.6007,
+     0.1709,
+     1.0,
+     0.5698
+    ]
+   },
+   "largeur": 545,
+   "hauteur": 817,
+   "tailles": [
+    640
+   ]
+  },
+  {
+   "nbp": 60,
+   "cle": "60-haut-parleur",
+   "fichier": null,
+   "type": "detail-macro",
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
+   "alt": "Haut-parleur sous sa grille, à la place de la bobine gauche de la cassette, façade Classic Tape.",
+   "recadrage": {
+    "source": 60,
+    "zone": [
+     0.1319,
+     0.1855,
+     0.5275,
+     0.5811
+    ]
+   },
+   "largeur": 540,
+   "hauteur": 810,
+   "tailles": [
+    640
+   ]
+  },
+  {
+   "nbp": 60,
+   "cle": "60-event",
+   "fichier": null,
+   "type": "detail-macro",
+   "pieceId": "sauge-lownoise",
+   "coloris": "Classic Tape",
+   "aValider": false,
+   "alt": "Évent bass reflex rond au centre de la façade Low-Noise Classic Tape.",
+   "recadrage": {
+    "source": 60,
+    "zone": [
+     0.5714,
+     0.3418,
+     1.0,
+     0.77
+    ]
+   },
+   "largeur": 585,
+   "hauteur": 877,
+   "tailles": [
+    640
    ]
   }
  ]
