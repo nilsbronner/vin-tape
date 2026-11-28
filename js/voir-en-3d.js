@@ -8,8 +8,10 @@ import { choisir, pieceCourante, surChoix } from './selection.js';
 import { boutonReserver } from './catalogue.js';
 
 const BIBLIOTHEQUE = '/assets/vendor/model-viewer-4.4.0.min.js';
-// Dimensions du modèle généré par outils/generer_modeles.py (en cm)
-const MODELE_CM = { largeur: 45, hauteur: 45 / 1.92, profondeur: 24 };
+// Encombrement des modèles v6 générés par outils/generer_modeles.py (en mm) :
+// ils sont à la vraie taille, l'échelle vaut donc 1 (indispensable pour Scene Viewer
+// sur Android, qui ignore l'attribut scale).
+const MODELE_MM = { largeur: 412, hauteur: 235, profondeur: 200 };
 
 export function initVoirEn3D({ contenu, pieces, catalogue }) {
   const racine = document.querySelector('[data-v3d]');
@@ -39,12 +41,12 @@ export function initVoirEn3D({ contenu, pieces, catalogue }) {
   racine.querySelector('[data-v3d-suiv]').addEventListener('click', () => decaler(1));
 
   // Échelle : vraies dimensions si renseignées, sinon dimensions du modèle
-  const dim = contenu.ficheTechnique?.dimensionsCm || {};
-  const echelle = ['largeur', 'hauteur', 'profondeur'].map((k) => (dim[k] ? dim[k] / MODELE_CM[k] : 1));
+  const dim = contenu.ficheTechnique?.dimensionsMm || {};
+  const echelle = ['largeur', 'hauteur', 'profondeur'].map((k) => (dim[k] ? dim[k] / MODELE_MM[k] : 1));
   const note = racine.querySelector('[data-v3d-dimensions]');
   if (note) {
     ecrire(note, dim.largeur && dim.hauteur && dim.profondeur
-      ? `${textes.dimensions} : ${dim.largeur} × ${dim.hauteur} × ${dim.profondeur} cm`
+      ? `${textes.dimensions} : ${dim.largeur} × ${dim.hauteur} × ${dim.profondeur} mm (l × h × p)`
       : textes.dimensionsProvisoires);
   }
 

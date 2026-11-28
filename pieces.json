@@ -51,7 +51,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-menthe-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/menthe-chrome-v5.glb",
+      "modele3d": "/assets/modeles/menthe-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/menthe-chrome-face-v1.webp",
@@ -84,7 +84,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-menthe-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/menthe-alga-v5.glb",
+      "modele3d": "/assets/modeles/menthe-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/menthe-alga-face-v1.webp",
@@ -117,7 +117,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-menthe-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/menthe-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/menthe-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/menthe-lownoise-face-v1.webp",
@@ -150,7 +150,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-sauge-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/sauge-chrome-v5.glb",
+      "modele3d": "/assets/modeles/sauge-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/sauge-chrome-face-v1.webp",
@@ -183,7 +183,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-sauge-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/sauge-alga-v5.glb",
+      "modele3d": "/assets/modeles/sauge-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/sauge-alga-face-v1.webp",
@@ -216,7 +216,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-sauge-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/sauge-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/sauge-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/sauge-lownoise-face-v1.webp",
@@ -249,7 +249,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-orange-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/orange-chrome-v5.glb",
+      "modele3d": "/assets/modeles/orange-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/orange-chrome-face-v1.webp",
@@ -282,7 +282,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-orange-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/orange-alga-v5.glb",
+      "modele3d": "/assets/modeles/orange-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/orange-alga-face-v1.webp",
@@ -315,7 +315,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-orange-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/orange-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/orange-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/orange-lownoise-face-v1.webp",
@@ -348,7 +348,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-vert-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/vert-chrome-v5.glb",
+      "modele3d": "/assets/modeles/vert-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/vert-chrome-face-v1.webp",
@@ -381,7 +381,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-vert-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/vert-alga-v5.glb",
+      "modele3d": "/assets/modeles/vert-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/vert-alga-face-v1.webp",
@@ -414,7 +414,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-vert-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/vert-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/vert-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/vert-lownoise-face-v1.webp",
@@ -447,7 +447,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-bleu-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/bleu-chrome-v5.glb",
+      "modele3d": "/assets/modeles/bleu-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/bleu-chrome-face-v1.webp",
@@ -480,7 +480,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-bleu-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/bleu-alga-v5.glb",
+      "modele3d": "/assets/modeles/bleu-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/bleu-alga-face-v1.webp",
@@ -513,7 +513,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-bleu-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/bleu-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/bleu-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/bleu-lownoise-face-v1.webp",
@@ -546,7 +546,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-rouge-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/rouge-chrome-v5.glb",
+      "modele3d": "/assets/modeles/rouge-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/rouge-chrome-face-v1.webp",
@@ -579,7 +579,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-rouge-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/rouge-alga-v5.glb",
+      "modele3d": "/assets/modeles/rouge-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/rouge-alga-face-v1.webp",
@@ -612,7 +612,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-rouge-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/rouge-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/rouge-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/rouge-lownoise-face-v1.webp",
@@ -645,7 +645,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-violet-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/violet-chrome-v5.glb",
+      "modele3d": "/assets/modeles/violet-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/violet-chrome-face-v1.webp",
@@ -678,7 +678,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-violet-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/violet-alga-v5.glb",
+      "modele3d": "/assets/modeles/violet-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/violet-alga-face-v1.webp",
@@ -711,7 +711,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-violet-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/violet-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/violet-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/violet-lownoise-face-v1.webp",
@@ -744,7 +744,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-jaune-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/jaune-chrome-v5.glb",
+      "modele3d": "/assets/modeles/jaune-chrome-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/jaune-chrome-face-v1.webp",
@@ -777,7 +777,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-jaune-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/jaune-alga-v5.glb",
+      "modele3d": "/assets/modeles/jaune-alga-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/jaune-alga-face-v1.webp",
@@ -810,7 +810,7 @@
       "images": {
         "packshot": "/assets/pieces/packshot-jaune-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/jaune-lownoise-v5.glb",
+      "modele3d": "/assets/modeles/jaune-lownoise-v6.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/jaune-lownoise-face-v1.webp",
