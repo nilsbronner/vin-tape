@@ -87,9 +87,9 @@ if len(combinaisons) != len(pieces):
 try:
     contenu = json.load(open(os.path.join(RACINE, 'contenu.json'), encoding='utf-8'))
     ft = contenu.get('ficheTechnique', {})
-    dim = ft.get('dimensionsCm', {})
+    dim = ft.get('dimensionsMm', {})
     if not all(isinstance(dim.get(k), (int, float)) for k in ('largeur', 'hauteur', 'profondeur')):
-        avert('ficheTechnique.dimensionsCm incomplet : la 3D et la réalité augmentée utilisent des dimensions provisoires')
+        avert('ficheTechnique.dimensionsMm incomplet : la 3D et la réalité augmentée utilisent des dimensions provisoires')
     if not isinstance(ft.get('poidsKg'), (int, float)):
         avert('ficheTechnique.poidsKg non renseigné')
 except (OSError, json.JSONDecodeError) as e:

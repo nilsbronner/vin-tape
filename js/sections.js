@@ -1,6 +1,7 @@
 // Sections simples remplies depuis contenu.json : artiste,
 // fiche technique, avis, contact, pied de page.
 import { creer, contientMarqueur, ecrire } from './contenu.js';
+import { lignesFicheTechnique } from './fiche-technique.js';
 
 export function remplirPortrait(contenu) {
   const figure = document.querySelector('[data-portrait]');
@@ -29,13 +30,7 @@ export function remplirFiche(contenu) {
   const dl = document.querySelector('[data-fiche]');
   if (!dl) return;
   dl.textContent = '';
-  const { dimensionsCm: d = {}, poidsKg } = contenu.ficheTechnique;
-  const calcule = {
-    Dimensions: d.largeur && d.hauteur && d.profondeur ? `${d.largeur} × ${d.hauteur} × ${d.profondeur} cm (l × h × p)` : null,
-    Poids: typeof poidsKg === 'number' ? `${String(poidsKg).replace('.', ',')} kg` : null,
-  };
-  for (const { libelle, valeur: brute } of contenu.ficheTechnique.chiffres || []) {
-    const valeur = calcule[libelle] || brute;
+  for (const [libelle, valeur] of lignesFicheTechnique(contenu.ficheTechnique)) {
     const bloc = creer('div', 'fiche__ligne');
     bloc.append(creer('dt', null, libelle), creer('dd', null, valeur));
     dl.append(bloc);

@@ -1,6 +1,8 @@
 {
   "_noteUrlSite": "Adresse du site (sans / final). Après modification, lancer : python3 outils/appliquer_domaine.py (met à jour canonical, og:url, images de partage, sitemap.xml et robots.txt).",
-  "urlSite": "https://vin-tape-git-main-nils-projects11.vercel.app",
+  "urlSite": "https://vintape.vercel.app",
+  "_noteVente": "venteOuverte = false : aucun bouton n'engage de commande ; les boutons deviennent « Être prévenu de l'ouverture ». Passer à true quand les liens Stripe (lienPaiement de chaque pièce) sont prêts et que l'hébergement autorise la vente.",
+  "venteOuverte": false,
   "_note": "Tous les textes du site. [À REMPLIR] = texte manquant, [À VALIDER] = info à confirmer avant publication. Les marqueurs s'affichent en surbrillance sur le site tant qu'ils sont là.",
   "accroche": "Rewind. Play. Même frisson, vrai son.",
   "_noteAccroche": "Pour changer d'accroche : copier l'une des accrochesPossibles dans \"accroche\". Penser aussi à og:description dans index.html.",
@@ -57,11 +59,11 @@
     "titre": "L'artiste",
     "portrait": {
       "src": "",
-      "alt": "Portrait d'EAZ dans son atelier"
+      "alt": "Thierry Raynaud (EAZ) avec une enceinte Vin'tape rouge, sur fond menthe"
     },
     "texte": [
-      "EAZ, artiste plasticien basé à Strasbourg.",
-      "[À REMPLIR] 3 à 5 lignes sur son parcours, après l'interview."
+      "EAZ (Thierry Raynaud), artiste plasticien à Strasbourg.",
+      "Son atelier était installé sur la péniche Alga ; il travaille désormais dans un local au Parc Gruber."
     ],
     "citation": "[À REMPLIR] Une phrase de l'artiste, tirée de l'interview.",
     "auteurCitation": "EAZ"
@@ -112,7 +114,7 @@
       "[À REMPLIR] La fabrication, étape par étape."
     ],
     "origineTitre": "Origine",
-    "origine": "Conçue et assemblée à la main par EAZ à Strasbourg. Haut-parleurs fabriqués en France ; amplificateur et connectique importés. [À VALIDER]"
+    "origine": "Conçue et assemblée à Strasbourg par EAZ."
   },
   "catalogue": {
     "piste": "B1",
@@ -125,7 +127,10 @@
     "vendue": "Vendue",
     "voir3d": "Voir en 3D",
     "photoAVenir": "Photo à venir",
-    "voirFiche": "Voir la fiche"
+    "voirFiche": "Voir la fiche",
+    "etrePrevenu": "Être prévenu de l'ouverture",
+    "acheter": "Acheter — 850 € TTC",
+    "sujetPrevenu": "Vin'tape : me prévenir de l'ouverture des commandes"
   },
   "fichePiece": {
     "fermer": "Fermer la fiche",
@@ -137,7 +142,9 @@
     "format": "Format",
     "dimensions": "Dimensions",
     "poids": "Poids",
-    "prix": "Prix"
+    "prix": "Prix",
+    "livraison": "Livraison",
+    "livraisonValeur": "53 € TTC en France"
   },
   "livraison": {
     "piste": "B2",
@@ -166,7 +173,7 @@
       },
       {
         "libelle": "Frais de livraison",
-        "valeur": "[À DÉFINIR]"
+        "valeur": "53 € TTC en France"
       }
     ],
     "_notePhotos": "Photos du carton : déposer l'original dans /originals/, lancer outils/optimiser_photos.py, puis renseigner src (ex. /assets/img/carton-1-v1.webp).",
@@ -180,7 +187,8 @@
         "alt": "Une pièce Vin'tape calée dans son emballage"
       }
     ],
-    "photoAVenir": "Photo du carton à venir"
+    "photoAVenir": "Photo du carton à venir",
+    "_noteHorsFrance": "Livraison hors de France : conditions inconnues, rien n'est affiché."
   },
   "ouLeVoir": {
     "piste": "B2",
@@ -208,51 +216,39 @@
     "piste": "B4",
     "titre": "Fiche technique",
     "phraseSon": "[À REMPLIR] Une phrase sur la qualité du son.",
-    "chiffres": [
-      {
-        "libelle": "Connectique",
-        "valeur": "Bluetooth · jack 3,5 mm"
-      },
-      {
-        "libelle": "Alimentation",
-        "valeur": "Secteur"
-      },
-      {
-        "libelle": "Réglages",
-        "valeur": "Basses, aigus, volume"
-      },
-      {
-        "libelle": "Formats",
-        "valeur": "C60 ou C90"
-      },
-      {
-        "libelle": "Versions",
-        "valeur": "Chrome (caisson blanc), Super Colour (caisson noir), Low-Noise (caisson assorti) [À VALIDER]"
-      },
-      {
-        "libelle": "Dimensions",
-        "valeur": "[À VALIDER]"
-      },
-      {
-        "libelle": "Poids",
-        "valeur": "[À VALIDER]"
-      },
-      {
-        "libelle": "Puissance",
-        "valeur": "[À VALIDER]"
-      },
-      {
-        "libelle": "Origine",
-        "valeur": "Haut-parleurs fabriqués en France ; amplificateur et connectique importés. Assemblage à la main par EAZ à Strasbourg. [À VALIDER]"
-      }
-    ],
-    "dimensionsCm": {
-      "_note": "Vraies dimensions en cm (nombres). Elles pilotent la fiche technique, la fiche de chaque pièce, et l'échelle de la 3D et de la réalité augmentée.",
-      "largeur": null,
-      "hauteur": null,
-      "profondeur": null
+    "_noteChiffres": "Fiche technique réelle. dimensionsMm pilote aussi l'échelle de la 3D et de la réalité augmentée.",
+    "dimensionsMm": {
+      "largeur": 412,
+      "hauteur": 235,
+      "profondeur": 200
     },
-    "poidsKg": null
+    "poidsKg": 6.3,
+    "puissance": "2 × 20 W sous 8 Ω",
+    "reponseFrequence": "50 Hz – 20 kHz (± 3 dB)",
+    "entrees": "Jack 3,5 mm stéréo, Bluetooth 5.0",
+    "reglages": "Graves / Aigus",
+    "reglagesATrouver": true,
+    "_noteReglages": "3 boutons sur le dessus : fonction exacte de chacun à confirmer (photo NBP-45).",
+    "hautParleurs": "2 haut-parleurs large bande",
+    "alimentation": "Prise secteur",
+    "faceArriere": "Prise AUX IN et embase d'alimentation",
+    "libelles": {
+      "dimensions": "Dimensions",
+      "poids": "Poids",
+      "puissance": "Puissance",
+      "reponseFrequence": "Réponse en fréquence",
+      "entrees": "Entrées",
+      "reglages": "Réglages",
+      "hautParleurs": "Haut-parleurs",
+      "alimentation": "Alimentation",
+      "faceArriere": "Face arrière",
+      "formats": "Formats",
+      "versions": "Versions",
+      "origine": "Origine"
+    },
+    "formats": "C60 ou C90 (inscrit sur l'étiquette de chaque pièce)",
+    "versions": "Chaque pièce a son propre design d'étiquette : voir la fiche de chaque pièce.",
+    "origine": "Conçue et assemblée à Strasbourg par EAZ."
   },
   "avis": {
     "piste": "B5",
@@ -306,12 +302,17 @@
         "url": "/cgv"
       },
       {
+        "texte": "Livraison et retours",
+        "url": "/livraison-retours"
+      },
+      {
         "texte": "Confidentialité",
         "url": "/confidentialite"
       }
     ],
-    "credit": "Site conçu par Nils Bronner · © 2026 Nils Bronner, tous droits réservés [À VALIDER]",
-    "propriete": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. [À VALIDER]"
+    "credit": "© 2026 Nils Bronner · Tous droits réservés",
+    "propriete": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. [À VALIDER]",
+    "photos": "Photos : Nils Bronner · Grub Studio"
   },
   "legal": {
     "_note": "Pages légales. Contenu à faire relire avant la mise en vente : tout ce qui est [À REMPLIR], [À VALIDER] ou [À DÉFINIR] doit être complété.",

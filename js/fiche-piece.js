@@ -5,16 +5,14 @@ import {
 } from './donnees.js';
 import { creer, ecrire, typo } from './contenu.js';
 import { choisir } from './selection.js';
+import { texteDimensions, textePoids } from './fiche-technique.js';
 import { boutonReserver } from './catalogue.js';
 
 const ancre = (piece) => `piece-${numeroAffiche(piece)}`;
 
 export function ligneDimensions(contenu) {
-  const { dimensionsCm: d = {}, poidsKg } = contenu.ficheTechnique || {};
-  const dims = d.largeur && d.hauteur && d.profondeur
-    ? `${d.largeur} × ${d.hauteur} × ${d.profondeur} cm (l × h × p)` : '';
-  const poids = typeof poidsKg === 'number' ? `${String(poidsKg).replace('.', ',')} kg` : '';
-  return { dims, poids };
+  const ft = contenu.ficheTechnique || {};
+  return { dims: texteDimensions(ft), poids: textePoids(ft) };
 }
 
 export function initFichePiece({ contenu, pieces, catalogue }) {
