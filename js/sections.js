@@ -2,13 +2,17 @@
 // fiche technique, avis, contact, pied de page.
 import { creer, contientMarqueur, ecrire } from './contenu.js';
 import { lignesFicheTechnique } from './fiche-technique.js';
+import { trouver, imageShooting } from './photos.js';
 
-export function remplirPortrait(contenu) {
+export function remplirPortrait(contenu, photos) {
   const figure = document.querySelector('[data-portrait]');
   if (!figure) return;
-  const { src, alt } = contenu.histoire.portrait || {};
+  const { src, alt, nbp } = contenu.histoire.portrait || {};
   figure.textContent = '';
-  if (src) {
+  const shooting = nbp && trouver(photos, nbp);
+  if (shooting) {
+    figure.append(imageShooting(shooting, { sizes: '(min-width: 900px) 40vw, 92vw', alt }));
+  } else if (src) {
     const img = document.createElement('img');
     img.src = src;
     img.alt = alt || '';
@@ -104,7 +108,7 @@ export function remplirPied(contenu) {
   }
 }
 
-export function remplirLivraison(contenu) {
+export function remplirLivraison(contenu, donneesPhotos) {
   const l = contenu.livraison;
   const dl = document.querySelector('[data-livraison-liste]');
   const photos = document.querySelector('[data-livraison-photos]');
@@ -117,9 +121,12 @@ export function remplirLivraison(contenu) {
   }
   if (!photos) return;
   photos.textContent = '';
-  for (const { src, alt } of l.photos || []) {
+  for (const { src, alt, nbp } of l.photos || []) {
     const figure = creer('figure', 'livraison__photo');
-    if (src) {
+    const shooting = nbp && trouver(donneesPhotos, nbp);
+    if (shooting) {
+      figure.append(imageShooting(shooting, { sizes: '(min-width: 900px) 25vw, 46vw', alt }));
+    } else if (src) {
       const img = document.createElement('img');
       img.src = src;
       img.alt = alt || '';
@@ -134,4 +141,21 @@ export function remplirLivraison(contenu) {
     }
     photos.append(figure);
   }
+}
+
+// Galerie « Détails » : gros plans du shooting (photos.json, selection.details).
+export function remplirDetails(contenu, photos) {
+  const cible = document.querySelector('[data-details]');
+  const liste = document.querySelector('[data-details-liste]');
+  const choix = (photos.selection?.details || []).map((n) => trouver(photos, n)).filter(Boolean);
+  if (!cible || !liste) return;
+  if (!choix.length) { cible.hidden = true; return; }
+  liste.textContent = '';
+  liste.setAttribute('aria-label', contenu.savoirFaire.detailsLegende || '');
+  for (const p of choix) {
+    const li = creer('li', 'details__photo');
+    li.append(imageShooting(p, { sizes: '(min-width: 900px) 18vw, 60vw' }));
+    liste.append(li);
+  }
+  cible.hidden = false;
 }

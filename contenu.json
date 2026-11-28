@@ -21,7 +21,8 @@
     "surtitre": "Première édition · 24 pièces numérotées",
     "produit": "Enceinte connectée Bluetooth · 24 pièces numérotées",
     "signature": "Une œuvre d'EAZ",
-    "bouton": "Découvrir les 24 pièces"
+    "bouton": "Découvrir les 24 pièces",
+    "legendePhoto": "EAZ (Thierry Raynaud) · Vin’tape Low-Noise rouge"
   },
   "lancement": {
     "_note": "Compte à rebours du hero. date = moment du lancement (heure de Paris, +01:00 en hiver). Une fois la date passée, le compte à rebours disparaît et « ouvert » s'affiche.",
@@ -58,8 +59,9 @@
     "piste": "A1",
     "titre": "L'artiste",
     "portrait": {
+      "nbp": 73,
       "src": "",
-      "alt": "Thierry Raynaud (EAZ) avec une enceinte Vin'tape rouge, sur fond menthe"
+      "alt": "Thierry Raynaud (EAZ) tient une enceinte Vin'tape Low-Noise rouge devant un fond menthe"
     },
     "texte": [
       "EAZ (Thierry Raynaud), artiste plasticien à Strasbourg.",
@@ -114,7 +116,9 @@
       "[À REMPLIR] La fabrication, étape par étape."
     ],
     "origineTitre": "Origine",
-    "origine": "Conçue et assemblée à Strasbourg par EAZ."
+    "origine": "Conçue et assemblée à Strasbourg par EAZ.",
+    "detailsTitre": "Les détails",
+    "detailsLegende": "Galerie de détails, défilement horizontal"
   },
   "catalogue": {
     "piste": "B1",
@@ -144,7 +148,12 @@
     "poids": "Poids",
     "prix": "Prix",
     "livraison": "Livraison",
-    "livraisonValeur": "53 € TTC en France"
+    "livraisonValeur": "53 € TTC en France",
+    "typesPhoto": {
+      "produit-3-4": "photo, vue de trois-quarts",
+      "face": "photo, vue de face",
+      "arriere": "photo, vue de dos"
+    }
   },
   "livraison": {
     "piste": "B2",
@@ -179,12 +188,14 @@
     "_notePhotos": "Photos du carton : déposer l'original dans /originals/, lancer outils/optimiser_photos.py, puis renseigner src (ex. /assets/img/carton-1-v1.webp).",
     "photos": [
       {
+        "nbp": 75,
         "src": "",
-        "alt": "Le carton d'expédition Vin'tape"
+        "alt": "Carton d'emballage Vin'tape en kraft avec autocollant doré pailleté"
       },
       {
+        "nbp": 81,
         "src": "",
-        "alt": "Une pièce Vin'tape calée dans son emballage"
+        "alt": "Déballage d'une enceinte Vin'tape Low-Noise bleue sortant de son carton"
       }
     ],
     "photoAVenir": "Photo du carton à venir",

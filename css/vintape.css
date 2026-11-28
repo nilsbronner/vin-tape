@@ -1032,3 +1032,53 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: 44px
 @media (min-width: 960px) {
   .v3d__grille { grid-template-columns: minmax(0, 1.6fr) minmax(18rem, 1fr); gap: 3rem; align-items: start; }
 }
+
+/* ==========================================================================
+   Photos du shooting : hero, galerie « Détails »
+   ========================================================================== */
+.hero__piece--photo {
+  aspect-ratio: 4 / 5;
+  width: min(100%, 22rem);
+  margin-inline: auto;
+  animation: none;
+}
+.hero__piece--photo img {
+  object-fit: cover;
+  border-radius: calc(var(--rayon) * 1.4);
+  box-shadow: 0 24px 50px rgb(var(--ombre) / .18);
+}
+@media (min-width: 900px) {
+  .hero__piece--photo { width: min(100%, 28rem); }
+}
+
+.details { margin-top: 3.5rem; }
+.details__titre {
+  font-family: var(--police-mono);
+  font-weight: 500;
+  font-size: .85rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent-fonce);
+  margin-bottom: 1rem;
+}
+.details__liste {
+  display: flex;
+  gap: .9rem;
+  margin: 0; padding: 0 0 .6rem;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+}
+.details__liste:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.details__photo { flex: 0 0 min(62vw, 15rem); scroll-snap-align: start; }
+.details__photo img {
+  width: 100%; height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--rayon);
+}
+@media (min-width: 900px) {
+  .details__liste { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; }
+  .details__photo { flex: none; }
+}

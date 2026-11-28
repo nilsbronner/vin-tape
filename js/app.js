@@ -1,7 +1,7 @@
 import { chargerDonnees, estDisponible } from './donnees.js';
 import { remplirTextes } from './contenu.js';
 import {
-  remplirPortrait, remplirFiche, remplirLivraison, remplirAvis, remplirContact, remplirPied,
+  remplirPortrait, remplirFiche, remplirLivraison, remplirDetails, remplirAvis, remplirContact, remplirPied,
 } from './sections.js';
 import { initRevele } from './revele.js';
 import { initHero } from './hero.js';
@@ -12,6 +12,7 @@ import { initBoutiques } from './boutiques.js';
 import { initFichePiece } from './fiche-piece.js';
 import { initVideos } from './videos.js';
 import { initRebours } from './rebours.js';
+import { chargerPhotos } from './photos.js';
 
 function majCompteurs(pieces) {
   const n = pieces.filter(estDisponible).length;
@@ -42,6 +43,7 @@ function initEntete() {
 async function demarrer() {
   document.documentElement.classList.add('js');
   initEntete();
+  const promessePhotos = chargerPhotos();
   let donnees;
   try {
     donnees = await chargerDonnees();
@@ -51,20 +53,22 @@ async function demarrer() {
     return;
   }
   const { contenu, pieces, catalogue } = donnees;
+  const photos = await promessePhotos;
   remplirTextes(contenu);
-  remplirPortrait(contenu);
+  remplirPortrait(contenu, photos);
   remplirFiche(contenu);
-  remplirLivraison(contenu);
+  remplirLivraison(contenu, photos);
+  remplirDetails(contenu, photos);
   initVideos({ contenu });
   remplirAvis(contenu);
   remplirContact(contenu);
   remplirPied(contenu);
   majCompteurs(pieces);
-  initHero({ pieces, catalogue });
+  initHero({ contenu, pieces, catalogue });
   initRebours({ contenu });
   initIdee({ contenu });
   configurerVente(contenu);
-  const fiche = initFichePiece({ contenu, pieces, catalogue });
+  const fiche = initFichePiece({ contenu, pieces, catalogue, photos });
   initCatalogue({ contenu, pieces, catalogue, ouvrirFiche: fiche.ouvrir });
   initVoirEn3D({ contenu, pieces, catalogue });
   await initBoutiques({ contenu });
