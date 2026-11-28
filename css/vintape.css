@@ -1079,6 +1079,6 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: 44px
   border-radius: var(--rayon);
 }
 @media (min-width: 900px) {
-  .details__liste { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; }
+  .details__liste { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
   .details__photo { flex: none; }
 }

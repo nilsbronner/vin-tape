@@ -154,7 +154,7 @@ export function remplirDetails(contenu, photos) {
   liste.setAttribute('aria-label', contenu.savoirFaire.detailsLegende || '');
   for (const p of choix) {
     const li = creer('li', 'details__photo');
-    li.append(imageShooting(p, { sizes: '(min-width: 900px) 18vw, 60vw' }));
+    li.append(imageShooting(p, { sizes: '(min-width: 900px) 22vw, 60vw' }));
     liste.append(li);
   }
   cible.hidden = false;
