@@ -78,12 +78,13 @@ export function initFichePiece({ contenu, pieces, catalogue }) {
     const { dims, poids } = ligneDimensions(contenu);
     const lignes = [
       [textes.couleur, nomCouleur(catalogue, piece)],
-      [textes.etiquette, nomEtiquette(catalogue, piece)],
+      [textes.etiquette, piece.etiquette || nomEtiquette(catalogue, piece)],
       [textes.caisson, nomCaisson(catalogue, piece).replace(/^caisson /, '').replace(/^./, (c) => c.toUpperCase())],
       [textes.format, piece.format ? `C${piece.format}` : '[À REMPLIR]'],
       [textes.dimensions, dims || '[À VALIDER]'],
       [textes.poids, poids || '[À VALIDER]'],
       [textes.prix, `${contenu.appel.prix}, ${contenu.appel.tva}`],
+      [textes.livraison, textes.livraisonValeur],
     ];
     for (const [k, v] of lignes) {
       if (!v) continue;
@@ -119,8 +120,10 @@ export function initFichePiece({ contenu, pieces, catalogue }) {
     const carte = courante && document.querySelector(`.carte[data-numero="${courante.numero}"] .carte__ouvrir`);
     carte?.focus({ preventScroll: true });
   });
-  // Clic sur le fond : fermer
-  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  // Clic sur le fond, ou sur un lien vers une section de la page : fermer
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog || e.target.closest('a[href^="#"]')) dialog.close();
+  });
 
   const depuisAncre = () => {
     const m = /^#piece-(\d{1,2})$/.exec(location.hash);

@@ -26,6 +26,8 @@ export function initRebours({ contenu }) {
     const reste = cible - Date.now();
     if (reste <= 0) {
       clearInterval(minuteur);
+      // Date passée mais vente pas encore ouverte : on n'annonce rien.
+      if (contenu.venteOuverte !== true) { bloc.remove(); return; }
       compteur.remove();
       bloc.classList.add('rebours--ouvert');
       ecrire(bloc.querySelector('.rebours__titre'), l.ouvert);
