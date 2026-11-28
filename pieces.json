@@ -1,5 +1,5 @@
 {
-  "_note": "24 pièces uniques et numérotées (n° 1 à 24), 850 € TTC chacune. id = identifiant stable (couleur-version). numero : provisoire tant que la liste de Thierry n'est pas reçue. aTrouver / champsATrouver : informations manquantes. statut = disponible ou vendue. lienPaiement = Stripe Payment Link (un par pièce, limité à 1 paiement) : le bouton « Acheter » n'apparaît que si lienPaiement est rempli ET contenu.json → venteOuverte = true. etiquette = description du design d'étiquette de cette pièce. caisson = blanc, noir, assorti ou objet {dessus, cotes, dos, dessous}. photos = vraies photos (WebP).",
+  "_note": "24 pièces uniques et numérotées (n° 1 à 24), 850 € TTC chacune. id = identifiant stable (couleur-version). numero : ordre de la liste des références de Thierry (mail du 18/11/2026). nomColoris et reference : noms et références de Thierry (GB/N = caisson noir, /B = caisson blanc, sans suffixe = caisson couleur). aTrouver / champsATrouver : informations manquantes. statut = disponible ou vendue. lienPaiement = Stripe Payment Link (un par pièce, limité à 1 paiement) : le bouton « Acheter » n'apparaît que si lienPaiement est rempli ET contenu.json → venteOuverte = true. etiquette = description du design d'étiquette de cette pièce. caisson = blanc, noir, assorti ou objet {dessus, cotes, dos, dessous}. photos = vraies photos (WebP).",
   "versions": {
     "chrome": {
       "nom": "Chrome",
@@ -29,479 +29,23 @@
     "violet": "#a68ce0",
     "jaune": "#f2c21b"
   },
-  "nomsCouleurs": {},
+  "nomsCouleurs": {
+    "bleu": "Le Grand Bleu",
+    "jaune": "Banana Skin",
+    "sauge": "Classic Tape",
+    "orange": "Orange Mecanik",
+    "rouge": "Red Red Wine",
+    "menthe": "Vert Ticale",
+    "vert": "Green Onions",
+    "violet": "Purple Rain"
+  },
   "pieces": [
     {
-      "id": "menthe-chrome",
-      "numero": 1,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "menthe",
-      "version": "chrome",
-      "marque": "B",
-      "caisson": "blanc",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-menthe-chrome-v5.webp"
-      },
-      "modele3d": "/assets/modeles/menthe-chrome-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/menthe-chrome-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/menthe-chrome-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "CHROME arc-en-ciel, lettre B, 60"
-    },
-    {
-      "id": "menthe-alga",
-      "numero": 2,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "menthe",
-      "version": "alga",
-      "marque": "2",
-      "caisson": "noir",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-menthe-alga-v5.webp"
-      },
-      "modele3d": "/assets/modeles/menthe-alga-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/menthe-alga-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/menthe-alga-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "ALGA SUPER COLOUR, face 2, 90"
-    },
-    {
-      "id": "menthe-lownoise",
-      "numero": 3,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "menthe",
-      "version": "low-noise",
-      "marque": "1",
-      "caisson": "assorti",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-menthe-lownoise-v5.webp"
-      },
-      "modele3d": "/assets/modeles/menthe-lownoise-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/menthe-lownoise-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/menthe-lownoise-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "LOW-NOISE n° 1, C60"
-    },
-    {
-      "id": "sauge-chrome",
-      "numero": 4,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "sauge",
-      "version": "chrome",
-      "marque": "A",
-      "caisson": "blanc",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-sauge-chrome-v5.webp"
-      },
-      "modele3d": "/assets/modeles/sauge-chrome-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/sauge-chrome-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/sauge-chrome-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "CHROME arc-en-ciel, lettre A, 60"
-    },
-    {
-      "id": "sauge-alga",
-      "numero": 5,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "sauge",
-      "version": "alga",
-      "marque": "1",
-      "caisson": "noir",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-sauge-alga-v5.webp"
-      },
-      "modele3d": "/assets/modeles/sauge-alga-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/sauge-alga-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/sauge-alga-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "ALGA SUPER COLOUR, face 1, 60"
-    },
-    {
-      "id": "sauge-lownoise",
-      "numero": 6,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "sauge",
-      "version": "low-noise",
-      "marque": "2",
-      "caisson": "assorti",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-sauge-lownoise-v5.webp"
-      },
-      "modele3d": "/assets/modeles/sauge-lownoise-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/sauge-lownoise-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/sauge-lownoise-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "LOW-NOISE n° 2, C90"
-    },
-    {
-      "id": "orange-chrome",
-      "numero": 7,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "orange",
-      "version": "chrome",
-      "marque": "B",
-      "caisson": "blanc",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-orange-chrome-v5.webp"
-      },
-      "modele3d": "/assets/modeles/orange-chrome-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/orange-chrome-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/orange-chrome-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "CHROME arc-en-ciel, lettre B, 90"
-    },
-    {
-      "id": "orange-alga",
-      "numero": 8,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "orange",
-      "version": "alga",
-      "marque": "1",
-      "caisson": "noir",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-orange-alga-v5.webp"
-      },
-      "modele3d": "/assets/modeles/orange-alga-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/orange-alga-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/orange-alga-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "ALGA SUPER COLOUR, face 1, 60"
-    },
-    {
-      "id": "orange-lownoise",
-      "numero": 9,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "orange",
-      "version": "low-noise",
-      "marque": "1",
-      "caisson": "assorti",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-orange-lownoise-v5.webp"
-      },
-      "modele3d": "/assets/modeles/orange-lownoise-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/orange-lownoise-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/orange-lownoise-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "LOW-NOISE n° 1, C90"
-    },
-    {
-      "id": "vert-chrome",
-      "numero": 10,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "vert",
-      "version": "chrome",
-      "marque": "B",
-      "caisson": "blanc",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-vert-chrome-v5.webp"
-      },
-      "modele3d": "/assets/modeles/vert-chrome-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/vert-chrome-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/vert-chrome-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "CHROME arc-en-ciel, lettre B, 60"
-    },
-    {
-      "id": "vert-alga",
-      "numero": 11,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "vert",
-      "version": "alga",
-      "marque": "2",
-      "caisson": "noir",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-vert-alga-v5.webp"
-      },
-      "modele3d": "/assets/modeles/vert-alga-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/vert-alga-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/vert-alga-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "ALGA SUPER COLOUR, face 2, 60"
-    },
-    {
-      "id": "vert-lownoise",
-      "numero": 12,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "vert",
-      "version": "low-noise",
-      "marque": "1",
-      "caisson": "assorti",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-vert-lownoise-v5.webp"
-      },
-      "modele3d": "/assets/modeles/vert-lownoise-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/vert-lownoise-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/vert-lownoise-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "LOW-NOISE n° 1, C60"
-    },
-    {
-      "id": "bleu-chrome",
-      "numero": 13,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "bleu",
-      "version": "chrome",
-      "marque": "B",
-      "caisson": "blanc",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-bleu-chrome-v5.webp"
-      },
-      "modele3d": "/assets/modeles/bleu-chrome-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/bleu-chrome-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/bleu-chrome-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "CHROME arc-en-ciel, lettre B, 90"
-    },
-    {
-      "id": "bleu-alga",
-      "numero": 14,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "bleu",
-      "version": "alga",
-      "marque": "2",
-      "caisson": "noir",
-      "format": "60",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-bleu-alga-v5.webp"
-      },
-      "modele3d": "/assets/modeles/bleu-alga-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/bleu-alga-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/bleu-alga-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "ALGA SUPER COLOUR, face 2, 60"
-    },
-    {
       "id": "bleu-lownoise",
-      "numero": 15,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
+      "numero": 1,
+      "nomColoris": "Le Grand Bleu",
+      "reference": "GB",
+      "aTrouver": false,
       "prix": 850,
       "couleur": "bleu",
       "version": "low-noise",
@@ -527,181 +71,73 @@
       "etiquette": "LOW-NOISE n° 1, C90"
     },
     {
-      "id": "rouge-chrome",
-      "numero": 16,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
+      "id": "bleu-alga",
+      "numero": 2,
+      "nomColoris": "Le Grand Bleu / noir",
+      "reference": "GB/N",
+      "aTrouver": false,
       "prix": 850,
-      "couleur": "rouge",
-      "version": "chrome",
-      "marque": "A",
-      "caisson": "blanc",
+      "couleur": "bleu",
+      "version": "alga",
+      "marque": "2",
+      "caisson": "noir",
       "format": "60",
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-rouge-chrome-v5.webp"
+        "packshot": "/assets/pieces/packshot-bleu-alga-v5.webp"
       },
-      "modele3d": "/assets/modeles/rouge-chrome-v6.glb",
+      "modele3d": "/assets/modeles/bleu-alga-v6.glb",
       "photos": [
         {
-          "src": "/assets/pieces/photos/rouge-chrome-face-v1.webp",
+          "src": "/assets/pieces/photos/bleu-alga-face-v1.webp",
           "alt": "Photo de face"
         },
         {
-          "src": "/assets/pieces/photos/rouge-chrome-dos-v1.webp",
+          "src": "/assets/pieces/photos/bleu-alga-dos-v1.webp",
           "alt": "Photo de dos"
         }
       ],
-      "etiquette": "CHROME arc-en-ciel, lettre A, 60"
+      "etiquette": "ALGA SUPER COLOUR, face 2, 60"
     },
     {
-      "id": "rouge-alga",
-      "numero": 17,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
+      "id": "bleu-chrome",
+      "numero": 3,
+      "nomColoris": "Le Grand Bleu / blanc",
+      "reference": "GB/B",
+      "aTrouver": false,
       "prix": 850,
-      "couleur": "rouge",
-      "version": "alga",
-      "marque": "1",
-      "caisson": "noir",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-rouge-alga-v5.webp"
-      },
-      "modele3d": "/assets/modeles/rouge-alga-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/rouge-alga-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/rouge-alga-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "ALGA SUPER COLOUR, face 1, 90"
-    },
-    {
-      "id": "rouge-lownoise",
-      "numero": 18,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "rouge",
-      "version": "low-noise",
-      "marque": "2",
-      "caisson": "assorti",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-rouge-lownoise-v5.webp"
-      },
-      "modele3d": "/assets/modeles/rouge-lownoise-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/rouge-lownoise-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/rouge-lownoise-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "LOW-NOISE n° 2, C90"
-    },
-    {
-      "id": "violet-chrome",
-      "numero": 19,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "violet",
+      "couleur": "bleu",
       "version": "chrome",
-      "marque": "A",
+      "marque": "B",
       "caisson": "blanc",
       "format": "90",
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-violet-chrome-v5.webp"
+        "packshot": "/assets/pieces/packshot-bleu-chrome-v5.webp"
       },
-      "modele3d": "/assets/modeles/violet-chrome-v6.glb",
+      "modele3d": "/assets/modeles/bleu-chrome-v6.glb",
       "photos": [
         {
-          "src": "/assets/pieces/photos/violet-chrome-face-v1.webp",
+          "src": "/assets/pieces/photos/bleu-chrome-face-v1.webp",
           "alt": "Photo de face"
         },
         {
-          "src": "/assets/pieces/photos/violet-chrome-dos-v1.webp",
+          "src": "/assets/pieces/photos/bleu-chrome-dos-v1.webp",
           "alt": "Photo de dos"
         }
       ],
-      "etiquette": "CHROME arc-en-ciel, lettre A, 90"
+      "etiquette": "CHROME arc-en-ciel, lettre B, 90"
     },
     {
-      "id": "violet-alga",
-      "numero": 20,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
+      "id": "jaune-lownoise",
+      "numero": 4,
+      "nomColoris": "Banana Skin",
+      "reference": "BS",
+      "aTrouver": false,
       "prix": 850,
-      "couleur": "violet",
-      "version": "alga",
-      "marque": "2",
-      "caisson": "noir",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-violet-alga-v5.webp"
-      },
-      "modele3d": "/assets/modeles/violet-alga-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/violet-alga-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/violet-alga-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "ALGA SUPER COLOUR, face 2, 90"
-    },
-    {
-      "id": "violet-lownoise",
-      "numero": 21,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "violet",
+      "couleur": "jaune",
       "version": "low-noise",
       "marque": "2",
       "caisson": "assorti",
@@ -709,63 +145,27 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-violet-lownoise-v5.webp"
+        "packshot": "/assets/pieces/packshot-jaune-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/violet-lownoise-v6.glb",
+      "modele3d": "/assets/modeles/jaune-lownoise-v6.glb",
       "photos": [
         {
-          "src": "/assets/pieces/photos/violet-lownoise-face-v1.webp",
+          "src": "/assets/pieces/photos/jaune-lownoise-face-v1.webp",
           "alt": "Photo de face"
         },
         {
-          "src": "/assets/pieces/photos/violet-lownoise-dos-v1.webp",
+          "src": "/assets/pieces/photos/jaune-lownoise-dos-v1.webp",
           "alt": "Photo de dos"
         }
       ],
       "etiquette": "LOW-NOISE n° 2, C60"
     },
     {
-      "id": "jaune-chrome",
-      "numero": 22,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
-      "prix": 850,
-      "couleur": "jaune",
-      "version": "chrome",
-      "marque": "A",
-      "caisson": "blanc",
-      "format": "90",
-      "statut": "disponible",
-      "lienPaiement": "",
-      "images": {
-        "packshot": "/assets/pieces/packshot-jaune-chrome-v5.webp"
-      },
-      "modele3d": "/assets/modeles/jaune-chrome-v6.glb",
-      "photos": [
-        {
-          "src": "/assets/pieces/photos/jaune-chrome-face-v1.webp",
-          "alt": "Photo de face"
-        },
-        {
-          "src": "/assets/pieces/photos/jaune-chrome-dos-v1.webp",
-          "alt": "Photo de dos"
-        }
-      ],
-      "etiquette": "CHROME arc-en-ciel, lettre A, 90"
-    },
-    {
       "id": "jaune-alga",
-      "numero": 23,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
+      "numero": 5,
+      "nomColoris": "Banana Skin / noir",
+      "reference": "BS/N",
+      "aTrouver": false,
       "prix": 850,
       "couleur": "jaune",
       "version": "alga",
@@ -791,16 +191,493 @@
       "etiquette": "ALGA SUPER COLOUR, face 1, 90"
     },
     {
-      "id": "jaune-lownoise",
-      "numero": 24,
-      "nomColoris": null,
-      "aTrouver": true,
-      "champsATrouver": [
-        "nomColoris",
-        "numero (numérotation provisoire, liste de Thierry attendue)"
-      ],
+      "id": "jaune-chrome",
+      "numero": 6,
+      "nomColoris": "Banana Skin / blanc",
+      "reference": "BS/B",
+      "aTrouver": false,
       "prix": 850,
       "couleur": "jaune",
+      "version": "chrome",
+      "marque": "A",
+      "caisson": "blanc",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-jaune-chrome-v5.webp"
+      },
+      "modele3d": "/assets/modeles/jaune-chrome-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/jaune-chrome-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/jaune-chrome-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "CHROME arc-en-ciel, lettre A, 90"
+    },
+    {
+      "id": "sauge-lownoise",
+      "numero": 7,
+      "nomColoris": "Classic Tape",
+      "reference": "CT",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "sauge",
+      "version": "low-noise",
+      "marque": "2",
+      "caisson": "assorti",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-sauge-lownoise-v5.webp"
+      },
+      "modele3d": "/assets/modeles/sauge-lownoise-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/sauge-lownoise-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/sauge-lownoise-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "LOW-NOISE n° 2, C90"
+    },
+    {
+      "id": "sauge-alga",
+      "numero": 8,
+      "nomColoris": "Classic Tape / noir",
+      "reference": "CT/N",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "sauge",
+      "version": "alga",
+      "marque": "1",
+      "caisson": "noir",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-sauge-alga-v5.webp"
+      },
+      "modele3d": "/assets/modeles/sauge-alga-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/sauge-alga-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/sauge-alga-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "ALGA SUPER COLOUR, face 1, 60"
+    },
+    {
+      "id": "sauge-chrome",
+      "numero": 9,
+      "nomColoris": "Classic Tape / blanc",
+      "reference": "CT/B",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "sauge",
+      "version": "chrome",
+      "marque": "A",
+      "caisson": "blanc",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-sauge-chrome-v5.webp"
+      },
+      "modele3d": "/assets/modeles/sauge-chrome-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/sauge-chrome-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/sauge-chrome-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "CHROME arc-en-ciel, lettre A, 60"
+    },
+    {
+      "id": "orange-lownoise",
+      "numero": 10,
+      "nomColoris": "Orange Mecanik",
+      "reference": "OM",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "orange",
+      "version": "low-noise",
+      "marque": "1",
+      "caisson": "assorti",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-orange-lownoise-v5.webp"
+      },
+      "modele3d": "/assets/modeles/orange-lownoise-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/orange-lownoise-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/orange-lownoise-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "LOW-NOISE n° 1, C90"
+    },
+    {
+      "id": "orange-alga",
+      "numero": 11,
+      "nomColoris": "Orange Mecanik / noir",
+      "reference": "OM/N",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "orange",
+      "version": "alga",
+      "marque": "1",
+      "caisson": "noir",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-orange-alga-v5.webp"
+      },
+      "modele3d": "/assets/modeles/orange-alga-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/orange-alga-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/orange-alga-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "ALGA SUPER COLOUR, face 1, 60"
+    },
+    {
+      "id": "orange-chrome",
+      "numero": 12,
+      "nomColoris": "Orange Mecanik / blanc",
+      "reference": "OM/B",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "orange",
+      "version": "chrome",
+      "marque": "B",
+      "caisson": "blanc",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-orange-chrome-v5.webp"
+      },
+      "modele3d": "/assets/modeles/orange-chrome-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/orange-chrome-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/orange-chrome-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "CHROME arc-en-ciel, lettre B, 90"
+    },
+    {
+      "id": "rouge-lownoise",
+      "numero": 13,
+      "nomColoris": "Red Red Wine",
+      "reference": "RRW",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "rouge",
+      "version": "low-noise",
+      "marque": "2",
+      "caisson": "assorti",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-rouge-lownoise-v5.webp"
+      },
+      "modele3d": "/assets/modeles/rouge-lownoise-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/rouge-lownoise-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/rouge-lownoise-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "LOW-NOISE n° 2, C90"
+    },
+    {
+      "id": "rouge-alga",
+      "numero": 14,
+      "nomColoris": "Red Red Wine / noir",
+      "reference": "RRW/N",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "rouge",
+      "version": "alga",
+      "marque": "1",
+      "caisson": "noir",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-rouge-alga-v5.webp"
+      },
+      "modele3d": "/assets/modeles/rouge-alga-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/rouge-alga-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/rouge-alga-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "ALGA SUPER COLOUR, face 1, 90"
+    },
+    {
+      "id": "rouge-chrome",
+      "numero": 15,
+      "nomColoris": "Red Red Wine / blanc",
+      "reference": "RRW/B",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "rouge",
+      "version": "chrome",
+      "marque": "A",
+      "caisson": "blanc",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-rouge-chrome-v5.webp"
+      },
+      "modele3d": "/assets/modeles/rouge-chrome-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/rouge-chrome-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/rouge-chrome-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "CHROME arc-en-ciel, lettre A, 60"
+    },
+    {
+      "id": "menthe-lownoise",
+      "numero": 16,
+      "nomColoris": "Vert Ticale",
+      "reference": "VT",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "menthe",
+      "version": "low-noise",
+      "marque": "1",
+      "caisson": "assorti",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-menthe-lownoise-v5.webp"
+      },
+      "modele3d": "/assets/modeles/menthe-lownoise-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/menthe-lownoise-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/menthe-lownoise-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "LOW-NOISE n° 1, C60"
+    },
+    {
+      "id": "menthe-alga",
+      "numero": 17,
+      "nomColoris": "Vert Ticale / noir",
+      "reference": "VT/N",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "menthe",
+      "version": "alga",
+      "marque": "2",
+      "caisson": "noir",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-menthe-alga-v5.webp"
+      },
+      "modele3d": "/assets/modeles/menthe-alga-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/menthe-alga-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/menthe-alga-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "ALGA SUPER COLOUR, face 2, 90"
+    },
+    {
+      "id": "menthe-chrome",
+      "numero": 18,
+      "nomColoris": "Vert Ticale / blanc",
+      "reference": "VT/B",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "menthe",
+      "version": "chrome",
+      "marque": "B",
+      "caisson": "blanc",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-menthe-chrome-v5.webp"
+      },
+      "modele3d": "/assets/modeles/menthe-chrome-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/menthe-chrome-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/menthe-chrome-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "CHROME arc-en-ciel, lettre B, 60"
+    },
+    {
+      "id": "vert-lownoise",
+      "numero": 19,
+      "nomColoris": "Green Onions",
+      "reference": "GO",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "vert",
+      "version": "low-noise",
+      "marque": "1",
+      "caisson": "assorti",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-vert-lownoise-v5.webp"
+      },
+      "modele3d": "/assets/modeles/vert-lownoise-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/vert-lownoise-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/vert-lownoise-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "LOW-NOISE n° 1, C60"
+    },
+    {
+      "id": "vert-alga",
+      "numero": 20,
+      "nomColoris": "Green Onions / noir",
+      "reference": "GO/N",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "vert",
+      "version": "alga",
+      "marque": "2",
+      "caisson": "noir",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-vert-alga-v5.webp"
+      },
+      "modele3d": "/assets/modeles/vert-alga-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/vert-alga-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/vert-alga-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "ALGA SUPER COLOUR, face 2, 60"
+    },
+    {
+      "id": "vert-chrome",
+      "numero": 21,
+      "nomColoris": "Green Onions / blanc",
+      "reference": "GO/B",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "vert",
+      "version": "chrome",
+      "marque": "B",
+      "caisson": "blanc",
+      "format": "60",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-vert-chrome-v5.webp"
+      },
+      "modele3d": "/assets/modeles/vert-chrome-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/vert-chrome-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/vert-chrome-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "CHROME arc-en-ciel, lettre B, 60"
+    },
+    {
+      "id": "violet-lownoise",
+      "numero": 22,
+      "nomColoris": "Purple Rain",
+      "reference": "PR",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "violet",
       "version": "low-noise",
       "marque": "2",
       "caisson": "assorti",
@@ -808,20 +685,80 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-jaune-lownoise-v5.webp"
+        "packshot": "/assets/pieces/packshot-violet-lownoise-v5.webp"
       },
-      "modele3d": "/assets/modeles/jaune-lownoise-v6.glb",
+      "modele3d": "/assets/modeles/violet-lownoise-v6.glb",
       "photos": [
         {
-          "src": "/assets/pieces/photos/jaune-lownoise-face-v1.webp",
+          "src": "/assets/pieces/photos/violet-lownoise-face-v1.webp",
           "alt": "Photo de face"
         },
         {
-          "src": "/assets/pieces/photos/jaune-lownoise-dos-v1.webp",
+          "src": "/assets/pieces/photos/violet-lownoise-dos-v1.webp",
           "alt": "Photo de dos"
         }
       ],
       "etiquette": "LOW-NOISE n° 2, C60"
+    },
+    {
+      "id": "violet-alga",
+      "numero": 23,
+      "nomColoris": "Purple Rain / noir",
+      "reference": "PR/N",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "violet",
+      "version": "alga",
+      "marque": "2",
+      "caisson": "noir",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-violet-alga-v5.webp"
+      },
+      "modele3d": "/assets/modeles/violet-alga-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/violet-alga-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/violet-alga-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "ALGA SUPER COLOUR, face 2, 90"
+    },
+    {
+      "id": "violet-chrome",
+      "numero": 24,
+      "nomColoris": "Purple Rain / blanc",
+      "reference": "PR/B",
+      "aTrouver": false,
+      "prix": 850,
+      "couleur": "violet",
+      "version": "chrome",
+      "marque": "A",
+      "caisson": "blanc",
+      "format": "90",
+      "statut": "disponible",
+      "lienPaiement": "",
+      "images": {
+        "packshot": "/assets/pieces/packshot-violet-chrome-v5.webp"
+      },
+      "modele3d": "/assets/modeles/violet-chrome-v6.glb",
+      "photos": [
+        {
+          "src": "/assets/pieces/photos/violet-chrome-face-v1.webp",
+          "alt": "Photo de face"
+        },
+        {
+          "src": "/assets/pieces/photos/violet-chrome-dos-v1.webp",
+          "alt": "Photo de dos"
+        }
+      ],
+      "etiquette": "CHROME arc-en-ciel, lettre A, 90"
     }
   ]
 }

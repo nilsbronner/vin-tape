@@ -92,7 +92,8 @@ export function initFichePiece({ contenu, pieces, catalogue, photos = {} }) {
     const dl = creer('dl', 'fiche-piece__details');
     const { dims, poids } = ligneDimensions(contenu);
     const lignes = [
-      [textes.couleur, nomCouleur(catalogue, piece)],
+      [textes.coloris || textes.couleur, piece.nomColoris || nomCouleur(catalogue, piece)],
+      [textes.reference, piece.reference],
       [textes.etiquette, piece.etiquette || nomEtiquette(catalogue, piece)],
       [textes.caisson, nomCaisson(catalogue, piece).replace(/^caisson /, '').replace(/^./, (c) => c.toUpperCase())],
       [textes.format, piece.format ? `C${piece.format}` : '[À REMPLIR]'],
