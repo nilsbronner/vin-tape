@@ -30,3 +30,7 @@ node_modules/
 # Python
 __pycache__/
 *.pyc
+
+# Photos du shooting (exports web puis HD, mêmes noms) : sources hors dépôt.
+# Les versions publiées sont générées dans /img/shooting/ par outils/pipeline_shooting.py
+/assets/photos-shooting/

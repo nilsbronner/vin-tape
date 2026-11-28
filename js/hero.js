@@ -1,16 +1,26 @@
 // Hero : les vraies pièces défilent en fondu, une par une.
 // Seules la pièce affichée et la suivante sont chargées (performance).
+// Si le HTML contient une photo du shooting [data-hero-photo], elle reste fixe.
 import { aUnVisuel, numeroAffiche, nomCouleur, nomVersion, couleurHex } from './donnees.js';
 import { mouvementReduit } from './revele.js';
 
 const INTERVALLE = 3200;
 
-export function initHero({ pieces, catalogue }) {
+export function initHero({ contenu, pieces, catalogue }) {
   const hero = document.querySelector('.hero');
   const cible = document.querySelector('[data-hero-visuel]');
   const legende = document.querySelector('[data-hero-legende]');
   const visibles = pieces.filter(aUnVisuel);
-  if (!hero || !cible || !visibles.length) return;
+  if (!hero || !cible) return;
+  // Photo du shooting dans le HTML : image fixe, pas de défilement.
+  const photo = cible.querySelector('[data-hero-photo]');
+  if (photo) {
+    const piece = pieces.find((p) => p.id === photo.dataset.heroPhoto);
+    if (piece) document.documentElement.style.setProperty('--facade', couleurHex(catalogue, piece));
+    if (legende) legende.textContent = contenu?.hero?.legendePhoto || '';
+    return;
+  }
+  if (!visibles.length) return;
 
   const images = new Array(visibles.length);
   // La première image est déjà dans le HTML (affichage immédiat) : on la réutilise.

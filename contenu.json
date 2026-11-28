@@ -1,6 +1,8 @@
 {
   "_noteUrlSite": "Adresse du site (sans / final). Après modification, lancer : python3 outils/appliquer_domaine.py (met à jour canonical, og:url, images de partage, sitemap.xml et robots.txt).",
-  "urlSite": "https://vin-tape-git-main-nils-projects11.vercel.app",
+  "urlSite": "https://vintape.vercel.app",
+  "_noteVente": "venteOuverte = false : aucun bouton n'engage de commande ; les boutons deviennent « Être prévenu de l'ouverture ». Passer à true quand les liens Stripe (lienPaiement de chaque pièce) sont prêts et que l'hébergement autorise la vente.",
+  "venteOuverte": false,
   "_note": "Tous les textes du site. [À REMPLIR] = texte manquant, [À VALIDER] = info à confirmer avant publication. Les marqueurs s'affichent en surbrillance sur le site tant qu'ils sont là.",
   "accroche": "Rewind. Play. Même frisson, vrai son.",
   "_noteAccroche": "Pour changer d'accroche : copier l'une des accrochesPossibles dans \"accroche\". Penser aussi à og:description dans index.html.",
@@ -19,7 +21,8 @@
     "surtitre": "Première édition · 24 pièces numérotées",
     "produit": "Enceinte connectée Bluetooth · 24 pièces numérotées",
     "signature": "Une œuvre d'EAZ",
-    "bouton": "Découvrir les 24 pièces"
+    "bouton": "Découvrir les 24 pièces",
+    "legendePhoto": "EAZ (Thierry Raynaud) · Vin’tape Low-Noise rouge"
   },
   "lancement": {
     "_note": "Compte à rebours du hero. date = moment du lancement (heure de Paris, +01:00 en hiver). Une fois la date passée, le compte à rebours disparaît et « ouvert » s'affiche.",
@@ -56,12 +59,13 @@
     "piste": "A1",
     "titre": "L'artiste",
     "portrait": {
+      "nbp": 73,
       "src": "",
-      "alt": "Portrait d'EAZ dans son atelier"
+      "alt": "Thierry Raynaud (EAZ) tient une enceinte Vin'tape Low-Noise rouge devant un fond menthe"
     },
     "texte": [
-      "EAZ, artiste plasticien basé à Strasbourg.",
-      "[À REMPLIR] 3 à 5 lignes sur son parcours, après l'interview."
+      "EAZ (Thierry Raynaud), artiste plasticien à Strasbourg.",
+      "Son atelier était installé sur la péniche Alga ; il travaille désormais dans un local au Parc Gruber."
     ],
     "citation": "[À REMPLIR] Une phrase de l'artiste, tirée de l'interview.",
     "auteurCitation": "EAZ"
@@ -112,7 +116,9 @@
       "[À REMPLIR] La fabrication, étape par étape."
     ],
     "origineTitre": "Origine",
-    "origine": "Conçue et assemblée à la main par EAZ à Strasbourg. Haut-parleurs fabriqués en France ; amplificateur et connectique importés. [À VALIDER]"
+    "origine": "Conçue et assemblée à Strasbourg par EAZ.",
+    "detailsTitre": "Les détails",
+    "detailsLegende": "Galerie de détails, défilement horizontal"
   },
   "catalogue": {
     "piste": "B1",
@@ -125,7 +131,10 @@
     "vendue": "Vendue",
     "voir3d": "Voir en 3D",
     "photoAVenir": "Photo à venir",
-    "voirFiche": "Voir la fiche"
+    "voirFiche": "Voir la fiche",
+    "etrePrevenu": "Être prévenu de l'ouverture",
+    "acheter": "Acheter — 850 € TTC",
+    "sujetPrevenu": "Vin'tape : me prévenir de l'ouverture des commandes"
   },
   "fichePiece": {
     "fermer": "Fermer la fiche",
@@ -137,7 +146,14 @@
     "format": "Format",
     "dimensions": "Dimensions",
     "poids": "Poids",
-    "prix": "Prix"
+    "prix": "Prix",
+    "livraison": "Livraison",
+    "livraisonValeur": "53 € TTC en France",
+    "typesPhoto": {
+      "produit-3-4": "photo, vue de trois-quarts",
+      "face": "photo, vue de face",
+      "arriere": "photo, vue de dos"
+    }
   },
   "livraison": {
     "piste": "B2",
@@ -166,21 +182,24 @@
       },
       {
         "libelle": "Frais de livraison",
-        "valeur": "[À DÉFINIR]"
+        "valeur": "53 € TTC en France"
       }
     ],
     "_notePhotos": "Photos du carton : déposer l'original dans /originals/, lancer outils/optimiser_photos.py, puis renseigner src (ex. /assets/img/carton-1-v1.webp).",
     "photos": [
       {
+        "nbp": 75,
         "src": "",
-        "alt": "Le carton d'expédition Vin'tape"
+        "alt": "Carton d'emballage Vin'tape en kraft avec autocollant doré pailleté"
       },
       {
+        "nbp": 81,
         "src": "",
-        "alt": "Une pièce Vin'tape calée dans son emballage"
+        "alt": "Déballage d'une enceinte Vin'tape Low-Noise bleue sortant de son carton"
       }
     ],
-    "photoAVenir": "Photo du carton à venir"
+    "photoAVenir": "Photo du carton à venir",
+    "_noteHorsFrance": "Livraison hors de France : conditions inconnues, rien n'est affiché."
   },
   "ouLeVoir": {
     "piste": "B2",
@@ -208,51 +227,39 @@
     "piste": "B4",
     "titre": "Fiche technique",
     "phraseSon": "[À REMPLIR] Une phrase sur la qualité du son.",
-    "chiffres": [
-      {
-        "libelle": "Connectique",
-        "valeur": "Bluetooth · jack 3,5 mm"
-      },
-      {
-        "libelle": "Alimentation",
-        "valeur": "Secteur"
-      },
-      {
-        "libelle": "Réglages",
-        "valeur": "Basses, aigus, volume"
-      },
-      {
-        "libelle": "Formats",
-        "valeur": "C60 ou C90"
-      },
-      {
-        "libelle": "Versions",
-        "valeur": "Chrome (caisson blanc), Super Colour (caisson noir), Low-Noise (caisson assorti) [À VALIDER]"
-      },
-      {
-        "libelle": "Dimensions",
-        "valeur": "[À VALIDER]"
-      },
-      {
-        "libelle": "Poids",
-        "valeur": "[À VALIDER]"
-      },
-      {
-        "libelle": "Puissance",
-        "valeur": "[À VALIDER]"
-      },
-      {
-        "libelle": "Origine",
-        "valeur": "Haut-parleurs fabriqués en France ; amplificateur et connectique importés. Assemblage à la main par EAZ à Strasbourg. [À VALIDER]"
-      }
-    ],
-    "dimensionsCm": {
-      "_note": "Vraies dimensions en cm (nombres). Elles pilotent la fiche technique, la fiche de chaque pièce, et l'échelle de la 3D et de la réalité augmentée.",
-      "largeur": null,
-      "hauteur": null,
-      "profondeur": null
+    "_noteChiffres": "Fiche technique réelle. dimensionsMm pilote aussi l'échelle de la 3D et de la réalité augmentée.",
+    "dimensionsMm": {
+      "largeur": 412,
+      "hauteur": 235,
+      "profondeur": 200
     },
-    "poidsKg": null
+    "poidsKg": 6.3,
+    "puissance": "2 × 20 W sous 8 Ω",
+    "reponseFrequence": "50 Hz – 20 kHz (± 3 dB)",
+    "entrees": "Jack 3,5 mm stéréo, Bluetooth 5.0",
+    "reglages": "Graves, aigus, marche / volume (3 boutons sur le dessus)",
+    "reglagesATrouver": false,
+    "_noteReglages": "Lu sur la photo NBP-59 (non publiée) : BASS, TREBLE, marche/VOL.",
+    "hautParleurs": "2 haut-parleurs large bande",
+    "alimentation": "Prise secteur",
+    "faceArriere": "Prise AUX IN et embase d'alimentation",
+    "libelles": {
+      "dimensions": "Dimensions",
+      "poids": "Poids",
+      "puissance": "Puissance",
+      "reponseFrequence": "Réponse en fréquence",
+      "entrees": "Entrées",
+      "reglages": "Réglages",
+      "hautParleurs": "Haut-parleurs",
+      "alimentation": "Alimentation",
+      "faceArriere": "Face arrière",
+      "formats": "Formats",
+      "versions": "Versions",
+      "origine": "Origine"
+    },
+    "formats": "C60 ou C90 (inscrit sur l'étiquette de chaque pièce)",
+    "versions": "Chaque pièce a son propre design d'étiquette : voir la fiche de chaque pièce.",
+    "origine": "Conçue et assemblée à Strasbourg par EAZ."
   },
   "avis": {
     "piste": "B5",
@@ -306,12 +313,17 @@
         "url": "/cgv"
       },
       {
+        "texte": "Livraison et retours",
+        "url": "/livraison-retours"
+      },
+      {
         "texte": "Confidentialité",
         "url": "/confidentialite"
       }
     ],
-    "credit": "Site conçu par Nils Bronner · © 2026 Nils Bronner, tous droits réservés [À VALIDER]",
-    "propriete": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. [À VALIDER]"
+    "credit": "© 2026 Nils Bronner · Tous droits réservés",
+    "propriete": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. [À VALIDER]",
+    "photos": "Photos : Nils Bronner · Grub Studio"
   },
   "legal": {
     "_note": "Pages légales. Contenu à faire relire avant la mise en vente : tout ce qui est [À REMPLIR], [À VALIDER] ou [À DÉFINIR] doit être complété.",
@@ -321,21 +333,28 @@
         {
           "titre": "Éditeur du site",
           "texte": [
-            "EAZ (Thierry Raynaud), artiste plasticien.",
-            "Statut : [À REMPLIR]",
-            "Adresse : [À REMPLIR]",
-            "SIRET : [À REMPLIR]",
-            "N° de TVA intracommunautaire : [À REMPLIR]",
-            "Contact : [À REMPLIR]"
+            "Éditeur : [À COMPLÉTER] (personne ou entité qui édite le site).",
+            "Adresse : [À COMPLÉTER]",
+            "SIRET : [À COMPLÉTER]",
+            "Contact : [À COMPLÉTER]"
+          ]
+        },
+        {
+          "titre": "Entité de vente",
+          "texte": [
+            "Les pièces sont vendues par : [À COMPLÉTER] (nom, forme juridique).",
+            "Adresse : [À COMPLÉTER]",
+            "SIRET : [À COMPLÉTER]",
+            "N° de TVA intracommunautaire : [À COMPLÉTER]"
           ]
         },
         {
           "titre": "Directeur de la publication",
-          "texte": "Thierry Raynaud. [À VALIDER]"
+          "texte": "[À COMPLÉTER]"
         },
         {
-          "titre": "Conception et réalisation du site",
-          "texte": "Nils Bronner. [À VALIDER]"
+          "titre": "Conception du site et photographies",
+          "texte": "Site et photographies : Nils Bronner · Grub Studio."
         },
         {
           "titre": "Hébergement",
@@ -343,11 +362,7 @@
         },
         {
           "titre": "Propriété intellectuelle",
-          "texte": "Les œuvres et les pièces Vin'tape, leurs photographies et leurs visuels sont la propriété d'EAZ. Le site (code, mise en page) est la propriété de Nils Bronner. Toute reproduction sans autorisation est interdite. [À VALIDER]"
-        },
-        {
-          "titre": "Crédits",
-          "texte": "Photographies : [À REMPLIR]"
+          "texte": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. Site et photographies : © 2026 Nils Bronner · Tous droits réservés. [À VALIDER]"
         }
       ]
     },
@@ -360,7 +375,7 @@
         },
         {
           "titre": "2. Vendeur",
-          "texte": "EAZ (Thierry Raynaud). Adresse : [À REMPLIR]. SIRET : [À REMPLIR]. N° de TVA intracommunautaire : [À REMPLIR]. Contact : [À REMPLIR]"
+          "texte": "Entité de vente : [À COMPLÉTER]. Adresse : [À COMPLÉTER]. SIRET : [À COMPLÉTER]. N° de TVA intracommunautaire : [À COMPLÉTER]. Contact : [À COMPLÉTER]"
         },
         {
           "titre": "3. Produits",
@@ -368,7 +383,7 @@
         },
         {
           "titre": "4. Prix",
-          "texte": "Le prix est de 850 € TTC par pièce, TVA incluse. Les frais de livraison sont de [À DÉFINIR] et sont indiqués avant le paiement."
+          "texte": "Le prix est de 850 € TTC par pièce, TVA incluse. Les frais de livraison sont de 53 € TTC pour une livraison en France. Livraison hors de France : [À COMPLÉTER]."
         },
         {
           "titre": "5. Commande et paiement",
@@ -380,14 +395,13 @@
         },
         {
           "titre": "7. Livraison",
-          "texte": "Expédition sous 2 jours ouvrés après paiement, par DHL ou UPS, dans un carton triple cannelure avec mousses de calage et papier kraft. Zones de livraison : [À DÉFINIR]. Délais de transport : [À DÉFINIR]. En cas de colis endommagé, l'acheteur émet des réserves auprès du transporteur à la réception et prévient le vendeur sous [À DÉFINIR] jours. [À VALIDER]"
+          "texte": "Voir la page « Livraison et retours »."
         },
         {
           "titre": "8. Droit de rétractation",
           "texte": [
-            "Conformément à l'article L221-18 du Code de la consommation, l'acheteur dispose de 14 jours à compter de la réception de la pièce pour se rétracter, sans avoir à se justifier, en le signalant à [À REMPLIR].",
-            "La pièce doit être retournée complète, dans son état et son emballage d'origine, dans les 14 jours suivant la rétractation. Les frais de retour sont à la charge de [À DÉFINIR].",
-            "Le remboursement intervient dans les 14 jours suivant la rétractation, par le même moyen de paiement ; il peut être différé jusqu'à la réception de la pièce retournée. [À VALIDER]"
+            "Conformément à l'article L221-18 du Code de la consommation, l'acheteur dispose de 14 jours à compter de la réception de la pièce pour se rétracter. [À VALIDER]",
+            "Modalités de retour (adresse, frais, état de la pièce, délai de remboursement) : [À COMPLÉTER]"
           ]
         },
         {
@@ -438,6 +452,45 @@
         {
           "titre": "Tes droits",
           "texte": "Tu peux demander l'accès, la rectification, l'effacement ou la portabilité de tes données, ou t'opposer à leur traitement, en écrivant à [À REMPLIR]. Tu peux aussi saisir la CNIL (cnil.fr)."
+        }
+      ]
+    },
+    "livraisonRetours": {
+      "titre": "Livraison et retours",
+      "sections": [
+        {
+          "titre": "Expédition",
+          "texte": "Expédition sous 2 jours ouvrés après paiement."
+        },
+        {
+          "titre": "Emballage",
+          "texte": "Carton triple cannelure, mousses de calage, papier kraft."
+        },
+        {
+          "titre": "Transporteur",
+          "texte": "DHL ou UPS."
+        },
+        {
+          "titre": "Frais de livraison",
+          "texte": [
+            "53 € TTC pour une livraison en France.",
+            "Livraison hors de France : [À COMPLÉTER]"
+          ]
+        },
+        {
+          "titre": "Délais de transport et suivi",
+          "texte": "[À COMPLÉTER]"
+        },
+        {
+          "titre": "Colis endommagé",
+          "texte": "[À COMPLÉTER]"
+        },
+        {
+          "titre": "Retours",
+          "texte": [
+            "Droit de rétractation de 14 jours à compter de la réception (vente à distance). [À VALIDER]",
+            "Conditions et frais de retour : [À COMPLÉTER]"
+          ]
         }
       ]
     }

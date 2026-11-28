@@ -1,23 +1,23 @@
 // Fiche d'une pièce : fenêtre (<dialog>) ouverte depuis le catalogue ou par
-// un lien direct #piece-07. Galerie : vraies photos d'abord, puis le rendu 3D.
+// un lien direct #piece-07. Galerie : photos du shooting (3/4, face, dos),
+// puis les autres photos, puis le rendu 3D.
 import {
   estDisponible, numeroAffiche, nomCouleur, nomEtiquette, nomCaisson, couleurHex, resume, aUn3D,
 } from './donnees.js';
 import { creer, ecrire, typo } from './contenu.js';
 import { choisir } from './selection.js';
+import { texteDimensions, textePoids } from './fiche-technique.js';
 import { boutonReserver } from './catalogue.js';
+import { photosDePiece, attributsImage } from './photos.js';
 
 const ancre = (piece) => `piece-${numeroAffiche(piece)}`;
 
 export function ligneDimensions(contenu) {
-  const { dimensionsCm: d = {}, poidsKg } = contenu.ficheTechnique || {};
-  const dims = d.largeur && d.hauteur && d.profondeur
-    ? `${d.largeur} × ${d.hauteur} × ${d.profondeur} cm (l × h × p)` : '';
-  const poids = typeof poidsKg === 'number' ? `${String(poidsKg).replace('.', ',')} kg` : '';
-  return { dims, poids };
+  const ft = contenu.ficheTechnique || {};
+  return { dims: texteDimensions(ft), poids: textePoids(ft) };
 }
 
-export function initFichePiece({ contenu, pieces, catalogue }) {
+export function initFichePiece({ contenu, pieces, catalogue, photos = {} }) {
   const textes = contenu.fichePiece;
   const dialog = document.createElement('dialog');
   dialog.className = 'fiche-piece';
@@ -25,8 +25,15 @@ export function initFichePiece({ contenu, pieces, catalogue }) {
   document.body.append(dialog);
   let courante = null;
 
+  const TYPES_FICHE = ['produit-3-4', 'face', 'arriere'];
   function images(piece) {
-    const liste = (piece.photos || []).map((p) => ({ src: p.src || p, alt: p.alt || '', type: 'photo' }));
+    const shooting = photosDePiece(photos, piece.id)
+      .filter((p) => TYPES_FICHE.includes(p.type))
+      .map((p) => {
+        const a = attributsImage(p);
+        return { ...a, vignette: a.srcset.split(', ')[0].split(' ')[0], alt: textes.typesPhoto?.[p.type] || '', type: 'photo' };
+      });
+    const liste = shooting.concat((piece.photos || []).map((p) => ({ src: p.src || p, alt: p.alt || '', type: 'photo' })));
     if (piece.images?.packshot) liste.push({ src: piece.images.packshot, alt: textes.rendu, type: 'rendu' });
     return liste;
   }
@@ -50,6 +57,12 @@ export function initFichePiece({ contenu, pieces, catalogue }) {
     const liste = images(piece);
     const montrer = (i) => {
       const im = liste[i];
+      principale.removeAttribute('srcset');
+      if (im.srcset) {
+        principale.srcset = im.srcset;
+        principale.sizes = '(min-width: 760px) 55vw, 100vw';
+      }
+      if (im.width) { principale.width = im.width; principale.height = im.height; } else { principale.removeAttribute('width'); principale.removeAttribute('height'); }
       principale.src = im.src;
       principale.alt = typo(`${desc} — ${im.alt}`);
       principale.classList.toggle('est-rendu', im.type === 'rendu');
@@ -60,7 +73,7 @@ export function initFichePiece({ contenu, pieces, catalogue }) {
       b.type = 'button';
       b.setAttribute('aria-label', typo(`${textes.voirImage} ${i + 1} : ${im.alt}`));
       const v = document.createElement('img');
-      v.src = im.src; v.alt = ''; v.loading = 'lazy'; v.decoding = 'async';
+      v.src = im.vignette || im.src; v.alt = ''; v.loading = 'lazy'; v.decoding = 'async';
       b.append(v);
       b.addEventListener('click', () => montrer(i));
       vignettes.append(b);
@@ -80,12 +93,13 @@ export function initFichePiece({ contenu, pieces, catalogue }) {
     const { dims, poids } = ligneDimensions(contenu);
     const lignes = [
       [textes.couleur, nomCouleur(catalogue, piece)],
-      [textes.etiquette, nomEtiquette(catalogue, piece)],
+      [textes.etiquette, piece.etiquette || nomEtiquette(catalogue, piece)],
       [textes.caisson, nomCaisson(catalogue, piece).replace(/^caisson /, '').replace(/^./, (c) => c.toUpperCase())],
       [textes.format, piece.format ? `C${piece.format}` : '[À REMPLIR]'],
       [textes.dimensions, dims || '[À VALIDER]'],
       [textes.poids, poids || '[À VALIDER]'],
       [textes.prix, `${contenu.appel.prix}, ${contenu.appel.tva}`],
+      [textes.livraison, textes.livraisonValeur],
     ];
     for (const [k, v] of lignes) {
       if (!v) continue;
@@ -121,8 +135,10 @@ export function initFichePiece({ contenu, pieces, catalogue }) {
     const carte = courante && document.querySelector(`.carte[data-numero="${courante.numero}"] .carte__ouvrir`);
     carte?.focus({ preventScroll: true });
   });
-  // Clic sur le fond : fermer
-  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  // Clic sur le fond, ou sur un lien vers une section de la page : fermer
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog || e.target.closest('a[href^="#"]')) dialog.close();
+  });
 
   const depuisAncre = () => {
     const m = /^#piece-(\d{1,2})$/.exec(location.hash);

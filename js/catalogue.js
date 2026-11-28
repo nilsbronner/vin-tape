@@ -6,24 +6,40 @@ import { creer, typo } from './contenu.js';
 import { choisir, surChoix } from './selection.js';
 
 const LIEN_VALIDE = /^https:\/\/\S+$/;
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-// Bouton « Réserver cette pièce », « Bientôt disponible » ou « Vendue ».
-export function boutonReserver(piece, textes, { libelle, description = '' } = {}) {
+// Réglages de vente (contenu.json) : fixés une fois au démarrage.
+const vente = { ouverte: false, email: '', sujet: '' };
+export function configurerVente(contenu) {
+  vente.ouverte = contenu.venteOuverte === true;
+  vente.email = EMAIL.test(contenu.appel?.contactEmail || '') ? contenu.appel.contactEmail : '';
+  vente.sujet = contenu.catalogue?.sujetPrevenu || '';
+}
+
+// Bouton d'une pièce :
+// - « Vendue » si la pièce est vendue ;
+// - « Acheter — 850 € TTC » seulement si la vente est ouverte ET le lien Stripe rempli ;
+// - sinon « Être prévenu de l'ouverture » (e-mail au contact, ou section contact).
+export function boutonReserver(piece, textes, { description = '' } = {}) {
   if (!estDisponible(piece)) {
     const span = creer('span', 'bouton', textes.vendue);
     span.setAttribute('aria-disabled', 'true');
     return span;
   }
-  if (LIEN_VALIDE.test(piece.lienPaiement || '')) {
-    const a = creer('a', 'bouton', libelle || textes.reserver);
+  const detail = `n° ${numeroAffiche(piece)}${description ? `, ${description}` : ''}`;
+  if (vente.ouverte && LIEN_VALIDE.test(piece.lienPaiement || '')) {
+    const a = creer('a', 'bouton', textes.acheter);
     a.href = piece.lienPaiement;
     a.rel = 'noopener';
-    a.setAttribute('aria-label', typo(`${libelle || textes.reserver} : n° ${numeroAffiche(piece)}${description ? `, ${description}` : ''}`));
+    a.setAttribute('aria-label', typo(`${textes.acheter} : ${detail}`));
     return a;
   }
-  const span = creer('span', 'bouton', textes.bientot);
-  span.setAttribute('aria-disabled', 'true');
-  return span;
+  const a = creer('a', 'bouton bouton--contour bouton--prevenir', textes.etrePrevenu);
+  a.href = vente.email
+    ? `mailto:${vente.email}?subject=${encodeURIComponent(`${vente.sujet} (n° ${numeroAffiche(piece)})`)}`
+    : '#reserver';
+  a.setAttribute('aria-label', typo(`${textes.etrePrevenu} : ${detail}`));
+  return a;
 }
 
 function carte(piece, index, { catalogue, textes, ouvrirFiche }) {
@@ -138,7 +154,7 @@ export function initCatalogue({ contenu, pieces, catalogue, ouvrirFiche }) {
     surChoix((piece) => {
       emplacement.textContent = '';
       if (estDisponible(piece)) {
-        emplacement.append(boutonReserver(piece, textes, { libelle: `Réserver le n° ${numeroAffiche(piece)}`, description: resume(catalogue, piece) }));
+        emplacement.append(boutonReserver(piece, textes, { description: resume(catalogue, piece) }));
       }
     });
   }

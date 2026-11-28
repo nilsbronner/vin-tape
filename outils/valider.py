@@ -38,6 +38,9 @@ if sorted(n for n in numeros if isinstance(n, int)) != list(range(1, 25)):
     doublons = sorted({n for n in numeros if numeros.count(n) > 1})
     err(f'numéros non conformes (attendu 1 à 24, uniques) — manquants : {manquants or "aucun"}, en double : {doublons or "aucun"}')
 
+ids = [p.get('id') for p in pieces]
+if len(set(ids)) != len(ids) or None in ids:
+    err('« id » manquant ou en double')
 combinaisons = set()
 for p in pieces:
     n = p.get('numero', '?')
@@ -49,6 +52,10 @@ for p in pieces:
     if p.get('version') not in VERSIONS:
         err(f'{nom} : version inconnue « {p.get("version")} » (connues : {", ".join(sorted(VERSIONS))})')
     combinaisons.add((p.get('couleur'), p.get('version')))
+    if p.get('prix') != 850:
+        avert(f'{nom} : prix {p.get("prix")} (attendu 850)')
+    if p.get('aTrouver'):
+        avert(f'{nom} : informations à trouver : {", ".join(p.get("champsATrouver", []))}')
     if p.get('statut') not in STATUTS:
         err(f'{nom} : statut « {p.get("statut")} » invalide (disponible ou vendue)')
     lien = p.get('lienPaiement', '')
@@ -57,7 +64,7 @@ for p in pieces:
     if lien and not lien.startswith('https://buy.stripe.com/'):
         avert(f'{nom} : lienPaiement ne ressemble pas à un Payment Link Stripe ({lien})')
     if p.get('statut') == 'disponible' and not lien:
-        avert(f'{nom} : pas encore de lien Stripe (affiche « Bientôt disponible »)')
+        avert(f'{nom} : pas encore de lien Stripe (affiche « Être prévenu de l'ouverture »)')
     if str(p.get('format', '')) not in FORMATS:
         avert(f'{nom} : format manquant ou inconnu (« {p.get("format", "")} », attendu 60 ou 90)')
     c = p.get('caisson')
@@ -87,9 +94,9 @@ if len(combinaisons) != len(pieces):
 try:
     contenu = json.load(open(os.path.join(RACINE, 'contenu.json'), encoding='utf-8'))
     ft = contenu.get('ficheTechnique', {})
-    dim = ft.get('dimensionsCm', {})
+    dim = ft.get('dimensionsMm', {})
     if not all(isinstance(dim.get(k), (int, float)) for k in ('largeur', 'hauteur', 'profondeur')):
-        avert('ficheTechnique.dimensionsCm incomplet : la 3D et la réalité augmentée utilisent des dimensions provisoires')
+        avert('ficheTechnique.dimensionsMm incomplet : la 3D et la réalité augmentée utilisent des dimensions provisoires')
     if not isinstance(ft.get('poidsKg'), (int, float)):
         avert('ficheTechnique.poidsKg non renseigné')
 except (OSError, json.JSONDecodeError) as e:

@@ -8,7 +8,7 @@ Usage : python3 outils/appliquer_domaine.py
 import json, os, re, sys
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES_SITEMAP = ['/', '/mentions-legales', '/cgv', '/confidentialite']
+PAGES_SITEMAP = ['/', '/mentions-legales', '/cgv', '/livraison-retours', '/confidentialite']
 
 def lire(nom):
     return open(os.path.join(RACINE, nom), encoding='utf-8').read()

@@ -53,7 +53,7 @@ Le script contrôle `pieces.json` sans rien modifier : 24 pièces, numéros uniq
 
 ## Fiche d'une pièce et vraies photos
 
-Un clic sur une pièce du catalogue ouvre sa fiche : galerie (vraies photos d'abord, puis le rendu 3D), étiquette, caisson, format, dimensions, poids, prix, réservation et accès à la 3D. Chaque fiche a un lien direct partageable : `https://…/#piece-07`.
+Un clic sur une pièce du catalogue ouvre sa fiche : galerie (photos du shooting en 3/4, face et dos d'abord, puis les autres photos, puis le rendu 3D), étiquette, caisson, format, dimensions, poids, prix, réservation et accès à la 3D. Chaque fiche a un lien direct partageable : `https://…/#piece-07`.
 
 Les vraies photos sont dans le champ `"photos"` de chaque pièce (`pieces.json`) :
 
@@ -65,19 +65,29 @@ Les vraies photos sont dans le champ `"photos"` de chaque pièce (`pieces.json`)
 
 Pour en ajouter : original dans `/originals/`, puis `python3 outils/optimiser_photos.py --dossier assets/pieces/photos originals/IMG_1234.jpg`, puis ajouter la ligne dans `"photos"`. Les photos de face et de dos actuelles sont recadrées depuis les photos du 6 novembre par `outils/extraire_photos.py`.
 
-**Dimensions et poids** : `contenu.json` → `"ficheTechnique.dimensionsCm"` (largeur, hauteur, profondeur en cm) et `"ficheTechnique.poidsKg"`. Ils remplissent la fiche technique et les fiches des pièces, et règlent l'échelle de la 3D et de la réalité augmentée.
+**Dimensions et poids** : `contenu.json` → `"ficheTechnique.dimensionsMm"` (412 × 235 × 200 mm) et `"ficheTechnique.poidsKg"` (6,3). Ils remplissent la fiche technique et les fiches des pièces. Les modèles 3D `-v6.glb` sont construits à cette taille réelle (échelle 1, indispensable pour Scene Viewer sur Android) ; les `-v5` restent dans le dépôt en secours. Une valeur à confirmer porte `"<champ>ATrouver": true` et s'affiche avec [À VALIDER].
+
+## Photos du shooting (24 novembre 2026)
+
+- Originaux : `assets/photos-shooting/NBP-xx.jpg`, **jamais commités** (ignorés par git).
+- `photos.json` (racine) : une entrée par photo (`nbp`, `type`, `pieceId` ou `null`, `aValider`, `alt` en français). `"publier": false` exclut une photo (ex. NBP-59, où une marque de composant est lisible). `selection` choisit le hero, le portrait, la galerie « Détails », la livraison et la réserve du calendrier de l'Avent.
+- Générer les WebP (640 / 1280 / 2048 px, sans agrandissement) dans `/img/shooting/` :
+
+```bash
+python3 outils/pipeline_shooting.py
+```
+
+Pour passer aux **exports HD**, remplacer les JPEG sous les mêmes noms et relancer la commande : les noms des WebP ne changent pas, et `/img/` n'est pas en cache long, donc rien d'autre à modifier.
+
+Une photo s'affiche dans la fiche d'une pièce si son `pieceId` correspond à l'`id` de la pièce et que son type est `produit-3-4`, `face` ou `arriere`.
 
 ## Livraison et paiement
 
-Textes dans `contenu.json` → `"livraison"` : une ligne par sujet (prix, paiement, expédition, emballage, transporteur, frais). Les frais de livraison sont `[À DÉFINIR]` : remplacer la valeur de la ligne « Frais de livraison » quand les tarifs DHL / UPS sont fixés.
+Textes dans `contenu.json` → `"livraison"` : une ligne par sujet (prix, paiement, expédition, emballage, transporteur, frais). Frais : **53 € TTC en France**, rappelés sur chaque fiche (`fichePiece.livraisonValeur`). Rien n'est affirmé pour l'étranger tant que ce n'est pas fixé.
 
-**Photos du carton** : déposer les originaux dans `/originals/` (jamais commités), puis :
+La page `/livraison-retours` (`livraison-retours.html`, textes dans `legal.livraisonRetours`) détaille expédition, transporteur, frais et retours ; elle est liée dans le pied de page avec les mentions légales et les CGV. Les passages [À COMPLÉTER] attendent les informations du vendeur.
 
-```bash
-python3 outils/optimiser_photos.py originals/carton-1.jpg originals/carton-2.jpg
-```
-
-Le script crée `assets/img/carton-1-v1.webp` et `carton-2-v1.webp` (WebP, 1600 px, moins de 300 Ko). Renseigner ensuite leurs chemins dans `"livraison.photos[].src"`. Le même outil sert pour toutes les photos réelles (option `--dossier`).
+**Photos du carton** : ce sont les photos du shooting NBP-75 et NBP-81, référencées par `"nbp"` dans `"livraison.photos"` (voir « Photos du shooting »). Pour une autre photo, mettre son numéro `nbp`, ou un chemin `src` produit par `outils/optimiser_photos.py`.
 
 ## Vidéos (démo et artiste)
 
@@ -152,7 +162,7 @@ Créer le lien dans le tableau de bord Stripe (Liens de paiement → Nouveau) :
 "lienPaiement": "https://buy.stripe.com/xxxxxxxx"
 ```
 
-Tant que le champ est vide, la pièce affiche « Bientôt disponible ». `python3 outils/valider.py` vérifie que chaque lien commence par `https://`.
+Le bouton « Acheter — 850 € TTC » n'apparaît que si **les deux** conditions sont réunies : `"venteOuverte": true` dans `contenu.json` **et** un lien rempli. Sinon la pièce affiche « Être prévenu de l'ouverture » (un e-mail vers `appel.contactEmail`, ou la section Réserver tant que l'adresse n'est pas renseignée). `python3 outils/valider.py` vérifie que chaque lien commence par `https://`.
 
 ### Après une vente : passer la pièce en « vendue »
 
@@ -207,12 +217,14 @@ Le script recopie l'adresse dans `index.html` (canonical, `og:url`, images de pa
 
 ```bash
 python3 outils/valider.py
-grep -rn "À REMPLIR\|À VALIDER\|À DÉFINIR" contenu.json pieces.json index.html
+grep -rn "À REMPLIR\|À VALIDER\|À DÉFINIR\|À COMPLÉTER" contenu.json pieces.json index.html
 ```
 
 - Vraie numérotation, dimensions et poids, puis `outils/generer_epingles.py`.
 - Un Payment Link Stripe (limité à 1 paiement) par pièce.
-- Textes [À REMPLIR] / [À VALIDER] / [À DÉFINIR] : artiste, savoir-faire, origine, frais de livraison, pages légales, pied de page, contact.
+- Textes [À REMPLIR] / [À VALIDER] / [À DÉFINIR] / [À COMPLÉTER] : origine, livraison hors France, pages légales (mentions légales, CGV, livraison et retours), pied de page, contact.
+- Passer `"venteOuverte": true` dans `contenu.json` le jour de l'ouverture.
+- Vérifier que l'offre Vercel permet un usage commercial (l'offre Hobby ne le permet pas).
 - Adresse définitive (`urlSite`) et code de vérification Pinterest.
 ## Organisation du code
 
@@ -222,8 +234,10 @@ grep -rn "À REMPLIR\|À VALIDER\|À DÉFINIR" contenu.json pieces.json index.ht
 | `contenu.json`, `pieces.json`, `boutiques.json` | Textes, pièces, boutiques |
 | `css/vintape.css` | Styles (mobile first) |
 | `js/app.js` | Point d'entrée |
+| `photos.json`, `img/shooting/` | Photos du shooting et leurs WebP |
+| `js/photos.js` | Chargement de `photos.json`, images responsives (`srcset`) |
 | `js/hero.js`, `js/idee.js`, `js/catalogue.js`, `js/fiche-piece.js`, `js/boutiques.js`, `js/videos.js`, `js/voir-en-3d.js` | Une section ou un module chacun |
-| `outils/` | Scripts hors site : modèles 3D (`generer_modeles.py`, `packshots.js`), photos (`optimiser_photos.py`, `extraire_photos.py`), contrôle (`valider.py`), épingles (`generer_epingles.py`), adresse (`appliquer_domaine.py`) |
+| `outils/` | Scripts hors site : modèles 3D (`generer_modeles.py`, `packshots.js`), photos (`optimiser_photos.py`, `extraire_photos.py`, `pipeline_shooting.py`), contrôle (`valider.py`), épingles (`generer_epingles.py`), adresse (`appliquer_domaine.py`) |
 | `js/contenu.js`, `js/sections.js` | Remplissage des textes |
 | `assets/` | Polices, images. Cache d'un an : changer le nom d'un fichier (`-v2`) pour le remplacer |
 
