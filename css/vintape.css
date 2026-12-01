@@ -71,7 +71,6 @@ body {
 }
 /* Une note de couleur des pièces par section */
 #artiste { --piste: #8fd3bc; }
-#idee { --piste: #f0782d; }
 #savoir-faire { --piste: #f3c43b; }
 #catalogue { --piste: #d8392b; }
 #livraison { --piste: #b4491b; }
@@ -564,117 +563,6 @@ blockquote, figure { margin: 0; }
 }
 
 /* ==========================================================================
-   L'idée : la façade, ses haut-parleurs et son évent
-   ========================================================================== */
-.idee {
-  --phrase: 1; --zoom: 1; --conn: 1;
-  position: relative;
-  padding: clamp(5rem, 12vw, 9rem) 0;
-  background: linear-gradient(var(--fond), var(--fond-2) 30%, var(--fond-2) 70%, var(--fond));
-}
-.idee__scene {
-  display: grid;
-  gap: clamp(1.25rem, 3vh, 2.5rem);
-  align-content: center;
-  padding: 0 var(--marge);
-  max-width: calc(var(--largeur) + 2 * var(--marge));
-  margin-inline: auto;
-}
-.idee__tete { margin-bottom: 0; }
-.idee__phrase {
-  font-family: var(--police-titre);
-  font-weight: 800;
-  text-transform: uppercase;
-  font-size: clamp(2.2rem, 7.5vw, 5.5rem);
-  line-height: 1.04;
-  text-wrap: balance;
-  opacity: var(--phrase);
-  transform: translateY(calc((1 - var(--phrase)) * 30px));
-}
-.idee__visuel { display: grid; gap: clamp(1rem, 3vh, 2rem); align-items: center; }
-.idee__facade {
-  position: relative;
-  width: min(100%, 44rem);
-  justify-self: center;
-  border-radius: 10px;
-  overflow: visible;
-  transform: scale(calc(.92 + .08 * var(--zoom)));
-  opacity: calc(.4 + .6 * var(--zoom));
-  filter: drop-shadow(0 22px 28px rgb(var(--ombre) / .22));
-}
-.idee__facade img { width: 100%; border-radius: 10px; }
-.repere {
-  position: absolute; left: var(--x); top: var(--y);
-  translate: -50% -50%;
-  display: grid; place-items: center;
-  width: clamp(1.7rem, 4vw, 2.4rem); height: clamp(1.7rem, 4vw, 2.4rem);
-  border-radius: 50%;
-  background: var(--jaune);
-  color: var(--texte);
-  font-family: var(--police-mono);
-  font-size: clamp(.8rem, 2vw, 1rem);
-  box-shadow: 0 0 0 6px rgb(243 196 59 / .35), 0 6px 14px rgb(var(--ombre) / .25);
-}
-.idee--anime .repere { opacity: 0; scale: .4; transition: opacity .4s var(--ease), scale .5s cubic-bezier(.3, 1.6, .5, 1); }
-.idee--anime .repere.est-active { opacity: 1; scale: 1; }
-.idee__etapes {
-  list-style: none;
-  counter-reset: etape;
-  display: grid; gap: .6rem;
-  font-size: clamp(.95rem, 2.6vw, 1.15rem);
-}
-.idee__etape {
-  counter-increment: etape;
-  display: grid; grid-template-columns: 1.9rem 1fr; gap: .75rem; align-items: center;
-  line-height: 1.35;
-}
-.idee__etape::before {
-  content: counter(etape);
-  display: grid; place-items: center;
-  width: 1.9rem; height: 1.9rem;
-  border-radius: 50%;
-  background: var(--jaune);
-  color: var(--texte);
-  font-family: var(--police-mono);
-  font-size: .85rem;
-}
-.idee__connectique {
-  list-style: none;
-  display: flex; flex-wrap: wrap; gap: .5rem;
-  opacity: var(--conn);
-  transform: translateY(calc((1 - var(--conn)) * 20px));
-}
-.idee__connectique li {
-  padding: .45rem .95rem;
-  border: 1px solid var(--ligne);
-  border-radius: 999px;
-  font-family: var(--police-mono);
-  font-size: .78rem;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  background: var(--carte);
-}
-
-/* Version animée (JS actif, mouvement autorisé) */
-.idee--anime { height: 320vh; padding: 0; }
-.idee--anime .idee__scene {
-  position: sticky; top: 0;
-  min-height: 100vh; min-height: 100svh;
-  padding-top: 4.5rem; padding-bottom: 2rem;
-}
-.idee--anime .idee__etape { opacity: .18; transform: translateX(-8px); transition: opacity .5s var(--ease), transform .5s var(--ease); }
-.idee--anime .idee__etape.est-active { opacity: 1; transform: none; }
-
-@media (min-width: 900px) {
-  .idee__visuel { grid-template-columns: 7fr 5fr; gap: 4rem; }
-  .idee__etapes { gap: 1.1rem; }
-}
-@media (max-height: 700px) and (max-width: 899px) {
-  .idee__facade { width: min(100%, 24rem); }
-  .idee__phrase { font-size: 2rem; }
-}
-
-/* ==========================================================================
    Catalogue
    ========================================================================== */
 .catalogue { padding-inline: 0; max-width: none; }
@@ -1079,6 +967,6 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: 44px
   border-radius: var(--rayon);
 }
 @media (min-width: 900px) {
-  .details__liste { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
+  .details__liste { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; }
   .details__photo { flex: none; }
 }
