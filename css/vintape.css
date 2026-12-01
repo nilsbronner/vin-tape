@@ -497,7 +497,7 @@ blockquote, figure { margin: 0; }
 
 .hero__piece {
   position: relative;
-  aspect-ratio: 889 / 689;
+  aspect-ratio: 897 / 690;
   animation: flotte 7s ease-in-out infinite;
 }
 .hero__piece img {
@@ -719,7 +719,7 @@ blockquote, figure { margin: 0; }
 }
 .carte__visuel img {
   width: 100%; height: auto;
-  aspect-ratio: 889 / 689;
+  aspect-ratio: 897 / 690;
   object-fit: contain;
   filter: drop-shadow(0 14px 16px rgb(var(--ombre) / .22));
   transition: transform .5s var(--ease);

@@ -11,7 +11,7 @@ const BIBLIOTHEQUE = '/assets/vendor/model-viewer-4.4.0.min.js';
 // Encombrement des modèles v6 générés par outils/generer_modeles.py (en mm) :
 // ils sont à la vraie taille, l'échelle vaut donc 1 (indispensable pour Scene Viewer
 // sur Android, qui ignore l'attribut scale).
-// Taille à laquelle les modèles v7 sont construits (hauteur pieds compris, sans les boutons).
+// Taille à laquelle les modèles v8 sont construits (hauteur pieds compris, sans les boutons).
 const MODELE_MM = { largeur: 412, hauteur: 235, profondeur: 200 };
 
 export function initVoirEn3D({ contenu, pieces, catalogue }) {
@@ -71,8 +71,8 @@ export function initVoirEn3D({ contenu, pieces, catalogue }) {
   const poster = document.createElement('img');
   poster.className = 'v3d__poster';
   poster.alt = '';
-  poster.width = 889;
-  poster.height = 689;
+  poster.width = 897;
+  poster.height = 690;
   scene.append(poster, mv);
 
   let courant = null;
