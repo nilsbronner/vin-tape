@@ -35,8 +35,8 @@ export function initHero({ contenu, pieces, catalogue }) {
       img.src = piece.images.packshot;
       img.alt = '';
       img.setAttribute('aria-hidden', 'true');
-      img.width = 951;
-      img.height = 650;
+      img.width = 889;
+      img.height = 689;
       img.decoding = 'async';
       cible.append(img);
       images[i] = img;

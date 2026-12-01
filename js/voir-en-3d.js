@@ -71,8 +71,8 @@ export function initVoirEn3D({ contenu, pieces, catalogue }) {
   const poster = document.createElement('img');
   poster.className = 'v3d__poster';
   poster.alt = '';
-  poster.width = 951;
-  poster.height = 650;
+  poster.width = 889;
+  poster.height = 689;
   scene.append(poster, mv);
 
   let courant = null;
