@@ -45,7 +45,10 @@ export function remplirAvis(contenu) {
   const ul = document.querySelector('[data-avis]');
   if (!ul) return;
   ul.textContent = '';
-  contenu.avis.liste.forEach((avis, i) => {
+  // Seuls les vrais avis s'affichent ; sans aucun, la section reste masquée.
+  const vrais = contenu.avis.liste.filter((a) => a.texte && !contientMarqueur(a.texte) && !contientMarqueur(a.auteur || ''));
+  ul.closest('section').hidden = !vrais.length;
+  vrais.forEach((avis, i) => {
     const li = creer('li', 'avis__carte revele');
     li.style.setProperty('--i', i);
     if (avis.video) {
@@ -154,7 +157,7 @@ export function remplirDetails(contenu, photos) {
   liste.setAttribute('aria-label', contenu.savoirFaire.detailsLegende || '');
   for (const p of choix) {
     const li = creer('li', 'details__photo');
-    li.append(imageShooting(p, { sizes: '(min-width: 900px) 22vw, 60vw' }));
+    li.append(imageShooting(p, { sizes: '(min-width: 900px) 18vw, 60vw' }));
     liste.append(li);
   }
   cible.hidden = false;

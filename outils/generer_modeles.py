@@ -6,7 +6,7 @@ Prérequis : pip install opencv-python-headless pillow numpy
 Sources (non versionnées) : photos du shooting dans assets/photos-shooting/ (« NBP-xx »),
 sinon photos du 6 novembre dans /originals/. Voir outils/pieces-photos.json.
 """
-import glob, io, json, os, sys
+import glob, io, json, math, os, sys
 import numpy as np, cv2
 from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(__file__))
@@ -17,7 +17,7 @@ ORIG = os.path.join(RACINE, 'originals')
 SHOOTING = os.path.join(RACINE, 'assets', 'photos-shooting')
 SORTIE_TEX = os.path.join(RACINE, 'assets', 'pieces')
 SORTIE_GLB = os.path.join(RACINE, 'assets', 'modeles')
-VERSION = 'v7'
+VERSION = 'v8'
 
 # Dimensions réelles (fiche technique) : 412 × 235 × 200 mm.
 # Mesure sur les 22 photos de face du shooting (prises de face, à hauteur) : la plaque
@@ -26,16 +26,17 @@ VERSION = 'v7'
 # (qui ajoutent environ 20 mm).
 ENCOMBREMENT = (0.412, 0.235, 0.200)
 LARGEUR = ENCOMBREMENT[0]
-PROFONDEUR = ENCOMBREMENT[2] - 0.0065   # moins le relief de façade (cadre 2,5 mm + trapèze 4 mm)
+PROFONDEUR = ENCOMBREMENT[2] - 0.004   # moins le relief du trapèze de façade (4 mm)
 EPAISSEUR_FACADE = 0.02         # plaque de façade épaisse, bords arrondis
-RAYON_FACADE = 0.006
-RELIEF_CADRE = 0.0025           # cadre surélevé autour de l'étiquette (étiquette en retrait)
+RAYON_FACADE = 0.004
 RELIEF_TRAPEZE = 0.004          # trapèze du bas, encore plus en avant
 
 # Zones de la façade, en fraction de la largeur (u) et de la hauteur (v, depuis le haut),
 # mesurées sur les photos redressées (même dessin pour toutes les pièces).
 ETIQUETTE = {'u': (0.05, 0.95), 'v': (0.085, 0.735)}
-TRAPEZE = [(0.225, 0.745), (0.775, 0.745), (0.80, 1.0), (0.20, 1.0)]
+TRAPEZE = [(0.225, 0.746), (0.775, 0.746), (0.80, 1.0), (0.20, 1.0)]
+EVENT = {'u': 0.5, 'v': 0.64}      # centre de l'évent (trou de 69 mm de diamètre)
+ECHANCRURE = 0.037                 # rayon de l'arc du trapèze autour de l'évent (m)
 PIEDS = 0.011
 HAUTEUR = ENCOMBREMENT[1] - PIEDS   # façade et caisson (0,224 m)
 TEX_L = 1536
@@ -125,16 +126,23 @@ def modele(cle, config_caisson, donnees):
     x_de = lambda u: -W / 2 + u * W
     y_de = lambda v: yc + H / 2 - v * H
     uv_de = lambda x, y: ((x + W / 2) / W, (yc + H / 2 - y) / H)
-    eu, ev = ETIQUETTE['u'], ETIQUETTE['v']
-    bandes = [((mu, mv), (1 - mu, ev[0])), ((mu, ev[1]), (1 - mu, 1 - mv)),
-              ((mu, ev[0]), (eu[0], ev[1])), ((eu[1], ev[0]), (1 - mu, ev[1]))]
+    # Trapèze du bas, en avant, échancré en arc autour de l'évent (comme sur la pièce) :
+    # deux moitiés en miroir, chacune triangulée depuis son coin bas (forme étoilée).
     m_flanc = s.materiau('facade-flanc', lineaire(tuple(c * 0.55 for c in couleur)), rugosite=0.6)
     avants, flancs = [], []
-    for (u0, v0), (u1, v1) in bandes:
-        contour = [(x_de(u0), y_de(v0)), (x_de(u1), y_de(v0)), (x_de(u1), y_de(v1)), (x_de(u0), y_de(v1))]
-        a, f = prisme(contour, z0, z0 + RELIEF_CADRE, uv_de); avants.append(a); flancs.append(f)
-    contour = [(x_de(u), y_de(min(v, 1 - mv))) for u, v in TRAPEZE]
-    a, f = prisme(contour, z0 + RELIEF_CADRE, z0 + RELIEF_CADRE + RELIEF_TRAPEZE, uv_de); avants.append(a); flancs.append(f)
+    (u_hg, v_h), (u_hd, _), (u_bd, _), (u_bg, _) = TRAPEZE
+    xc, yc_evt = x_de(EVENT['u']), y_de(EVENT['v'])
+    r = ECHANCRURE
+    dy = yc_evt - y_de(v_h)
+    dx = math.sqrt(max(r * r - dy * dy, 0))
+    a0 = math.atan2(-dy, -dx)          # point de l'arc sur le bord haut, côté gauche
+    arc = [(xc + r * math.cos(t), yc_evt + r * math.sin(t))
+           for t in np.linspace(a0, -math.pi / 2, 10)]
+    y_bas = y_de(1 - mv)
+    gauche = [(x_de(u_bg), y_bas), (x_de(u_hg), y_de(v_h))] + arc + [(xc, y_bas)]
+    droite = [(-x, y) for x, y in gauche]
+    for contour in (gauche, droite):
+        a, f = prisme(contour, z0, z0 + RELIEF_TRAPEZE, uv_de); avants.append(a); flancs.append(f)
     s.maillage('facade-relief', [(*fusion(avants), m_face), (*fusion(flancs), m_flanc)])
     # Caisson, couleur réglable face par face
     # Caisson à fleur de la façade : même largeur, même hauteur, même arrondi
@@ -152,24 +160,56 @@ def modele(cle, config_caisson, donnees):
     else:
         prims.append((*caisson['arriere'], mat(faces_caisson['dos'])))
     s.maillage('caisson', prims)
-    # Module de réglages (basses, aigus, volume) centré sur le dessus, et pieds
+    # Module de réglages sur le dessus, d'après les photos (NBP-32, NBP-59) : platine noire
+    # 80 × 26 mm, trois boutons moletés noirs à liseré alu ; vus de face : basses (petit),
+    # aigus (moyen), volume (gros, 19 mm) de gauche à droite.
     haut = PIEDS + H / 2 + hc / 2
     zr = -D / 2 + pc / 2
-    morceaux = [face_boite((0, haut + 0.002, zr), (0.12, 0.004, 0.045), n) for n in FACES_TOUTES]
-    for x, r in ((-0.03, 0.0095), (0.0, 0.0075), (0.026, 0.0075)):
-        morceaux.append(cylindre(x, haut + 0.004, zr, r, 0.016))
-    for sx in (-1, 1):
-        for sz in (-1, 1):
-            morceaux.append(cylindre(sx * (W / 2 - 0.04), 0, -D / 2 + pc / 2 + sz * (pc / 2 - 0.04), 0.012, PIEDS))
-    pos, nor, ind = [], [], []
-    for p, n, _uv, i in morceaux:
-        base = len(pos); pos += p; nor += n; ind += [base + k for k in i]
-    s.maillage('details', [(pos, nor, None, ind, m_noir)])
+    m_platine = s.materiau('platine', lineaire((0.035, 0.035, 0.038)), rugosite=0.45, metal=0.3)
+    m_bouton = s.materiau('bouton', lineaire((0.05, 0.05, 0.055)), rugosite=0.32, metal=0.7)
+    m_alu = s.materiau('alu', lineaire((0.80, 0.80, 0.82)), rugosite=0.22, metal=1.0)
+    m_repere = s.materiau('repere', lineaire((0.92, 0.92, 0.92)), rugosite=0.4)
+    platine = boite_arrondie((0, haut + 0.00125, zr), (0.080, 0.0025, 0.026), 0.003)
+    corps, alus, reperes = [], [], []
+    y0 = haut + 0.0025
+    for x, d, h in ((-0.0166, 0.0136, 0.0095), (0.0007, 0.0145, 0.010), (0.0185, 0.019, 0.011)):
+        r = d / 2
+        corps.append(molette(x, y0, zr, r, h - 0.0016))
+        alus.append(cylindre(x, y0 + h - 0.0016, zr, r * 0.985, 0.0012, seg=48))
+        corps.append(cylindre(x, y0 + h - 0.0004, zr, r * 0.90, 0.0004, seg=48))
+        reperes.append(face_boite((x, y0 + h + 0.00005, zr + r * 0.55), (0.0008, 0.0001, r * 0.6), 'dessus'))
+    pieds = [cylindre(sx * (W / 2 - 0.04), 0, -D / 2 + pc / 2 + sz * (pc / 2 - 0.04), 0.012, PIEDS)
+             for sx in (-1, 1) for sz in (-1, 1)]
+    def groupe(morceaux, mat):
+        pos, nor, ind = [], [], []
+        for p, n, _uv, i in morceaux:
+            base = len(pos); pos += p; nor += n; ind += [base + k for k in i]
+        return (pos, nor, None, ind, mat)
+    s.maillage('reglages', [
+        (*fusion(list(platine.values())), m_platine),
+        groupe(corps, m_bouton), groupe(alus, m_alu), groupe(reperes, m_repere),
+    ])
+    s.maillage('pieds', [groupe(pieds, m_noir)])
     chemin = os.path.join(SORTIE_GLB, f'{cle}-{VERSION}.glb')
     s.ecrire(chemin)
     return chemin, os.path.getsize(chemin)
 
 FACES_TOUTES = ('avant', 'arriere', 'gauche', 'droite', 'dessus', 'dessous')
+
+def molette(cx, cy, cz, r, h, stries=40):
+    """Bouton moleté : cylindre vertical à stries (rayon alterné), sans dessus."""
+    pos, nor, ind = [], [], []
+    n = stries * 2
+    for k in range(n + 1):
+        a = 2 * math.pi * k / n
+        rr = r if k % 2 == 0 else r * 0.93
+        x, z = math.cos(a), math.sin(a)
+        pos += [(cx + rr * x, cy, cz + rr * z), (cx + rr * x, cy + h, cz + rr * z)]
+        nor += [(x, 0, z), (x, 0, z)]
+    for k in range(n):
+        a, b = 2 * k, 2 * k + 2
+        ind += [a, a + 1, b, b, a + 1, b + 1]
+    return pos, nor, None, ind
 
 if __name__ == '__main__':
     os.makedirs(SORTIE_TEX, exist_ok=True); os.makedirs(SORTIE_GLB, exist_ok=True)

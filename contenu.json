@@ -70,44 +70,6 @@
     "citation": "[À REMPLIR] Une phrase de l'artiste, tirée de l'interview.",
     "auteurCitation": "EAZ"
   },
-  "idee": {
-    "piste": "A2",
-    "titre": "L'idée",
-    "phraseOuverture": {
-      "version": "question",
-      "question": "Et si ta cassette préférée se mettait à jouer toute seule ?",
-      "affirmation": "Une cassette. Sauf que celle-ci, c'est elle qui joue."
-    },
-    "etapes": [
-      "Dans les bobines : deux vrais haut-parleurs.",
-      "La fenêtre de bande garde ses bobines.",
-      "Le trou central est un évent bass-reflex."
-    ],
-    "connectique": [
-      "Bluetooth",
-      "Jack 3,5 mm",
-      "Secteur",
-      "Basses, aigus, volume"
-    ],
-    "facade": {
-      "image": "/assets/pieces/face-menthe-lownoise-v2.webp",
-      "alt": "Façade d'une enceinte Vin’tape menthe, étiquette Low-Noise",
-      "reperes": [
-        [
-          18.6,
-          38.5
-        ],
-        [
-          50.2,
-          32
-        ],
-        [
-          50.4,
-          63
-        ]
-      ]
-    }
-  },
   "savoirFaire": {
     "piste": "A3",
     "titre": "Intention et savoir-faire",

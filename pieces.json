@@ -55,9 +55,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-bleu-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-bleu-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/bleu-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/bleu-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/bleu-lownoise-face-v1.webp",
@@ -85,9 +85,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-bleu-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-bleu-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/bleu-alga-v7.glb",
+      "modele3d": "/assets/modeles/bleu-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/bleu-alga-face-v1.webp",
@@ -115,9 +115,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-bleu-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-bleu-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/bleu-chrome-v7.glb",
+      "modele3d": "/assets/modeles/bleu-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/bleu-chrome-face-v1.webp",
@@ -145,9 +145,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-jaune-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-jaune-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/jaune-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/jaune-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/jaune-lownoise-face-v1.webp",
@@ -175,9 +175,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-jaune-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-jaune-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/jaune-alga-v7.glb",
+      "modele3d": "/assets/modeles/jaune-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/jaune-alga-face-v1.webp",
@@ -205,9 +205,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-jaune-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-jaune-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/jaune-chrome-v7.glb",
+      "modele3d": "/assets/modeles/jaune-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/jaune-chrome-face-v1.webp",
@@ -235,9 +235,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-sauge-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-sauge-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/sauge-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/sauge-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/sauge-lownoise-face-v1.webp",
@@ -265,9 +265,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-sauge-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-sauge-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/sauge-alga-v7.glb",
+      "modele3d": "/assets/modeles/sauge-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/sauge-alga-face-v1.webp",
@@ -295,9 +295,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-sauge-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-sauge-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/sauge-chrome-v7.glb",
+      "modele3d": "/assets/modeles/sauge-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/sauge-chrome-face-v1.webp",
@@ -325,9 +325,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-orange-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-orange-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/orange-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/orange-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/orange-lownoise-face-v1.webp",
@@ -355,9 +355,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-orange-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-orange-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/orange-alga-v7.glb",
+      "modele3d": "/assets/modeles/orange-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/orange-alga-face-v1.webp",
@@ -385,9 +385,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-orange-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-orange-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/orange-chrome-v7.glb",
+      "modele3d": "/assets/modeles/orange-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/orange-chrome-face-v1.webp",
@@ -415,9 +415,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-rouge-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-rouge-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/rouge-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/rouge-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/rouge-lownoise-face-v1.webp",
@@ -445,9 +445,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-rouge-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-rouge-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/rouge-alga-v7.glb",
+      "modele3d": "/assets/modeles/rouge-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/rouge-alga-face-v1.webp",
@@ -475,9 +475,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-rouge-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-rouge-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/rouge-chrome-v7.glb",
+      "modele3d": "/assets/modeles/rouge-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/rouge-chrome-face-v1.webp",
@@ -505,9 +505,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-menthe-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-menthe-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/menthe-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/menthe-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/menthe-lownoise-face-v1.webp",
@@ -535,9 +535,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-menthe-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-menthe-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/menthe-alga-v7.glb",
+      "modele3d": "/assets/modeles/menthe-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/menthe-alga-face-v1.webp",
@@ -565,9 +565,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-menthe-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-menthe-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/menthe-chrome-v7.glb",
+      "modele3d": "/assets/modeles/menthe-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/menthe-chrome-face-v1.webp",
@@ -595,9 +595,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-vert-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-vert-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/vert-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/vert-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/vert-lownoise-face-v1.webp",
@@ -625,9 +625,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-vert-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-vert-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/vert-alga-v7.glb",
+      "modele3d": "/assets/modeles/vert-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/vert-alga-face-v1.webp",
@@ -655,9 +655,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-vert-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-vert-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/vert-chrome-v7.glb",
+      "modele3d": "/assets/modeles/vert-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/vert-chrome-face-v1.webp",
@@ -685,9 +685,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-violet-lownoise-v7.webp"
+        "packshot": "/assets/pieces/packshot-violet-lownoise-v8.webp"
       },
-      "modele3d": "/assets/modeles/violet-lownoise-v7.glb",
+      "modele3d": "/assets/modeles/violet-lownoise-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/violet-lownoise-face-v1.webp",
@@ -715,9 +715,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-violet-alga-v7.webp"
+        "packshot": "/assets/pieces/packshot-violet-alga-v8.webp"
       },
-      "modele3d": "/assets/modeles/violet-alga-v7.glb",
+      "modele3d": "/assets/modeles/violet-alga-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/violet-alga-face-v1.webp",
@@ -745,9 +745,9 @@
       "statut": "disponible",
       "lienPaiement": "",
       "images": {
-        "packshot": "/assets/pieces/packshot-violet-chrome-v7.webp"
+        "packshot": "/assets/pieces/packshot-violet-chrome-v8.webp"
       },
-      "modele3d": "/assets/modeles/violet-chrome-v7.glb",
+      "modele3d": "/assets/modeles/violet-chrome-v8.glb",
       "photos": [
         {
           "src": "/assets/pieces/photos/violet-chrome-face-v1.webp",

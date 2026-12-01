@@ -60,8 +60,8 @@ function carte(piece, index, { catalogue, textes, ouvrirFiche }) {
     img.alt = `Enceinte Vin’tape n° ${numeroAffiche(piece)} : ${resume(catalogue, piece)}`;
     img.loading = 'lazy';
     img.decoding = 'async';
-    img.width = 889;
-    img.height = 689;
+    img.width = 897;
+    img.height = 690;
     visuel.append(img);
   } else {
     visuel.classList.add('carte__visuel--vide');

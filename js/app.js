@@ -5,7 +5,6 @@ import {
 } from './sections.js';
 import { initRevele } from './revele.js';
 import { initHero } from './hero.js';
-import { initIdee } from './idee.js';
 import { initCatalogue, configurerVente } from './catalogue.js';
 import { initVoirEn3D } from './voir-en-3d.js';
 import { initBoutiques } from './boutiques.js';
@@ -66,7 +65,6 @@ async function demarrer() {
   majCompteurs(pieces);
   initHero({ contenu, pieces, catalogue });
   initRebours({ contenu });
-  initIdee({ contenu });
   configurerVente(contenu);
   const fiche = initFichePiece({ contenu, pieces, catalogue, photos });
   initCatalogue({ contenu, pieces, catalogue, ouvrirFiche: fiche.ouvrir });
