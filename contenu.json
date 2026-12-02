@@ -168,11 +168,12 @@
   "ouLeVoir": {
     "piste": "B2",
     "titre": "Où le voir",
-    "intro": "Avant de choisir, viens l'écouter en vrai.",
+    "intro": "Avant de choisir, viens l'écouter en vrai, à l'atelier d'EAZ.",
     "expose": "Exposé ici",
     "enVente": "En vente ici",
     "depuis": "Depuis le",
-    "lienSite": "Site de la boutique"
+    "lienSite": "Site de la boutique",
+    "evenement": "Atelier ouvert"
   },
   "voirChezMoi": {
     "piste": "B3",

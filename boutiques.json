@@ -1,4 +1,14 @@
 {
-  "_note": "Boutiques où voir ou acheter Vin'tape. Tant que la liste est vide, la section « Où le voir » ne s'affiche pas. Voir le README pour le format.",
-  "boutiques": []
+  "_note": "Boutiques où voir ou acheter Vin'tape. Tant que la liste est vide, la section « Où le voir » ne s'affiche pas. Voir le README pour le format. statut : expose, en vente, ou evenement (rendez-vous ponctuel avec dates / horaires / description en clair).",
+  "boutiques": [
+    {
+      "nom": "Atelier EAZ · Marché de Noël du Parc Gruber",
+      "ville": "Strasbourg",
+      "adresse": "Parc Gruber, Strasbourg",
+      "statut": "evenement",
+      "dates": "Décembre 2026 · dates à confirmer",
+      "description": "Les artistes et artisans du Parc Gruber ouvrent leurs ateliers pour leur marché de Noël. Viens écouter les Vin'tape et rencontrer Thierry.",
+      "_aValider": "Dates, horaires et adresse exacte de l'atelier pour l'édition 2026 (en 2025 : 13, 14, 20 et 21 décembre, 11 h – 19 h)."
+    }
+  ]
 }

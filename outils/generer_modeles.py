@@ -17,7 +17,7 @@ ORIG = os.path.join(RACINE, 'originals')
 SHOOTING = os.path.join(RACINE, 'assets', 'photos-shooting')
 SORTIE_TEX = os.path.join(RACINE, 'assets', 'pieces')
 SORTIE_GLB = os.path.join(RACINE, 'assets', 'modeles')
-VERSION = 'v8'
+VERSION = 'v9'
 
 # Dimensions réelles (fiche technique) : 412 × 235 × 200 mm.
 # Mesure sur les 22 photos de face du shooting (prises de face, à hauteur) : la plaque
@@ -27,7 +27,7 @@ VERSION = 'v8'
 ENCOMBREMENT = (0.412, 0.235, 0.200)
 LARGEUR = ENCOMBREMENT[0]
 PROFONDEUR = ENCOMBREMENT[2] - 0.004   # moins le relief du trapèze de façade (4 mm)
-EPAISSEUR_FACADE = 0.02         # plaque de façade épaisse, bords arrondis
+EPAISSEUR_FACADE = 0.045        # plaque de façade épaisse (≈ 1/4 de la profondeur, photos de côté du 2/12)
 RAYON_FACADE = 0.004
 RELIEF_TRAPEZE = 0.004          # trapèze du bas, encore plus en avant
 
