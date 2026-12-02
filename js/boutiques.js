@@ -16,6 +16,7 @@ function dateLisible(texte) {
 
 function carte(boutique, textes, index) {
   const enVente = boutique.statut === 'en vente';
+  const evenement = boutique.statut === 'evenement';
   const li = creer('li', 'boutique revele');
   li.style.setProperty('--i', index % 3);
   const article = creer('article', 'boutique__carte');
@@ -45,8 +46,14 @@ function carte(boutique, textes, index) {
   if (boutique.ville) titres.append(creer('p', 'boutique__ville', boutique.ville));
   tete.append(titres);
 
-  const badge = creer('p', `boutique__statut boutique__statut--${enVente ? 'vente' : 'expose'}`, enVente ? textes.enVente : textes.expose);
+  const badge = evenement
+    ? creer('p', 'boutique__statut boutique__statut--vente', textes.evenement)
+    : creer('p', `boutique__statut boutique__statut--${enVente ? 'vente' : 'expose'}`, enVente ? textes.enVente : textes.expose);
   article.append(tete, badge);
+  // Rendez-vous ponctuel (portes ouvertes, marché) : dates et horaires en clair
+  if (boutique.dates) article.append(creer('p', 'boutique__date', boutique.dates));
+  if (boutique.horaires) article.append(creer('p', 'boutique__date', boutique.horaires));
+  if (boutique.description) article.append(creer('p', 'boutique__ville', boutique.description));
 
   if (boutique.adresse) {
     const adresse = document.createElement('address');
@@ -80,7 +87,7 @@ export async function initBoutiques({ contenu }) {
   } catch (erreur) {
     console.error('boutiques.json illisible', erreur);
   }
-  boutiques = boutiques.filter((b) => b && b.nom && (b.statut === 'expose' || b.statut === 'en vente'));
+  boutiques = boutiques.filter((b) => b && b.nom && ['expose', 'en vente', 'evenement'].includes(b.statut));
   if (!boutiques.length) { section.hidden = true; return; }
   liste.textContent = '';
   boutiques.forEach((b, i) => liste.append(carte(b, contenu.ouLeVoir, i)));
