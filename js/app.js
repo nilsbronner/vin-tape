@@ -1,7 +1,7 @@
 import { chargerDonnees, estDisponible } from './donnees.js';
 import { remplirTextes } from './contenu.js';
 import {
-  remplirPortrait, remplirFiche, remplirLivraison, remplirDetails, remplirAvis, remplirContact, remplirPied,
+  remplirPortrait, remplirFiche, remplirLivraison, remplirDetails, remplirBandeau, remplirEngagements, remplirAvis, remplirContact, remplirPied,
 } from './sections.js';
 import { initRevele } from './revele.js';
 import { initHero } from './hero.js';
@@ -62,6 +62,8 @@ async function demarrer() {
   remplirAvis(contenu);
   remplirContact(contenu);
   remplirPied(contenu);
+  remplirBandeau(contenu);
+  remplirEngagements(contenu);
   majCompteurs(pieces);
   initHero({ contenu, pieces, catalogue });
   initRebours({ contenu });

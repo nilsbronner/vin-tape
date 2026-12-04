@@ -162,3 +162,38 @@ export function remplirDetails(contenu, photos) {
   }
   cible.hidden = false;
 }
+
+// Bandeau du haut : infos clés pour l'achat (défilent une par une sur mobile).
+export function remplirBandeau(contenu) {
+  const ul = document.querySelector('[data-bandeau]');
+  const elements = contenu.bandeau?.elements || [];
+  if (!ul || !elements.length) { ul?.remove(); return; }
+  ul.textContent = '';
+  elements.forEach(({ texte, lien }, i) => {
+    const li = creer('li', i === 0 ? 'est-active' : null);
+    if (lien) { const a = creer('a', null, texte); a.href = lien; li.append(a); } else ecrire(li, texte);
+    ul.append(li);
+  });
+  if (elements.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let i = 0;
+  setInterval(() => {
+    const items = ul.children;
+    items[i].classList.remove('est-active');
+    i = (i + 1) % items.length;
+    items[i].classList.add('est-active');
+  }, 4000);
+}
+
+// Engagements avant le pied de page.
+export function remplirEngagements(contenu) {
+  const ul = document.querySelector('[data-engagements-liste]');
+  const liste = contenu.engagements?.liste || [];
+  if (!ul) return;
+  if (!liste.length) { ul.closest('section').hidden = true; return; }
+  ul.textContent = '';
+  for (const { titre, texte } of liste) {
+    const li = creer('li', 'engagement');
+    li.append(creer('h3', 'engagement__titre', titre), creer('p', 'engagement__texte', texte));
+    ul.append(li);
+  }
+}
