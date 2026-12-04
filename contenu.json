@@ -80,7 +80,7 @@
       "Les caissons sont découpés en numérique par une entreprise de Sélestat. Tout le reste se fait à l'atelier de Thierry, à Strasbourg : assemblage, ponçage, peinture automobile et plusieurs couches de vernis, façades moulées en résine, montage audio. Chaque enceinte est ensuite testée pendant plusieurs heures avant de partir."
     ],
     "origineTitre": "Origine",
-    "origine": "Conçue et assemblée à Strasbourg par EAZ.",
+    "origine": "Made in France : conçue et assemblée à Strasbourg par EAZ.",
     "detailsTitre": "Les détails",
     "detailsLegende": "Galerie de détails, défilement horizontal"
   },
@@ -230,7 +230,7 @@
     },
     "formats": "C60 ou C90 (inscrit sur l'étiquette de chaque pièce)",
     "versions": "Chaque pièce a son propre design d'étiquette : voir la fiche de chaque pièce.",
-    "origine": "Conçue et assemblée à Strasbourg par EAZ."
+    "origine": "Made in France : conçue et assemblée à Strasbourg par EAZ."
   },
   "avis": {
     "piste": "B5",
@@ -535,7 +535,7 @@
     "_note": "Bandeau tout en haut de page : infos clés pour l'achat. Sur mobile, elles défilent une par une. lien = ancre de la page.",
     "elements": [
       {
-        "texte": "24 pièces numérotées · 850 € TTC",
+        "texte": "24 pièces numérotées · Made in France · 850 € TTC",
         "lien": "#catalogue"
       },
       {
@@ -557,8 +557,8 @@
         "texte": "Numérotée sur 24, avec son coloris et son étiquette à elle."
       },
       {
-        "titre": "Conçue et assemblée à Strasbourg",
-        "texte": "Par EAZ, dans son atelier, et testée plusieurs heures avant de partir."
+        "titre": "Made in France",
+        "texte": "Conçue et assemblée à Strasbourg par EAZ, dans son atelier, et testée plusieurs heures avant de partir."
       },
       {
         "titre": "Expédiée sous 2 jours ouvrés",
