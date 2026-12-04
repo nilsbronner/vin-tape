@@ -2,7 +2,7 @@
  "_note": "Photos du shooting du 24 novembre 2026 (Nils Bronner · Grub Studio). type : portrait-artiste, produit-3-4, face, arriere, detail-macro, ambiance. pieceId seulement si la pièce est identifiable à coup sûr ; aValider = à confirmer. publier: false = jamais générée ni affichée. Les images sont générées par outils/pipeline_shooting.py dans /img/shooting/. Recadrages : entrées avec \"cle\" et \"recadrage\" (zone en fractions de la photo source), générés par le même script.",
  "selection": {
   "hero": 73,
-  "artiste": 73,
+  "artiste": 66,
   "details": [
    "60-haut-parleur",
    "60-event",
@@ -1051,8 +1051,8 @@
    "type": "portrait-artiste",
    "pieceId": "rouge-lownoise",
    "coloris": "rouge",
-   "aValider": true,
-   "alt": "L'artiste aux cheveux gris tient une enceinte cassette Vin'tape Low-Noise rouge devant un fond menthe.",
+   "aValider": false,
+   "alt": "Thierry Raynaud (EAZ), souriant, tient une enceinte Vin'tape Red Red Wine devant un fond menthe",
    "largeur": 1365,
    "hauteur": 2048,
    "tailles": [

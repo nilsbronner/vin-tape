@@ -43,25 +43,26 @@
     "avertissement": "La lecture charge le lecteur Vimeo (sans suivi).",
     "aVenir": "Vidéo à venir",
     "videoDemo": {
-      "titre": "Écoute-la jouer",
-      "url": "",
-      "vignette": "",
-      "alt": "Démonstration d'une enceinte Vin'tape"
+      "titre": "Le film technique",
+      "url": "https://vimeo.com/1252445688/8f91d8f07e",
+      "vignette": "/img/shooting/nbp-54-1280.webp",
+      "alt": "Enceinte Vin'tape Red Red Wine vue de trois-quarts"
     },
     "videoArtiste": {
-      "titre": "EAZ, dans son atelier",
-      "url": "",
-      "vignette": "",
-      "alt": "Portrait vidéo de l'artiste EAZ"
-    }
+      "titre": "Le film de présentation",
+      "url": "https://vimeo.com/1252444848/65c57aa974",
+      "vignette": "/img/shooting/nbp-81-1280.webp",
+      "alt": "Une enceinte Vin'tape Le Grand Bleu sort de son carton"
+    },
+    "_noteVersions": "Vidéos v0 (v02, à valider) du 4/12/2026 : remplacer url par la version finale."
   },
   "histoire": {
     "piste": "A1",
     "titre": "L'artiste",
     "portrait": {
-      "nbp": 73,
+      "nbp": 66,
       "src": "",
-      "alt": "Thierry Raynaud (EAZ) tient une enceinte Vin'tape Low-Noise rouge devant un fond menthe"
+      "alt": "Thierry Raynaud (EAZ), souriant, tient une enceinte Vin'tape Red Red Wine devant un fond menthe"
     },
     "texte": [
       "EAZ (Thierry Raynaud), artiste plasticien à Strasbourg.",
