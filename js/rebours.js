@@ -1,4 +1,5 @@
-// Compte à rebours jusqu'au lancement des commandes définitives (contenu.json → lancement).
+// Compte à rebours jusqu'au lancement des commandes (contenu.json → lancement).
+// lancement.date vide : le bloc devient une simple annonce (titre + texte).
 import { creer, ecrire } from './contenu.js';
 
 const deux = (n) => String(n).padStart(2, '0');
@@ -8,8 +9,16 @@ export function initRebours({ contenu }) {
   const compteur = bloc?.querySelector('[data-rebours-compteur]');
   const l = contenu.lancement;
   const cible = Date.parse(l?.date || '');
-  if (!bloc || !compteur || Number.isNaN(cible)) { bloc?.remove(); return; }
+  if (!bloc || !compteur) return;
+  // Sans date : simple annonce (titre + texte), sans compte à rebours.
+  if (Number.isNaN(cible)) {
+    if (!l?.titre) { bloc.remove(); return; }
+    compteur.remove();
+    bloc.classList.add('rebours--annonce');
+    return;
+  }
 
+  compteur.hidden = false;
   // Cases jours / heures / minutes / secondes
   const cases = {};
   compteur.textContent = '';
