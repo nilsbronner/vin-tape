@@ -17,7 +17,7 @@ ORIG = os.path.join(RACINE, 'originals')
 SHOOTING = os.path.join(RACINE, 'assets', 'photos-shooting')
 SORTIE_TEX = os.path.join(RACINE, 'assets', 'pieces')
 SORTIE_GLB = os.path.join(RACINE, 'assets', 'modeles')
-VERSION = 'v9'
+VERSION = 'v10'
 
 # Dimensions réelles (fiche technique) : 412 × 235 × 200 mm.
 # Mesure sur les 22 photos de face du shooting (prises de face, à hauteur) : la plaque
@@ -83,6 +83,27 @@ def redresser(photo, coins, w, h):
                                     np.array([(0, 0), (w, 0), (w, h), (0, h)], np.float32))
     return cv2.warpPerspective(im, M, (w, h), flags=cv2.INTER_LANCZOS4)
 
+def rogner_bords(face, seuil=40, maxi=0.04):
+    """Retire les bandes sombres (ombre, support, bord de photo) collées aux bords de la
+    façade redressée, puis remet l'image à sa taille : sinon elles se plaquent sur les arêtes."""
+    h, w = face.shape[:2]
+    a = face.astype(float)
+    def compter(lignes, ref):
+        n = 0
+        for l in lignes:
+            if np.linalg.norm(l - ref) <= seuil: break
+            n += 1
+        return n
+    bandes_x = [(int(w * .05), int(w * .18)), (int(w * .82), int(w * .95))]
+    k_bas = max(compter([a[h - 1 - k, x0:x1].mean(0) for k in range(int(h * maxi))], a[int(h * .93), x0:x1].mean(0)) for x0, x1 in bandes_x)
+    k_haut = max(compter([a[k, x0:x1].mean(0) for k in range(int(h * maxi))], a[int(h * .07), x0:x1].mean(0)) for x0, x1 in bandes_x)
+    y0, y1 = int(h * .3), int(h * .7)
+    k_g = compter([a[y0:y1, k].mean(0) for k in range(int(w * maxi))], a[y0:y1, int(w * .03)].mean(0))
+    k_d = compter([a[y0:y1, w - 1 - k].mean(0) for k in range(int(w * maxi))], a[y0:y1, w - 1 - int(w * .03)].mean(0))
+    if not (k_bas or k_haut or k_g or k_d):
+        return face
+    return cv2.resize(face[k_haut:h - k_bas, k_g:w - k_d], (w, h), interpolation=cv2.INTER_LANCZOS4)
+
 def jpeg(arr, qualite=86):
     tampon = io.BytesIO()
     Image.fromarray(arr).save(tampon, 'JPEG', quality=qualite, optimize=True, progressive=False)
@@ -95,10 +116,10 @@ def couleur_facade(face):
 
 def modele(cle, config_caisson, donnees):
     f = donnees['faces'][cle]
-    face = redresser(f['photo'], f['coins'], TEX_L, TEX_H)
+    face = rogner_bords(redresser(f['photo'], f['coins'], TEX_L, TEX_H))
     octets_face = jpeg(face)
     apercu = Image.fromarray(face); apercu.thumbnail((1400, 1400))
-    apercu.save(os.path.join(SORTIE_TEX, f'face-{cle}-v2.webp'), 'WEBP', quality=82, method=6)
+    apercu.save(os.path.join(SORTIE_TEX, f'face-{cle}-v3.webp'), 'WEBP', quality=82, method=6)
     couleur = couleur_facade(face)
     faces_caisson = caisson_par_face(config_caisson)
 
@@ -128,7 +149,7 @@ def modele(cle, config_caisson, donnees):
     uv_de = lambda x, y: ((x + W / 2) / W, (yc + H / 2 - y) / H)
     # Trapèze du bas, en avant, échancré en arc autour de l'évent (comme sur la pièce) :
     # deux moitiés en miroir, chacune triangulée depuis son coin bas (forme étoilée).
-    m_flanc = s.materiau('facade-flanc', lineaire(tuple(c * 0.55 for c in couleur)), rugosite=0.6)
+    m_flanc = s.materiau('facade-flanc', lineaire(tuple(c * 0.8 for c in couleur)), rugosite=0.6)
     avants, flancs = [], []
     (u_hg, v_h), (u_hd, _), (u_bd, _), (u_bg, _) = TRAPEZE
     xc, yc_evt = x_de(EVENT['u']), y_de(EVENT['v'])
@@ -155,7 +176,7 @@ def modele(cle, config_caisson, donnees):
     # Dos : photo de cette pièce si elle existe, sinon photo d'un dos de même couleur
     dos = donnees.get('dos', {}).get(cle) or donnees.get('dos_par_couleur', {}).get(faces_caisson['dos'])
     if dos:
-        t_dos = s.image(jpeg(redresser(dos['photo'], dos['coins'], 1024, round(1024 * HAUTEUR / LARGEUR)), 82))
+        t_dos = s.image(jpeg(rogner_bords(redresser(dos['photo'], dos['coins'], 1024, round(1024 * HAUTEUR / LARGEUR))), 82))
         prims.append((*caisson['arriere'], s.materiau('dos-photo', texture=t_dos, rugosite=0.5)))
     else:
         prims.append((*caisson['arriere'], mat(faces_caisson['dos'])))

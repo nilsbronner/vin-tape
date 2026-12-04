@@ -30,7 +30,7 @@
 
   <link rel="preload" href="/assets/fonts/big-shoulders-display-v1.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/dm-sans-v1.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/pieces/packshot-bleu-lownoise-v9.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="/assets/pieces/packshot-bleu-lownoise-v10.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="preload" href="/contenu.json" as="fetch" crossorigin>
   <link rel="preload" href="/pieces.json" as="fetch" crossorigin>
   <link rel="modulepreload" href="/js/donnees.js">
@@ -52,6 +52,7 @@
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
 
   <header class="entete" data-entete>
+    <ul class="bandeau" data-bandeau aria-label="Informations"><li class="est-active"><a href="#catalogue">24 pièces numérotées · 850 € TTC</a></li><li><a href="#livraison">Livraison 53 € TTC en France · expédiée sous 2 jours</a></li><li><a href="#ou-le-voir">Atelier ouvert les 12 et 13 décembre · Parc Gruber</a></li></ul>
     <a class="entete__logo" href="#accueil" aria-label="Vin’tape, retour en haut">Vin’tape</a>
     <p class="entete__stock"><span data-compteur>–</span>/24 <span data-contenu="catalogue.disponibles">disponibles</span></p>
     <a class="bouton bouton--petit" href="#catalogue" data-contenu="entete.reserver">Réserver</a>
@@ -67,14 +68,14 @@
         <p class="hero__accroche" data-contenu="accroche">Rewind. Play. Même frisson, vrai son.</p>
         <a class="bouton" href="#catalogue" data-contenu="hero.bouton">Découvrir les 24 pièces</a>
         <div class="rebours" data-rebours>
-          <p class="rebours__titre" data-contenu="lancement.titre">Précommande disponible pour réserver</p>
-          <p class="rebours__compteur" data-rebours-compteur role="timer" aria-live="off"><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">jours</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">heures</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">min</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">s</span></span></p>
-          <p class="rebours__texte" data-contenu="lancement.texte">Lancement des commandes définitives le 1er décembre</p>
+          <p class="rebours__titre" data-contenu="lancement.titre">Les 24 premières sont prêtes</p>
+          <p class="rebours__compteur" data-rebours-compteur role="timer" hidden aria-live="off"><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">jours</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">heures</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">min</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">s</span></span></p>
+          <p class="rebours__texte" data-contenu="lancement.texte">Toutes les pièces sont terminées et prêtes à partir. Viens les écouter à l'atelier les 12 et 13 décembre, au marché de Noël du Parc Gruber.</p>
         </div>
       </div>
       <figure class="hero__visuel">
         <div class="hero__piece" data-hero-visuel>
-          <img class="est-active" src="/assets/pieces/packshot-bleu-lownoise-v9.webp" width="897" height="690" alt="Enceinte Vin’tape Le Grand Bleu, façade cassette Low-Noise" fetchpriority="high" decoding="async">
+          <img class="est-active" src="/assets/pieces/packshot-bleu-lownoise-v10.webp" width="897" height="690" alt="Enceinte Vin’tape Le Grand Bleu, façade cassette Low-Noise" fetchpriority="high" decoding="async">
         </div>
         <figcaption class="hero__legende" data-hero-legende aria-live="off"></figcaption>
       </figure>
@@ -227,6 +228,11 @@
       </div>
     </section>
   </main>
+
+  <section class="engagements" aria-labelledby="engagements-titre" data-engagements>
+    <h2 id="engagements-titre" class="engagements__titre" data-contenu="engagements.titre">Avant de choisir la tienne</h2>
+    <ul class="engagements__liste" data-engagements-liste></ul>
+  </section>
 
   <footer class="pied" data-pied>
     <p class="pied__signature" data-contenu="piedDePage.signature">EAZ</p>

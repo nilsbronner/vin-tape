@@ -1,7 +1,7 @@
 {
   "_noteUrlSite": "Adresse du site (sans / final). Après modification, lancer : python3 outils/appliquer_domaine.py (met à jour canonical, og:url, images de partage, sitemap.xml et robots.txt).",
   "urlSite": "https://vintape.vercel.app",
-  "_noteVente": "venteOuverte = false : aucun bouton n'engage de commande ; les boutons deviennent « Être prévenu de l'ouverture ». Passer à true quand les liens Stripe (lienPaiement de chaque pièce) sont prêts et que l'hébergement autorise la vente.",
+  "_noteVente": "venteOuverte = false : aucun bouton n'engage de commande ; les boutons deviennent « Être prévenu de l'ouverture ». Passer à true quand les liens de paiement (lienPaiement de chaque pièce) sont prêts et que l'hébergement autorise la vente.",
   "venteOuverte": false,
   "_note": "Tous les textes du site. [À REMPLIR] = texte manquant, [À VALIDER] = info à confirmer avant publication. Les marqueurs s'affichent en surbrillance sur le site tant qu'ils sont là.",
   "accroche": "Rewind. Play. Même frisson, vrai son.",
@@ -25,10 +25,10 @@
     "legendePhoto": "EAZ (Thierry Raynaud) · Vin’tape Red Red Wine"
   },
   "lancement": {
-    "_note": "Compte à rebours du hero. date = moment du lancement (heure de Paris, +01:00 en hiver). Une fois la date passée, le compte à rebours disparaît et « ouvert » s'affiche.",
-    "date": "2026-12-01T00:00:00+01:00",
-    "titre": "Précommande disponible pour réserver",
-    "texte": "Lancement des commandes définitives le 1er décembre",
+    "_note": "Bloc du haut de page. date = moment de l'ouverture des commandes (heure de Paris, +01:00 en hiver) : un compte à rebours s'affiche. date vide : simple annonce (titre + texte).",
+    "date": "",
+    "titre": "Les 24 premières sont prêtes",
+    "texte": "Toutes les pièces sont terminées et prêtes à partir. Viens les écouter à l'atelier les 12 et 13 décembre, au marché de Noël du Parc Gruber.",
     "ouvert": "Les commandes sont ouvertes",
     "unites": {
       "jours": "jours",
@@ -68,15 +68,16 @@
       "EAZ (Thierry Raynaud), artiste plasticien à Strasbourg.",
       "Son atelier était installé sur la péniche Alga ; il travaille désormais dans un local au Parc Gruber."
     ],
-    "citation": "[À REMPLIR] Une phrase de l'artiste, tirée de l'interview.",
-    "auteurCitation": "EAZ"
+    "citation": "De l'originalité avec de l'ancien, la technologie d'aujourd'hui, les souvenirs de l'enfance et de l'adolescence, et le plaisir quotidien d'écouter de la musique.",
+    "auteurCitation": "Thierry Raynaud (EAZ)",
+    "_noteCitation": "Tirée de la transcription automatique de l'interview du 1/12 (02:15:47) : à vérifier à l'oreille."
   },
   "savoirFaire": {
     "piste": "A3",
     "titre": "Intention et savoir-faire",
     "texte": [
-      "[À REMPLIR] L'intention de l'artiste : pourquoi un objet qui sonne vraiment.",
-      "[À REMPLIR] La fabrication, étape par étape."
+      "Le premier prototype était joli, mais il sonnait métallique. Thierry a donc tout repris à zéro : d'abord le caisson, conçu selon les lois de l'acoustique, ensuite seulement la façade. Vin'tape est un objet qu'on a plaisir à regarder et une vraie enceinte, simple comme une chaîne d'autrefois : pas d'application, pas de mise à jour, deux molettes pour régler les graves et les aigus.",
+      "Les caissons sont découpés en numérique par une entreprise de Sélestat. Tout le reste se fait à l'atelier de Thierry, à Strasbourg : assemblage, ponçage, peinture automobile et plusieurs couches de vernis, façades moulées en résine, montage audio. Chaque enceinte est ensuite testée pendant plusieurs heures avant de partir."
     ],
     "origineTitre": "Origine",
     "origine": "Conçue et assemblée à Strasbourg par EAZ.",
@@ -131,7 +132,7 @@
       },
       {
         "libelle": "Paiement",
-        "valeur": "Paiement en ligne sécurisé par Stripe"
+        "valeur": "Paiement en ligne sécurisé"
       },
       {
         "libelle": "Expédition",
@@ -148,6 +149,10 @@
       {
         "libelle": "Frais de livraison",
         "valeur": "53 € TTC en France"
+      },
+      {
+        "libelle": "Hors de France",
+        "valeur": "Possible (Belgique, Italie…) : frais selon la destination, sur demande"
       }
     ],
     "_notePhotos": "Photos du carton : déposer l'original dans /originals/, lancer outils/optimiser_photos.py, puis renseigner src (ex. /assets/img/carton-1-v1.webp).",
@@ -192,7 +197,7 @@
   "ficheTechnique": {
     "piste": "B4",
     "titre": "Fiche technique",
-    "phraseSon": "[À REMPLIR] Une phrase sur la qualité du son.",
+    "phraseSon": "Deux haut-parleurs de 20 W et un évent bass-reflex calculé pour le volume du caisson : un son qui remplit une pièce sans saturer ni se déformer.",
     "_noteChiffres": "Fiche technique réelle. dimensionsMm pilote aussi l'échelle de la 3D et de la réalité augmentée.",
     "dimensionsMm": {
       "largeur": 412,
@@ -308,7 +313,7 @@
         {
           "titre": "Entité de vente",
           "texte": [
-            "Les pièces sont vendues par : EAZ-Factory (Thierry Raynaud) ; structure juridique de vente (raison sociale, forme juridique) : [À COMPLÉTER]",
+            "Les pièces sont vendues en direct par Thierry Raynaud (EAZ-Factory). Statut juridique : [À COMPLÉTER]",
             "Adresse : [À COMPLÉTER]",
             "SIRET : [À COMPLÉTER]",
             "N° de TVA intracommunautaire : [À COMPLÉTER]"
@@ -346,7 +351,7 @@
           "titre": "2. Vendeur",
           "texte": [
             "EAZ-Factory, Thierry Raynaud, artiste plasticien, Strasbourg.",
-            "Structure juridique de vente (raison sociale, forme juridique) : [À COMPLÉTER]",
+            "Vente en direct par Thierry Raynaud. Statut juridique (entreprise individuelle, etc.) : [À COMPLÉTER]",
             "Adresse : [À COMPLÉTER]",
             "SIRET : [À COMPLÉTER] · N° de TVA intracommunautaire : [À COMPLÉTER]",
             "Contact : contact@eaz-factory.com"
@@ -364,7 +369,7 @@
           "titre": "4. Prix",
           "texte": [
             "Le prix de chaque pièce est de 850 € TTC, toutes taxes comprises (TVA française incluse).",
-            "Les frais de livraison s'ajoutent au prix : 53 € TTC pour une livraison en France. Livraison hors de France : [À COMPLÉTER]",
+            "Les frais de livraison s'ajoutent au prix : 53 € TTC pour une livraison en France. Livraison hors de France (par exemple Belgique, Italie) : possible sur demande ; les frais, calculés selon la destination, sont communiqués avant la commande.",
             "Le prix total (pièce et livraison) est indiqué avant le paiement. Le prix applicable est celui affiché au moment de la commande."
           ]
         },
@@ -380,7 +385,7 @@
         {
           "titre": "6. Paiement",
           "texte": [
-            "Le paiement s'effectue en ligne, en totalité au moment de la commande, par l'intermédiaire du prestataire de paiement sécurisé Stripe. Le vendeur n'a jamais accès aux données bancaires de l'acheteur.",
+            "Le paiement s'effectue en ligne, en totalité au moment de la commande, par l'intermédiaire d'un prestataire de paiement sécurisé ([À COMPLÉTER]). Le vendeur n'a jamais accès aux données bancaires de l'acheteur.",
             "Moyens de paiement acceptés : ceux proposés sur la page de paiement (carte bancaire notamment)."
           ]
         },
@@ -459,7 +464,7 @@
         },
         {
           "titre": "Données collectées lors d'un achat",
-          "texte": "Le paiement se fait sur une page Stripe : nom, e-mail, adresse de livraison et données de paiement sont traités par Stripe et par le vendeur pour exécuter la commande et la livraison (transmission de l'adresse au transporteur DHL ou UPS). Durée de conservation : [À REMPLIR]. [À VALIDER]"
+          "texte": "Le paiement se fait sur la page sécurisée d'un prestataire de paiement ([À COMPLÉTER]) : nom, e-mail, adresse de livraison et données de paiement sont traités par ce prestataire et par le vendeur pour exécuter la commande et la livraison (transmission de l'adresse au transporteur DHL ou UPS). Durée de conservation : [À REMPLIR]. [À VALIDER]"
         },
         {
           "titre": "Module « Chez toi, en vrai »",
@@ -498,7 +503,7 @@
           "titre": "Frais de livraison",
           "texte": [
             "53 € TTC pour une livraison en France.",
-            "Livraison hors de France : [À COMPLÉTER]"
+            "Livraison hors de France (par exemple Belgique, Italie) : possible sur demande ; les frais, calculés selon la destination, sont communiqués avant la commande."
           ]
         },
         {
@@ -525,5 +530,48 @@
         }
       ]
     }
+  },
+  "bandeau": {
+    "_note": "Bandeau tout en haut de page : infos clés pour l'achat. Sur mobile, elles défilent une par une. lien = ancre de la page.",
+    "elements": [
+      {
+        "texte": "24 pièces numérotées · 850 € TTC",
+        "lien": "#catalogue"
+      },
+      {
+        "texte": "Livraison 53 € TTC en France · expédiée sous 2 jours",
+        "lien": "#livraison"
+      },
+      {
+        "texte": "Atelier ouvert les 12 et 13 décembre · Parc Gruber",
+        "lien": "#ou-le-voir"
+      }
+    ]
+  },
+  "engagements": {
+    "_note": "Bande d'informations avant le pied de page.",
+    "titre": "Avant de choisir la tienne",
+    "liste": [
+      {
+        "titre": "Une pièce unique",
+        "texte": "Numérotée sur 24, avec son coloris et son étiquette à elle."
+      },
+      {
+        "titre": "Conçue et assemblée à Strasbourg",
+        "texte": "Par EAZ, dans son atelier, et testée plusieurs heures avant de partir."
+      },
+      {
+        "titre": "Expédiée sous 2 jours ouvrés",
+        "texte": "Par DHL ou UPS, en carton renforcé. 53 € TTC en France."
+      },
+      {
+        "titre": "14 jours pour changer d'avis",
+        "texte": "Droit de rétractation, et garantie légale de conformité de 2 ans."
+      },
+      {
+        "titre": "Écoute-la avant",
+        "texte": "À l'atelier, sur rendez-vous ou les 12 et 13 décembre au marché de Noël du Parc Gruber."
+      }
+    ]
   }
 }

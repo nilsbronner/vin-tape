@@ -1,5 +1,5 @@
 {
- "_note": "Photos du shooting du 24 novembre 2026 (Nils Bronner · Grub Studio). type : portrait-artiste, produit-3-4, face, arriere, detail-macro, ambiance. pieceId seulement si la pièce est identifiable à coup sûr ; aValider = à confirmer. publier: false = jamais générée ni affichée. Les images sont générées par outils/pipeline_shooting.py dans /img/shooting/. Recadrages : entrées avec \"cle\" et \"recadrage\" (zone en fractions de la photo source), générés par le même script.",
+ "_note": "Photos du shooting du 24 novembre 2026 (Nils Bronner · Grub Studio). type : portrait-artiste, produit-3-4, face, arriere, detail-macro, ambiance. pieceId seulement si la pièce est identifiable à coup sûr ; aValider = à confirmer. publier: false = jamais générée ni affichée. Les images sont générées par outils/pipeline_shooting.py dans /img/shooting/. Recadrages : entrées avec \"cle\" et \"recadrage\" (zone en fractions de la photo source), générés par le même script. detoure: true = fond remplacé par du blanc (outils/detourer.py, puis pipeline_shooting.py).",
  "selection": {
   "hero": 73,
   "artiste": 66,
@@ -44,7 +44,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 2,
@@ -60,7 +61,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 3,
@@ -76,7 +78,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 4,
@@ -92,7 +95,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 5,
@@ -108,7 +112,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 6,
@@ -124,7 +129,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 7,
@@ -140,7 +146,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 8,
@@ -156,7 +163,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 9,
@@ -172,7 +180,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 10,
@@ -188,7 +197,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 12,
@@ -204,7 +214,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 13,
@@ -220,7 +231,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 14,
@@ -236,7 +248,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 15,
@@ -252,7 +265,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 16,
@@ -268,7 +282,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 17,
@@ -284,7 +299,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 18,
@@ -300,7 +316,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 19,
@@ -316,7 +333,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 20,
@@ -332,7 +350,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 21,
@@ -348,7 +367,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 22,
@@ -364,7 +384,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 23,
@@ -380,7 +401,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 24,
@@ -396,7 +418,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 25,
@@ -412,7 +435,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 26,
@@ -428,7 +452,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 27,
@@ -444,7 +469,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 28,
@@ -460,7 +486,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 29,
@@ -476,7 +503,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 30,
@@ -492,7 +520,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 31,
@@ -508,7 +537,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 32,
@@ -525,7 +555,8 @@
     1280,
     2048
    ],
-   "note": "Dos identique sur les 8 pièces de la série (caisson noir = Super Colour, blanc = Chrome) : non attribuable à une pièce."
+   "note": "Dos identique sur les 8 pièces de la série (caisson noir = Super Colour, blanc = Chrome) : non attribuable à une pièce.",
+   "detoure": true
   },
   {
    "nbp": 33,
@@ -542,7 +573,8 @@
     1280,
     2048
    ],
-   "note": "Dos identique sur les 8 pièces de la série (caisson noir = Super Colour, blanc = Chrome) : non attribuable à une pièce."
+   "note": "Dos identique sur les 8 pièces de la série (caisson noir = Super Colour, blanc = Chrome) : non attribuable à une pièce.",
+   "detoure": true
   },
   {
    "nbp": 34,
@@ -558,7 +590,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 35,
@@ -574,7 +607,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 36,
@@ -590,7 +624,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 37,
@@ -606,7 +641,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 38,
@@ -622,7 +658,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 39,
@@ -638,7 +675,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 40,
@@ -654,7 +692,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 41,
@@ -670,7 +709,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 42,
@@ -686,7 +726,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 43,
@@ -702,7 +743,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 44,
@@ -718,7 +760,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 45,
@@ -734,7 +777,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 46,
@@ -750,7 +794,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 47,
@@ -766,7 +811,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 48,
@@ -782,7 +828,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 49,
@@ -798,7 +845,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 50,
@@ -814,7 +862,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 51,
@@ -830,7 +879,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 52,
@@ -846,7 +896,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 53,
@@ -862,7 +913,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 54,
@@ -878,7 +930,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 55,
@@ -894,7 +947,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 56,
@@ -910,7 +964,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 57,
@@ -926,7 +981,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 58,
@@ -942,7 +998,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 59,
@@ -1013,7 +1070,8 @@
    "tailles": [
     640,
     1280
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 64,
@@ -1195,7 +1253,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 76,
@@ -1275,7 +1334,8 @@
     640,
     1280,
     2048
-   ]
+   ],
+   "detoure": true
   },
   {
    "nbp": 60,

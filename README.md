@@ -65,7 +65,7 @@ Les vraies photos sont dans le champ `"photos"` de chaque pièce (`pieces.json`)
 
 Pour en ajouter : original dans `/originals/`, puis `python3 outils/optimiser_photos.py --dossier assets/pieces/photos originals/IMG_1234.jpg`, puis ajouter la ligne dans `"photos"`. Les photos de face et de dos actuelles sont recadrées depuis les photos du 6 novembre par `outils/extraire_photos.py`.
 
-**Dimensions et poids** : `contenu.json` → `"ficheTechnique.dimensionsMm"` (412 × 235 × 200 mm) et `"ficheTechnique.poidsKg"` (6,3). Ils remplissent la fiche technique et les fiches des pièces. Les modèles 3D `-v9.glb` sont construits à cette taille réelle (échelle 1, indispensable pour Scene Viewer sur Android) à partir des photos de face et de dos du shooting ; les `-v5` restent dans le dépôt en secours. Les 235 mm sont la hauteur pieds compris, sans les boutons du dessus (+ 20 mm), d'après la mesure des photos de face. Une valeur à confirmer porte `"<champ>ATrouver": true` et s'affiche avec [À VALIDER].
+**Dimensions et poids** : `contenu.json` → `"ficheTechnique.dimensionsMm"` (412 × 235 × 200 mm) et `"ficheTechnique.poidsKg"` (6,3). Ils remplissent la fiche technique et les fiches des pièces. Les modèles 3D `-v10.glb` sont construits à cette taille réelle (échelle 1, indispensable pour Scene Viewer sur Android) à partir des photos de face et de dos du shooting ; les `-v5` restent dans le dépôt en secours. Les 235 mm sont la hauteur pieds compris, sans les boutons du dessus (+ 20 mm), d'après la mesure des photos de face. Une valeur à confirmer porte `"<champ>ATrouver": true` et s'affiche avec [À VALIDER].
 
 ## Photos du shooting (24 novembre 2026)
 
@@ -77,7 +77,9 @@ Pour en ajouter : original dans `/originals/`, puis `python3 outils/optimiser_ph
 python3 outils/pipeline_shooting.py
 ```
 
-Pour passer aux **exports HD**, remplacer les JPEG sous les mêmes noms et relancer la commande : les noms des WebP ne changent pas, et `/img/` n'est pas en cache long, donc rien d'autre à modifier.
+**Fond blanc** : les photos produit (3/4, face, dos) et de livraison sont détourées (`"detoure": true` dans `photos.json`) : `python3 outils/detourer.py` calcule les masques (rembg), puis `pipeline_shooting.py` compose l'objet sur fond blanc avec une ombre douce. Les bandes sombres au bord des façades 3D sont retirées automatiquement par `generer_modeles.py`.
+
+Pour passer aux **exports HD** (relancer aussi `detourer.py`), remplacer les JPEG sous les mêmes noms et relancer la commande : les noms des WebP ne changent pas, et `/img/` n'est pas en cache long, donc rien d'autre à modifier.
 
 **Plans serrés** : un recadrage se déclare dans `photos.json` avec `"cle"` (ex. `"60-vis"`) et `"recadrage": {"source": 60, "zone": [x0, y0, x1, y1]}` (fractions de la photo, donc valables pour les exports HD) ; le même script le génère.
 
@@ -191,7 +193,7 @@ Ils sont fabriqués à partir des vraies photos par `outils/generer_modeles.py` 
 python3 outils/generer_modeles.py
 ```
 
-Les packshots (`packshot-<pièce>-v9.webp`) sont des rendus du modèle 3D : `node outils/packshots.js` avec un serveur local, puis `python3 outils/generer_epingles.py` (changer `VERSION` dans les deux scripts pour que le cache se renouvelle) (voir `assets/pieces/LISEZMOI.md`). Sans visuel, la carte affiche « Photo à venir ».
+Les packshots (`packshot-<pièce>-v10.webp`) sont des rendus du modèle 3D : `node outils/packshots.js` avec un serveur local, puis `python3 outils/generer_epingles.py` (changer `VERSION` dans les deux scripts pour que le cache se renouvelle) (voir `assets/pieces/LISEZMOI.md`). Sans visuel, la carte affiche « Photo à venir ».
 
 La réalité augmentée marche sur iPhone (Quick Look) et Android (Scene Viewer ou WebXR). Sur ordinateur, on fait tourner la pièce en 3D. La bibliothèque `assets/vendor/model-viewer-4.4.0.min.js` (Google, licence Apache 2.0) n'est chargée qu'à l'approche de la section.
 

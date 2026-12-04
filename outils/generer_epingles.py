@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SORTIE = os.path.join(RACINE, 'assets', 'epingles')
-VERSION = 'v5'
+VERSION = 'v6'
 L, H = 1000, 1500
 FOND = (243, 238, 228)
 TEXTE = (34, 31, 27)

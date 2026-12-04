@@ -4,11 +4,11 @@
     {
       "nom": "Atelier EAZ · Marché de Noël du Parc Gruber",
       "ville": "Strasbourg",
-      "adresse": "Parc Gruber, Strasbourg",
+      "adresse": "Parc Gruber, bâtiment 89A, 2e étage, Strasbourg",
       "statut": "evenement",
-      "dates": "Décembre 2026 · dates à confirmer",
+      "dates": "Samedi 12 et dimanche 13 décembre",
       "description": "Les artistes et artisans du Parc Gruber ouvrent leurs ateliers pour leur marché de Noël. Viens écouter les Vin'tape et rencontrer Thierry.",
-      "_aValider": "Dates, horaires et adresse exacte de l'atelier pour l'édition 2026 (en 2025 : 13, 14, 20 et 21 décembre, 11 h – 19 h)."
+      "_aValider": "Horaires et nom de la rue (l'interview donne « au 89A, au deuxième étage »)."
     }
   ]
 }

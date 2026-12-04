@@ -30,6 +30,10 @@ const base = process.env.BASE || 'http://localhost:8123';
     execFileSync('python3', ['-c', `
 from PIL import Image
 im = Image.open(${JSON.stringify(png)}).convert('RGBA')
+a = im.split()[3].load()
+for y in range(im.height):  # lignes pleine largeur (bordure de page) : hors du visuel
+    if sum(1 for x in range(0, im.width, 7) if a[x, y] > 8) > 0.9 * im.width / 7:
+        for x in range(im.width): a[x, y] = 0
 bb = im.split()[3].point(lambda v: 255 if v > 8 else 0).getbbox(); p = 24
 im = im.crop((max(0,bb[0]-p), max(0,bb[1]-p), min(im.width,bb[2]+p), min(im.height,bb[3]+p)))
 im.thumbnail((1200, 1200)); im.save(${JSON.stringify(sortie)}, 'WEBP', quality=86, method=6)`]);
