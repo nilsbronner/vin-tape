@@ -540,7 +540,6 @@ blockquote, figure { margin: 0; }
     grid-template-areas:
       "titre    visuel"
       "produit  visuel"
-      "rebours  visuel"
       "accroche visuel"
       "bouton   visuel";
     justify-items: start;
@@ -1117,3 +1116,12 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: 44px
 @media (min-width: 900px) {
   .rebours.etiquette { padding: 16px; width: min(100%, 30rem); }
 }
+
+/* Annonce sous la couverture : l'étiquette arrive au défilement */
+.annonce {
+  display: grid; justify-items: center;
+  padding: 1rem var(--marge) 3rem;
+}
+.annonce .rebours.etiquette { margin: 0; justify-self: center; }
+.js .annonce .etiquette.revele { transform: translateY(40px) rotate(-2deg); }
+.js .annonce .etiquette.revele.est-visible { transform: none; }

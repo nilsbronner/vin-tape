@@ -67,15 +67,6 @@
         <p class="hero__produit" data-contenu="hero.produit">Enceinte connectée Bluetooth&nbsp;· 24&nbsp;pièces numérotées</p>
         <p class="hero__accroche" data-contenu="accroche">Rewind. Play. Même frisson, vrai son.</p>
         <a class="bouton" href="#catalogue" data-contenu="hero.bouton">Découvrir les 24 pièces</a>
-        <div class="rebours etiquette" data-rebours>
-          <div class="etiquette__papier">
-            <p class="etiquette__entete" aria-hidden="true"><span>▲ SIDE A</span><span>STEREO ☐</span><span>NOISE RED</span><span>NO. 1–24</span></p>
-            <p class="rebours__titre" data-contenu="lancement.titre">Les 24 premières sont prêtes</p>
-            <p class="rebours__compteur" data-rebours-compteur role="timer" hidden aria-live="off"><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">jours</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">heures</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">min</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">s</span></span></p>
-            <p class="rebours__texte" data-contenu="lancement.texte">Toutes les pièces sont terminées et prêtes à partir. Viens les écouter à l'atelier les 12 et 13 décembre, au marché de Noël du Parc Gruber.</p>
-            <p class="etiquette__bas" aria-hidden="true"><span class="etiquette__bandes"></span><span class="etiquette__format">24</span></p>
-          </div>
-        </div>
       </div>
       <figure class="hero__visuel">
         <div class="hero__piece" data-hero-visuel>
@@ -87,6 +78,19 @@
         <span aria-hidden="true">▶▶</span>
       </a>
     </section>
+
+    <!-- Annonce (étiquette de cassette), sous la couverture : apparaît au défilement -->
+    <aside class="annonce" aria-label="Annonce">
+    <div class="rebours etiquette revele" data-rebours>
+      <div class="etiquette__papier">
+        <p class="etiquette__entete" aria-hidden="true"><span>▲ SIDE A</span><span>STEREO ☐</span><span>NOISE RED</span><span>NO. 1–24</span></p>
+        <p class="rebours__titre" data-contenu="lancement.titre">Les 24 premières sont prêtes</p>
+        <p class="rebours__compteur" data-rebours-compteur role="timer" hidden aria-live="off"><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">jours</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">heures</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">min</span></span><span class="rebours__case"><span class="rebours__valeur">--</span><span class="rebours__unite">s</span></span></p>
+        <p class="rebours__texte" data-contenu="lancement.texte">Toutes les pièces sont terminées et prêtes à partir. Viens les écouter à l'atelier les 12 et 13 décembre, au marché de Noël du Parc Gruber.</p>
+        <p class="etiquette__bas" aria-hidden="true"><span class="etiquette__bandes"></span><span class="etiquette__format">24</span></p>
+      </div>
+    </div>
+    </aside>
 
     <!-- 2. Histoire de l'artiste -->
     <section class="section artiste" id="artiste" aria-labelledby="artiste-titre">
