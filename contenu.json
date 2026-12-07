@@ -28,14 +28,15 @@
     "_note": "Bloc du haut de page. date = moment de l'ouverture des commandes (heure de Paris, +01:00 en hiver) : un compte à rebours s'affiche. date vide : simple annonce (titre + texte).",
     "date": "",
     "titre": "Les 24 premières sont prêtes",
-    "texte": "Toutes les pièces sont terminées et prêtes à partir. Viens les écouter à l'atelier les 12 et 13 décembre, au marché de Noël du Parc Gruber.",
+    "texte": "Viens les écouter à l'atelier les 12 et 13 décembre, au marché de Noël du Parc Gruber.",
     "ouvert": "Les commandes sont ouvertes",
     "unites": {
       "jours": "jours",
       "heures": "heures",
       "minutes": "min",
       "secondes": "s"
-    }
+    },
+    "lien": "Découvrir les 24 pièces"
   },
   "videos": {
     "_note": "url = lien Vimeo (https://vimeo.com/123456789, ou https://vimeo.com/123456789/abcdef pour une vidéo non répertoriée). vignette = image locale (WebP, via outils/optimiser_photos.py) affichée avant le clic. Aucune connexion à Vimeo tant que le visiteur n'a pas cliqué.",
@@ -293,8 +294,8 @@
       }
     ],
     "credit": "© 2026 Nils Bronner · Tous droits réservés",
-    "propriete": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. [À VALIDER]",
-    "photos": "Photos : Nils Bronner · Grub Studio"
+    "propriete": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ.",
+    "photos": "Photos et site : Grub Studio · Nils Bronner"
   },
   "legal": {
     "_note": "Pages légales. Contenu à faire relire avant la mise en vente : tout ce qui est [À REMPLIR], [À VALIDER] ou [À DÉFINIR] doit être complété.",
@@ -325,7 +326,7 @@
         },
         {
           "titre": "Conception du site et photographies",
-          "texte": "Site et photographies : Nils Bronner · Grub Studio."
+          "texte": "Site et photographies : Grub Studio · Nils Bronner."
         },
         {
           "titre": "Hébergement",
@@ -333,7 +334,7 @@
         },
         {
           "titre": "Propriété intellectuelle",
-          "texte": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. Site et photographies : © 2026 Nils Bronner · Tous droits réservés. [À VALIDER]"
+          "texte": "Les œuvres et les pièces Vin'tape sont la propriété d'EAZ. Site et photographies : © 2026 Nils Bronner · Tous droits réservés."
         }
       ]
     },

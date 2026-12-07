@@ -64,6 +64,19 @@ function carte(boutique, textes, index) {
   const depuis = dateLisible(boutique.datesDebut);
   if (depuis) article.append(creer('p', 'boutique__date', `${textes.depuis} ${depuis}`));
 
+  const liens = (boutique.liens || []).filter((l) => l && l.texte && /^(https:\/\/|mailto:)\S+$/.test(l.url || ''));
+  if (liens.length) {
+    const ul = creer('ul', 'boutique__liens');
+    for (const { texte, url } of liens) {
+      const li = creer('li');
+      const a = creer('a', 'lien', texte);
+      a.href = url;
+      if (url.startsWith('https://')) { a.target = '_blank'; a.rel = 'noopener noreferrer'; a.setAttribute('aria-label', typo(`${texte} (nouvel onglet)`)); }
+      li.append(a);
+      ul.append(li);
+    }
+    article.append(ul);
+  }
   if (LIEN.test(boutique.lien || '')) {
     const a = creer('a', 'lien boutique__lien', textes.lienSite);
     a.href = boutique.lien;

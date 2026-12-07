@@ -1117,15 +1117,36 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: 44px
   .rebours.etiquette { padding: 16px; width: min(100%, 30rem); }
 }
 
-/* Annonce sous la couverture : l'étiquette arrive au défilement */
-.annonce {
-  display: grid; justify-items: center;
-  padding: 1rem var(--marge) 3rem;
+/* Étiquette dans la couverture : petite, c'est le lien vers le catalogue */
+.hero .rebours.etiquette {
+  order: 6;
+  justify-self: center;
+  width: min(100%, 21rem);
+  padding: 10px;
+  border-radius: 14px;
+  color: inherit;
+  text-decoration: none;
+  transform: rotate(-1.5deg);
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease), background-color .9s ease;
 }
-.annonce .rebours.etiquette { margin: 0; justify-self: center; }
-.js .annonce .etiquette.revele { transform: translateY(40px) rotate(-2deg); }
-.js .annonce .etiquette.revele.est-visible { transform: none; }
+.hero .rebours.etiquette:hover, .hero .rebours.etiquette:focus-visible { transform: rotate(0) translateY(-3px); box-shadow: 0 20px 38px rgb(var(--ombre) / .22); }
+.hero .rebours.etiquette:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.hero .etiquette__papier { gap: .35rem; padding: .5rem .8rem 0; }
+.hero .etiquette__entete { font-size: .48rem; }
+.hero .rebours.etiquette .rebours__titre { font-size: 1.15rem; }
+.hero .rebours.etiquette .rebours__texte { font-size: .8rem; line-height: 1.6em; }
+.etiquette__lien {
+  font-family: var(--police-mono);
+  font-size: .7rem; font-weight: 500;
+  letter-spacing: .1em; text-transform: uppercase;
+  color: var(--accent-fonce);
+}
+.etiquette__lien::before { content: "▶ "; }
+.hero .etiquette__bas { margin: .1rem -.8rem 0; padding: 0 .45rem .45rem 0; gap: .45rem; }
+.hero .etiquette__bandes { height: 1.1rem; }
+.hero .etiquette__format { font-size: .95rem; min-width: 1.9rem; }
+@media (min-width: 900px) {
+  .hero .rebours.etiquette { grid-area: bouton; justify-self: start; align-self: start; width: 21rem; padding: 10px; }
+}
 
-/* Logo Vin'tape en signature du pied de page */
-.pied__signature:has(.pied__logo) { font-size: 0; line-height: 0; }
-.pied__logo { display: block; width: min(100%, 40rem); height: auto; margin-inline: auto; border-radius: 6px; }
+.boutique__liens { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
