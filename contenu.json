@@ -267,7 +267,7 @@
     "tva": "TVA incluse"
   },
   "piedDePage": {
-    "signature": "EAZ",
+    "signature": "Vin’tape",
     "reseaux": [
       {
         "nom": "Instagram",
@@ -404,17 +404,22 @@
           "texte": [
             "Conformément aux articles L221-18 et suivants du Code de la consommation, l'acheteur dispose d'un délai de 14 jours à compter du jour où il reçoit la pièce pour se rétracter, sans avoir à justifier de motif ni à payer de pénalité.",
             "Pour exercer ce droit, l'acheteur informe le vendeur de sa décision avant l'expiration du délai, par une déclaration dénuée d'ambiguïté envoyée à contact@eaz-factory.com, par exemple au moyen du modèle de formulaire figurant à l'article 13.",
-            "L'acheteur renvoie la pièce, complète et dans son emballage d'origine, sans retard excessif et au plus tard 14 jours après avoir communiqué sa décision. Adresse de retour : [À COMPLÉTER]. Les frais de retour sont à la charge de l'acheteur. [À VALIDER]",
+            "L'acheteur renvoie la pièce, complète, sans retard excessif et au plus tard 14 jours après avoir communiqué sa décision. L'enceinte doit être retournée dans son carton d'origine, avec toutes les mousses de protection, correctement rangée et fermée. Adresse de retour : [À COMPLÉTER]. Les frais d'expédition par un transporteur sont à la charge de l'acheteur.",
             "Le vendeur rembourse la totalité des sommes versées, frais de livraison initiaux compris (sur la base du tarif standard de 53 € TTC), au plus tard 14 jours après avoir été informé de la décision de rétractation. Il peut différer le remboursement jusqu'à la récupération de la pièce ou jusqu'à ce que l'acheteur ait fourni une preuve de son expédition. Le remboursement se fait par le même moyen de paiement que celui utilisé pour la commande.",
             "La responsabilité de l'acheteur peut être engagée en cas de dépréciation de la pièce résultant de manipulations autres que celles nécessaires pour établir sa nature, ses caractéristiques et son bon fonctionnement."
           ]
         },
         {
-          "titre": "9. Garanties légales",
+          "titre": "9. Garanties",
           "texte": [
             "Indépendamment du droit de rétractation, la pièce bénéficie de la garantie légale de conformité (articles L217-3 et suivants du Code de la consommation) et de la garantie des vices cachés (articles 1641 et suivants du Code civil).",
             "Garantie légale de conformité : l'acheteur dispose d'un délai de deux ans à compter de la délivrance de la pièce pour obtenir la mise en œuvre de la garantie en cas d'apparition d'un défaut de conformité. Pendant ce délai, il n'est tenu d'établir que l'existence du défaut, et non la date de son apparition. La garantie donne droit à la réparation ou au remplacement de la pièce dans un délai de trente jours suivant la demande, sans frais ni inconvénient majeur. La pièce étant unique, un remplacement à l'identique peut être impossible : la réparation est alors privilégiée. Si la réparation ou le remplacement est impossible, ou n'est pas réalisé dans ces conditions, l'acheteur a droit à une réduction du prix ou à la résolution de la vente avec remboursement intégral contre restitution de la pièce. Tout bien réparé dans le cadre de la garantie bénéficie d'une extension de six mois de celle-ci.",
             "Garantie des vices cachés : l'acheteur peut agir dans un délai de deux ans à compter de la découverte du vice, et choisir entre la résolution de la vente ou une réduction du prix.",
+            "Garantie Vin'tape : sans préjudice de la garantie légale, Vin'tape garantit la pièce pendant vingt-quatre (24) mois à compter de la date de réception, ou de la date d'achat à l'atelier, contre tout défaut de fabrication et de matériaux, sous réserve d'une utilisation normale (hors dommages physiques). Elle s'applique aux pièces achetées sur le site ou à l'atelier Vin'tape, et chez ses revendeurs agréés. Elle court même si la pièce a été échangée ou remplacée pendant la garantie.",
+            "Conditions d'utilisation : l'enceinte Vin'tape est prévue pour un usage intérieur et n'est pas destinée à un usage extérieur de par sa conception. Elle doit être alimentée en électricité uniquement par le bloc d'alimentation fourni lors de l'achat. Elle doit être manipulée avec précaution.",
+            "Exclusions : la garantie Vin'tape ne couvre aucun dommage résultant de l'usure normale, d'un accident, d'une mauvaise manipulation, d'une utilisation inappropriée ou négligente, d'un défaut d'entretien et de soins, ou d'un abus commis par toute autre personne que Vin'tape.",
+            "Retour sous garantie : tout retour à l'initiative de l'acheteur se fait après acceptation préalable et instructions du service client, par un transporteur agréé fournissant un numéro de suivi. Si la pièce est perdue ou endommagée pendant le transport, l'acheteur règle le problème directement avec le transporteur qu'il a choisi, et reste responsable de la pièce jusqu'à son arrivée à l'atelier Vin'tape. Si l'acheteur se fait livrer hors de son pays de résidence, ne souhaite pas recourir au transporteur choisi par Vin'tape, ou si Vin'tape estime de bonne foi que l'acheteur est susceptible d'être impliqué dans des activités frauduleuses, Vin'tape se réserve le droit de lui demander de prendre en charge l'intégralité des frais de retour.",
+            "Réparation : Vin'tape, à sa discrétion, répare la pièce ou la remplace par une pièce de même modèle. Les composants retirés deviennent la propriété de Vin'tape ; les composants ajoutés deviennent la propriété de l'acheteur après réparation. Vin'tape peut utiliser des composants recyclés. En raison de contraintes logistiques, la réparation ne peut pas être assurée dans certains pays.",
             "Pour toute demande : contact@eaz-factory.com."
           ]
         },
@@ -525,7 +530,9 @@
           "texte": [
             "Droit de rétractation de 14 jours à compter de la réception (vente à distance), dans les conditions de l'article 8 des CGV.",
             "Pour l'exercer, écris à contact@eaz-factory.com.",
-            "Adresse de retour : [À COMPLÉTER]. Frais de retour à la charge de l'acheteur. [À VALIDER]"
+            "L'enceinte doit être retournée dans son carton d'origine, avec toutes les mousses de protection, correctement rangée et fermée.",
+            "Les frais d'expédition par un transporteur sont à la charge de l'acheteur.",
+            "Adresse de retour : [À COMPLÉTER]"
           ]
         }
       ]
@@ -566,7 +573,7 @@
       },
       {
         "titre": "14 jours pour changer d'avis",
-        "texte": "Droit de rétractation, et garantie légale de conformité de 2 ans."
+        "texte": "Retour dans le carton d'origine, avec ses mousses. Garantie de 2 ans."
       },
       {
         "titre": "Écoute-la avant",

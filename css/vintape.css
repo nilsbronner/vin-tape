@@ -1125,3 +1125,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: 44px
 .annonce .rebours.etiquette { margin: 0; justify-self: center; }
 .js .annonce .etiquette.revele { transform: translateY(40px) rotate(-2deg); }
 .js .annonce .etiquette.revele.est-visible { transform: none; }
+
+/* Logo Vin'tape en signature du pied de page */
+.pied__signature:has(.pied__logo) { font-size: 0; line-height: 0; }
+.pied__logo { display: block; width: min(100%, 40rem); height: auto; margin-inline: auto; border-radius: 6px; }
