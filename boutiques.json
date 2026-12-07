@@ -1,5 +1,5 @@
 {
-  "_note": "Boutiques où voir ou acheter Vin'tape. Tant que la liste est vide, la section « Où le voir » ne s'affiche pas. Voir le README pour le format. statut : expose, en vente, ou evenement (rendez-vous ponctuel avec dates / horaires / description en clair).",
+  "_note": "Boutiques où voir ou acheter Vin'tape. Tant que la liste est vide, la section « Où le voir » ne s'affiche pas. Voir le README pour le format. statut : expose, en vente, ou evenement (rendez-vous ponctuel avec dates / horaires / description en clair). liens = liste de {texte, url} (site, réseaux, e-mail) affichés sur la carte.",
   "boutiques": [
     {
       "nom": "Atelier EAZ · Marché de Noël du Parc Gruber",
@@ -8,7 +8,14 @@
       "statut": "evenement",
       "dates": "Samedi 12 et dimanche 13 décembre",
       "description": "Les artistes et artisans du Parc Gruber ouvrent leurs ateliers pour leur marché de Noël. Viens écouter les Vin'tape et rencontrer Thierry.",
-      "_aValider": "Horaires et nom de la rue (l'interview donne « au 89A, au deuxième étage »)."
+      "_aValider": "Horaires et nom de la rue (l'interview donne « au 89A, au deuxième étage »).",
+      "liens": [
+        {
+          "texte": "contact@eaz-factory.com",
+          "url": "mailto:contact@eaz-factory.com"
+        }
+      ],
+      "_aCompleter": "Ajouter dans liens le site d'EAZ et ses réseaux (Instagram, Facebook) : {\"texte\": \"Instagram\", \"url\": \"https://…\"}."
     }
   ]
 }
