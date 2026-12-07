@@ -45,7 +45,7 @@
     "aVenir": "Vidéo à venir",
     "videoDemo": {
       "titre": "Le film technique",
-      "url": "https://vimeo.com/1252445688/8f91d8f07e",
+      "url": "https://vimeo.com/1253338146",
       "vignette": "/img/shooting/nbp-54-1280.webp",
       "alt": "Enceinte Vin'tape Red Red Wine vue de trois-quarts"
     },
@@ -55,7 +55,7 @@
       "vignette": "/img/shooting/nbp-81-1280.webp",
       "alt": "Une enceinte Vin'tape Le Grand Bleu sort de son carton"
     },
-    "_noteVersions": "Film de présentation : v1 du 5/12/2026 (vimeo.com/1252919424, public). Film technique : v0 (v02, à valider) du 4/12/2026."
+    "_noteVersions": "Film de présentation : v1 du 5/12/2026 (vimeo.com/1252919424). Film technique : v1 du 7/12/2026 (vimeo.com/1253338146). Toutes deux publiques."
   },
   "histoire": {
     "piste": "A1",
