@@ -192,7 +192,7 @@
     "libellePiece": "Pièce",
     "aide": "Fais glisser pour tourner autour. Pince ou molette pour zoomer.",
     "dimensions": "Dimensions",
-    "dimensionsProvisoires": "Dimensions provisoires : environ 45 × 23 × 24 cm [À VALIDER]",
+    "dimensionsProvisoires": "Dimensions : 412 × 235 × 200 mm (l × h × p)",
     "confidentialite": "Rien n'est enregistré ni envoyé : tout se passe sur ton appareil."
   },
   "ficheTechnique": {
@@ -305,7 +305,7 @@
         {
           "titre": "Éditeur du site",
           "texte": [
-            "Éditeur : EAZ-Factory, Thierry Raynaud, Strasbourg. [À VALIDER]",
+            "Éditeur : EAZ-Factory, Thierry Raynaud, Strasbourg.",
             "Adresse : [À COMPLÉTER]",
             "SIRET : [À COMPLÉTER]",
             "Contact : contact@eaz-factory.com"
@@ -322,7 +322,7 @@
         },
         {
           "titre": "Directeur de la publication",
-          "texte": "Thierry Raynaud. [À VALIDER]"
+          "texte": "Thierry Raynaud."
         },
         {
           "titre": "Conception du site et photographies",
@@ -330,7 +330,7 @@
         },
         {
           "titre": "Hébergement",
-          "texte": "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis. [À VALIDER]"
+          "texte": "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (vercel.com)."
         },
         {
           "titre": "Propriété intellectuelle",
@@ -470,7 +470,7 @@
         },
         {
           "titre": "Données collectées lors d'un achat",
-          "texte": "Le paiement se fait sur la page sécurisée d'un prestataire de paiement ([À COMPLÉTER]) : nom, e-mail, adresse de livraison et données de paiement sont traités par ce prestataire et par le vendeur pour exécuter la commande et la livraison (transmission de l'adresse au transporteur DHL ou UPS). Durée de conservation : [À REMPLIR]. [À VALIDER]"
+          "texte": "Le paiement se fait sur la page sécurisée d'un prestataire de paiement ([À COMPLÉTER]) : nom, e-mail, adresse de livraison et données de paiement sont traités par ce prestataire et par le vendeur pour exécuter la commande et la livraison (transmission de l'adresse au transporteur DHL ou UPS). Durée de conservation : le temps de la commande, de la livraison et de la garantie ; les factures sont archivées 10 ans (obligation comptable) ; sans nouvelle commande, tes coordonnées ne sont plus utilisées au-delà de 3 ans."
         },
         {
           "titre": "Module « Chez toi, en vrai »",
@@ -478,11 +478,11 @@
         },
         {
           "titre": "Vidéos",
-          "texte": "Les vidéos ne se chargent que si tu cliques dessus. Elles sont alors servies par Vimeo, en mode « ne pas suivre ». [À VALIDER]"
+          "texte": "Les vidéos ne se chargent que si tu cliques dessus. Elles sont alors servies par Vimeo, en mode « ne pas suivre » : Vimeo ne dépose pas de cookie de suivi."
         },
         {
           "titre": "Hébergement",
-          "texte": "Le site est hébergé par Vercel, qui peut conserver des journaux techniques de connexion (adresse IP) pour la sécurité du service. [À VALIDER]"
+          "texte": "Le site est hébergé par Vercel, qui peut conserver des journaux techniques de connexion (adresse IP) pour la sécurité du service."
         },
         {
           "titre": "Tes droits",
@@ -515,8 +515,8 @@
         {
           "titre": "Délais de transport et suivi",
           "texte": [
-            "Un numéro de suivi est communiqué par e-mail à l'expédition. [À VALIDER]",
-            "Délai de transport indicatif : [À COMPLÉTER]"
+            "Un numéro de suivi est communiqué par e-mail à l'expédition.",
+            "Délai de transport indicatif : 1 à 3 jours ouvrés en France métropolitaine, selon le transporteur."
           ]
         },
         {
