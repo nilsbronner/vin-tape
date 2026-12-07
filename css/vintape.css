@@ -1150,3 +1150,9 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: 44px
 }
 
 .boutique__liens { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+
+/* Logo Vin'tape dans l'en-tête */
+.entete__logo { display: inline-flex; line-height: 0; }
+.entete__logo img { display: block; height: 2.4rem; width: auto; border-radius: 4px; }
+@media (max-width: 420px) { .entete__logo img { height: 2rem; } }
+@media (min-width: 900px) { .entete__logo img { height: 3rem; } }
