@@ -54,7 +54,7 @@ export function initVoirEn3D({ contenu, pieces, catalogue }) {
   // Visionneuse : poster (packshot) tout de suite, 3D à l'approche
   const mv = document.createElement('model-viewer');
   const attributs = {
-    ar: '', 'ar-modes': 'webxr scene-viewer quick-look', 'ar-scale': 'fixed', 'ar-placement': 'floor',
+    ar: '', 'ar-modes': 'scene-viewer webxr quick-look', 'ar-scale': 'fixed', 'ar-placement': 'floor',
     'camera-controls': '', 'touch-action': 'pan-y', 'auto-rotate': '', 'auto-rotate-delay': '2500',
     'rotation-per-second': '18deg', 'interaction-prompt': 'none', 'camera-orbit': '-28deg 76deg auto',
     'min-camera-orbit': 'auto 20deg auto', 'max-camera-orbit': 'auto 95deg auto',
