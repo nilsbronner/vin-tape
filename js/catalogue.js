@@ -19,7 +19,7 @@ export function configurerVente(contenu) {
 // Bouton d'une pièce :
 // - « Vendue » si la pièce est vendue ;
 // - « Acheter — 850 € TTC » seulement si la vente est ouverte ET le lien Stripe rempli ;
-// - sinon « Être prévenu de l'ouverture » (e-mail au contact, ou section contact).
+// - sinon « Commander cette pièce » (e-mail au contact avec le numéro, ou section contact).
 export function boutonReserver(piece, textes, { description = '' } = {}) {
   if (!estDisponible(piece)) {
     const span = creer('span', 'bouton', textes.vendue);

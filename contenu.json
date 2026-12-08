@@ -1,7 +1,7 @@
 {
   "_noteUrlSite": "Adresse du site (sans / final). Après modification, lancer : python3 outils/appliquer_domaine.py (met à jour canonical, og:url, images de partage, sitemap.xml et robots.txt).",
   "urlSite": "https://vintape.vercel.app",
-  "_noteVente": "venteOuverte = false : aucun bouton n'engage de commande ; les boutons deviennent « Être prévenu de l'ouverture ». Passer à true quand les liens de paiement (lienPaiement de chaque pièce) sont prêts et que l'hébergement autorise la vente.",
+  "_noteVente": "venteOuverte = false : pas de paiement en ligne ; le bouton « Commander cette pièce » ouvre un e-mail à Thierry (contact) avec le numéro de la pièce. Passer à true quand les liens de paiement (lienPaiement) sont prêts : le bouton devient « Acheter — 850 € TTC ».",
   "venteOuverte": false,
   "_note": "Tous les textes du site. [À REMPLIR] = texte manquant, [À VALIDER] = info à confirmer avant publication. Les marqueurs s'affichent en surbrillance sur le site tant qu'ils sont là.",
   "accroche": "Rewind. Play. Même frisson, vrai son.",
@@ -96,9 +96,9 @@
     "voir3d": "Voir en 3D",
     "photoAVenir": "Photo à venir",
     "voirFiche": "Voir la fiche",
-    "etrePrevenu": "Être prévenu de l'ouverture",
+    "etrePrevenu": "Commander cette pièce",
     "acheter": "Acheter — 850 € TTC",
-    "sujetPrevenu": "Vin'tape : me prévenir de l'ouverture des commandes"
+    "sujetPrevenu": "Vin'tape : je souhaite commander la pièce"
   },
   "fichePiece": {
     "fermer": "Fermer la fiche",
@@ -376,7 +376,7 @@
         {
           "titre": "5. Commande",
           "texte": [
-            "Les commandes sont ouvertes à la date annoncée sur le site. Avant cette date, aucune commande ne peut être passée ; le bouton « Être prévenu de l'ouverture » permet seulement d'écrire au vendeur.",
+            "Tant que le paiement en ligne n'est pas ouvert, le bouton « Commander cette pièce » ouvre un e-mail adressé au vendeur, avec le numéro de la pièce choisie. Le vendeur confirme par retour d'e-mail la disponibilité de la pièce et les modalités de paiement ; la vente est conclue à la réception du paiement.",
             "Pour commander, l'acheteur clique sur « Acheter » depuis la fiche de la pièce choisie. Il est dirigé vers une page de paiement sécurisée propre à cette pièce, où il vérifie le détail et le prix total de sa commande, renseigne ses coordonnées et son adresse de livraison, puis confirme son paiement.",
             "La vente est conclue à la validation du paiement. L'acheteur reçoit une confirmation par e-mail récapitulant sa commande ; ce message, accompagné des présentes CGV, vaut confirmation du contrat.",
             "Chaque pièce n'existant qu'en un exemplaire, elle est vendue au premier acheteur dont le paiement est validé. Si, par exception, une même pièce était payée deux fois, le second paiement serait intégralement remboursé dans les meilleurs délais et au plus tard sous 14 jours, et l'acheteur concerné en serait informé par e-mail."
