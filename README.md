@@ -166,7 +166,7 @@ Créer le lien dans le tableau de bord Stripe (Liens de paiement → Nouveau) :
 "lienPaiement": "https://buy.stripe.com/xxxxxxxx"
 ```
 
-Le bouton « Acheter — 850 € TTC » n'apparaît que si **les deux** conditions sont réunies : `"venteOuverte": true` dans `contenu.json` **et** un lien rempli. Sinon la pièce affiche « Être prévenu de l'ouverture » (un e-mail vers `appel.contactEmail`, ou la section Réserver tant que l'adresse n'est pas renseignée). `python3 outils/valider.py` vérifie que chaque lien commence par `https://`.
+Le bouton « Acheter — 850 € TTC » n'apparaît que si **les deux** conditions sont réunies : `"venteOuverte": true` dans `contenu.json` **et** un lien rempli. Sinon la pièce affiche « Commander cette pièce » (un e-mail vers `appel.contactEmail`, ou la section Réserver tant que l'adresse n'est pas renseignée). `python3 outils/valider.py` vérifie que chaque lien commence par `https://`.
 
 ### Après une vente : passer la pièce en « vendue »
 
