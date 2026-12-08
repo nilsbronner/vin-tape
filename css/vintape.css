@@ -544,11 +544,11 @@ blockquote, figure { margin: 0; }
       "bouton   visuel";
     justify-items: start;
     text-align: left;
-    column-gap: 4rem;
+    column-gap: clamp(4rem, 7vw, 8rem);
     max-width: calc(var(--largeur) + 2 * var(--marge));
     margin-inline: auto;
   }
-  .hero__titre { grid-area: titre; align-self: end; font-size: clamp(7rem, 13vw, 13rem); }
+  .hero__titre { grid-area: titre; align-self: end; font-size: clamp(6rem, 9vw, 10rem); }
   .hero__produit { grid-area: produit; }
   .hero__visuel { grid-area: visuel; align-self: center; width: 100%; }
   .hero__accroche { grid-area: accroche; }
