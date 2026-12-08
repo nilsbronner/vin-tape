@@ -41,7 +41,6 @@
   "videos": {
     "_note": "url = lien Vimeo (https://vimeo.com/123456789, ou https://vimeo.com/123456789/abcdef pour une vidéo non répertoriée). vignette = image locale (WebP, via outils/optimiser_photos.py) affichée avant le clic. Aucune connexion à Vimeo tant que le visiteur n'a pas cliqué.",
     "lancer": "Lancer la vidéo",
-    "avertissement": "La lecture charge le lecteur Vimeo (sans suivi).",
     "aVenir": "Vidéo à venir",
     "videoDemo": {
       "titre": "Le film technique",

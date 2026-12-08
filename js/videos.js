@@ -53,6 +53,6 @@ export function initVideos({ contenu }) {
       figure.append(lecteur(vimeo, video.titre));
     }, { once: true });
     figure.append(bouton);
-    zone.append(figure, creer('p', 'video__note', textes.avertissement));
+    zone.append(figure);
   });
 }
