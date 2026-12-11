@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /campagne/
 
 Sitemap: https://vintape.vercel.app/sitemap.xml
